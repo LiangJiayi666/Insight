@@ -1,0 +1,351 @@
+{
+  "date": "2026-11-30",
+  "cutoff": "2026-11-30T11:50:02.269Z",
+  "edition": "Pi日报",
+  "scope": "2026-11-29T11:50:02.293Z 至 2026-11-30T11:50:02.269Z；实际 3/12 条。",
+  "notice": "补刊：于2026-12-01补建，资料在历史截止时间之后整理，不是当日网页快照。本刊于2026-12-01补建，网页内容为事后读取，无法还原2026-11-30当日网页快照。西班牙大选原始报道发布时间早于检索窗口，已改以窗口内Reuters关于组阁谈判及桑切斯辞任党职的新进展为主来源；科技与公司治理重大候选未能取得独立原文，作为未核实缺口保留。融资保证金政策历史官方原文读取失败，该条仅作资料受限简讯。已完成三条有独立正文及相关官方材料支持的新闻，未达目标条数，不以汇编拆分充数。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-pmi-official",
+      "publisher": "国家统计局服务业调查中心、中国物流与采购联合会",
+      "title": "2026年11月中国采购经理指数运行情况",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "published": "2026-11-30T09:30:00+08:00",
+      "accessed": "2026-11-30T11:51:34.190Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "官方原文",
+      "excerpt": "表 1 中国制造业 PMI及构成指数（经季节调整）\n单位：%\n\nPMI\n\n2025年 11月\n49.2\n2025年 12月\n50.1\n2026年 1月\n49.3\n2026年 2月\n49.0\n2026年 3月\n50.4\n2026年 4月\n50.3\n2026年 5月\n50.0\n2026年 6月\n50.3\n2026年 7月\n49.2\n2026年 8月\n49.8\n2026年 9月\n50.1\n2026年 10月\n49.3\n2026年 11月\n49.4\n\n11月份，制造业采购经理指数（ PMI）为 49.4%，比上月上升 0.1个百分点，制造业景气水平略有回升。\n\n生产指数为 50.5%，比上月上升 0.7个百分点，表明制造业生产活动较上月扩张。\n\n新订单指数为 49.4%，与上月持平，表明制造业市场需求景气度不变。",
+      "limits": "官方月度PMI是季节调整的扩散指数，反映相对上月的景气方向，不等同于产出增速；历史序列为本次发布表格所列值。"
+    },
+    {
+      "id": "s-pmi-cnbc",
+      "publisher": "CNBC",
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "published": "2026-11-30T01:39:12Z",
+      "accessed": "2026-11-30T11:51:34.190Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China's factory activity contracted for a second straight month in November, underscoring weak domestic demand and sluggish economic momentum.\n\nThe official manufacturing purchasing managers' index came in at 49.4, National Bureau of Statistics data showed Monday, in line with Reuters poll estimates of 49.4 and compared with 49.3 in October. A reading above 50 shows expansion, while one below that threshold indicates contraction.\n\nThe official breakdown of the PMI report showed that production activity rebounded in November, while demand remained soft: the output gauge climbed to 50.5, but the new orders index was unchanged at 49.4.",
+      "limits": "正文引用分析师对增长动能的判断，未将其作为官方统计事实；底层指数采用国家统计局原表。"
+    },
+    {
+      "id": "s-spain-reuters",
+      "publisher": "Reuters（经Investing.com转载）",
+      "title": "Spain’s Vox calls for deportations ahead of coalition talks with election winner PP",
+      "url": "https://www.investing.com/news/economy-news/spains-vox-calls-for-deportations-ahead-of-coalition-talks-with-election-winner-pp-5055252",
+      "published": "2026-11-30T10:11:34Z",
+      "accessed": "2026-12-01T11:50:38.705Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "MADRID, Nov 30 (Reuters) - Spain’s far-right Vox party on Monday reiterated its call to deport immigrants as it prepared for coalition talks with the centre-right People’s Party, which won an election that kicks off a voting cycle that could transform European politics.",
+      "limits": "Reuters报道经Investing.com转载；原文列出的更新时间为2026-12-01，晚于本刊cutoff，因此仅采用窗口内初发内容；不能还原当时网页快照。"
+    },
+    {
+      "id": "s-margin-report",
+      "publisher": "People's Daily Online / Global Times",
+      "title": "China cuts margin requirements for A shares, potentially freeing up nearly 400 billion yuan",
+      "url": "https://en.people.cn/n3/2026/1130/c90000-20524236.html",
+      "published": "2026-11-30T08:58:00+08:00",
+      "accessed": "2026-11-30T11:53:39.199Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China's stock exchanges lowered the minimum margin requirement for A-share purchases from 100 percent to 80 percent starting Monday, with the new minimum allowing investors to borrow up to 25 percent more against the same collateral.\n\nThe three exchanges announced the margin cut on November 22 with approval from the China Securities Regulatory Commission. At the new minimum, an investor with 1 million yuan in eligible margin can finance purchases of up to 1.25 million yuan, up from 1 million yuan previously. Brokerages may also apply the lower ratio to outstanding margin loans, freeing up collateral for further trades, according to a statement published by the Shanghai Stock Exchange.\n\nThe exchanges have used the same tool in both directions. In January, as margin trading picked up, they raised the minimum from 80 percent to 100 percent to curb the buildup of leverage.",
+      "limits": "估算的融资能力增加不是已实际流入股市的资金；此前规则及本次生效细节以交易所通知为准。"
+    },
+    {
+      "id": "s-margin-sse",
+      "publisher": "上海证券交易所",
+      "title": "关于调整融资保证金比例等相关安排的通知",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/trade/specific/margin/c/c_20261122_10838633.shtml",
+      "published": "2026-11-22",
+      "accessed": "2026-11-30T11:53:39.199Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "官方原文",
+      "excerpt": "一、投资者融资买入证券时，融资保证金比例不得低于80%。会员在计算投资者的保证金可用余额时，若投资者在本次通知实施前有尚未了结的融资合约，会员可以按照修改后的规定相应下调其保证金比例。\n\n二、会员应当加强投资者融资融券交易行为管理，对存在异常交易行为的投资者采取差异化的管控措施，从严适用保证金比例、可充抵保证金证券折算率等风险控制指标，审慎控制其授信规模及交易费率。对频繁发生异常交易行为的投资者，以及存在严重影响正常交易秩序的异常交易行为或者涉嫌违法违规交易行为的投资者，应当采取限制、暂停或者终止向其提供融资融券交易服务、不予展期等措施。\n\n四、本通知自2026年11月30日起施行。本所于2026年1月14日发布的《关于调整融资保证金比例的通知》（上证发〔2026〕5号）同时废止。",
+      "limits": "仅使用上交所规则文本；沪深北三所规则的一致性由新闻报道转述。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-november-pmi-stays-contraction",
+      "category": "经济",
+      "title": "中国制造业PMI连续第二个月低于荣枯线，11月回升至49.4",
+      "published": "2026-11-30",
+      "eventDate": "2026-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "制造业景气指数仅较10月回升0.1点，仍处收缩区间；产出指标转至扩张而新订单未改善，显示生产回升尚未转化为需求扩张。",
+      "facts": "国家统计局11月制造业PMI为49.4%，较10月的49.3%回升0.1个百分点，但连续第二个月低于50。生产指数升至50.5%，新订单指数仍为49.4%；非制造业商务活动指数49.7%，亦连续第二个月低于临界点。",
+      "affected": "制造业企业及供应链、就业和生产订单相关主体；PMI为调查景气指标，不直接量化实际产出变化。",
+      "sourceIds": [
+        "s-pmi-cnbc"
+      ],
+      "claims": [
+        {
+          "text": "11月制造业PMI为49.4，连续第二个月处于收缩区间。",
+          "sourceId": "s-pmi-cnbc",
+          "quote": "China's factory activity contracted for a second straight month in November"
+        },
+        {
+          "text": "制造业PMI较10月49.3略升，生产指数为50.5而新订单指数为49.4。",
+          "sourceId": "s-pmi-cnbc",
+          "quote": "compared with 49.3 in October. A reading above 50 shows expansion, while one below that threshold indicates contraction.\n\nThe official breakdown of the PMI report showed that production activity rebounded in November, while demand remained soft: the output gauge climbed to 50.5, but the new orders index was unchanged at 49.4."
+        }
+      ],
+      "sections": [
+        {
+          "title": "回升幅度有限，需求仍未转强",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "国家统计局季调序列显示，11月指数较10月仅回升0.1点，较去年同期高0.2点，却仍低于50；相较10月从50.1降至49.3的变化，这是轻微回升而非景气转势。生产指数越过50而新订单持平于49.4，支持“生产边际回暖、需求仍弱”的判断。该扩散指数描述企业环比景气，不可解释为制造业产出同比或环比增速。"
+          ],
+          "sourceIds": [
+            "s-pmi-official",
+            "s-pmi-cnbc"
+          ]
+        },
+        {
+          "title": "观察需求指标能否跟上生产",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续月份新订单指数能否持续回到50以上，以及非制造业商务活动指数能否脱离49.7附近，将检验本次生产端回升是否扩展为更广泛的需求改善。"
+          ],
+          "sourceIds": [
+            "s-pmi-official"
+          ]
+        }
+      ],
+      "history": {
+        "status": "complete",
+        "interpretation": "11月制造业PMI较10月微升0.1点，较2025年11月高0.2点，但仍连续两个月低于50。按年度同月比较和月度相邻比较，当前为收缩区间内的小幅回升，不是扩张或加速增长的证据。",
+        "series": [
+          {
+            "id": "china-mfg-pmi",
+            "metric": "制造业采购经理指数（PMI，季节调整）",
+            "unit": "%",
+            "measure": "level",
+            "kind": "observed",
+            "frequency": "monthly",
+            "basis": "国家统计局及中国物流与采购联合会发布，季节调整；PMI扩散指数，50为临界点。",
+            "points": [
+              {
+                "period": "2025-11",
+                "value": 49.2,
+                "sourceId": "s-pmi-official",
+                "quote": "2025年 11月\n49.2"
+              },
+              {
+                "period": "2025-12",
+                "value": 50.1,
+                "sourceId": "s-pmi-official",
+                "quote": "2025年 12月\n50.1"
+              },
+              {
+                "period": "2026-01",
+                "value": 49.3,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 1月\n49.3"
+              },
+              {
+                "period": "2026-02",
+                "value": 49,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 2月\n49.0"
+              },
+              {
+                "period": "2026-03",
+                "value": 50.4,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 3月\n50.4"
+              },
+              {
+                "period": "2026-04",
+                "value": 50.3,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 4月\n50.3"
+              },
+              {
+                "period": "2026-05",
+                "value": 50,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 5月\n50.0"
+              },
+              {
+                "period": "2026-06",
+                "value": 50.3,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 6月\n50.3"
+              },
+              {
+                "period": "2026-07",
+                "value": 49.2,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 7月\n49.2"
+              },
+              {
+                "period": "2026-08",
+                "value": 49.8,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 8月\n49.8"
+              },
+              {
+                "period": "2026-09",
+                "value": 50.1,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 9月\n50.1"
+              },
+              {
+                "period": "2026-10",
+                "value": 49.3,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 10月\n49.3"
+              },
+              {
+                "period": "2026-11",
+                "value": 49.4,
+                "sourceId": "s-pmi-official",
+                "quote": "2026年 11月\n49.4"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "seriesId": "china-mfg-pmi",
+            "from": "2026-10",
+            "to": "2026-11",
+            "method": "difference",
+            "label": "制造业PMI较上月变化（指数点）"
+          },
+          {
+            "seriesId": "china-mfg-pmi",
+            "from": "2025-11",
+            "to": "2026-11",
+            "method": "difference",
+            "label": "制造业PMI较上年同月变化（指数点）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spain-pp-vox-election-majority",
+      "category": "政治",
+      "title": "桑切斯宣布辞去党魁及议员职务，Vox以移民驱逐诉求开启西班牙组阁博弈",
+      "published": "2026-11-30",
+      "eventDate": "2026-11-29",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "窗口内Reuters报道显示，败选后看守首相桑切斯宣布辞去社会党领袖及议员职务；Vox则在组阁谈判前重申驱逐移民主张。焦点由计票结果转向党内交接及PP—Vox执政条件，联合政府尚未成立。",
+      "facts": "Reuters于11月30日报道，Vox在与赢得大选的人民党（PP）准备组阁谈判之际，重申驱逐部分移民的主张；Vox席位由上届33席增至52席。看守首相桑切斯在电视讲话中表示，将辞去社会党领袖及议员职务。报道指出，PP与Vox可能组成议会多数，但谈判及政府安排仍未完成。",
+      "affected": "西班牙选民、组阁谈判相关政党及欧盟政策观察者；选举投影不等于联盟协议或政府已成立。",
+      "sourceIds": [
+        "s-spain-reuters"
+      ],
+      "claims": [
+        {
+          "text": "Vox在组阁谈判前重申驱逐移民诉求，其席位从33增至52。",
+          "sourceId": "s-spain-reuters",
+          "quote": "Vox surged in Sunday’s election to 52 seats from 33."
+        },
+        {
+          "text": "看守首相桑切斯宣布辞去社会党领袖及议员职务。",
+          "sourceId": "s-spain-reuters",
+          "quote": "Sanchez, who has governed with fragile minority coalitions and is now caretaker prime minister after calling Sunday’s early election, said in a televised address he was standing down as Socialist Party leader and as a lawmaker."
+        }
+      ],
+      "sections": [
+        {
+          "title": "组阁议题从席位多数转向移民政策与党内交接",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "Reuters报道的新增事实是Vox在组阁谈判前再次提出驱逐移民主张，且桑切斯已宣布辞去社会党领袖及议员职务。Vox议席由33升至52，为谈判提供更强议价基础；但席位和政策诉求并不等于组阁协议已经达成。此处所述谈判影响是基于报道事实的政治分析，不代表相关政策已实施。"
+          ],
+          "sourceIds": [
+            "s-spain-reuters"
+          ]
+        },
+        {
+          "title": "后续检验",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "应以正式组阁协议、政府职位分配及移民政策文本，检验Vox的竞选主张是否进入执政安排；同时观察社会党是否启动党魁继任程序。"
+          ],
+          "sourceIds": [
+            "s-spain-reuters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-margin-financing-floor-cut",
+      "category": "金融",
+      "title": "沪深北交易所融资保证金下限今起降至80%，允许券商下调存量合约比例",
+      "published": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "三地交易所融资保证金最低比例由100%降至80%，在规则允许的情况下可降低存量融资合约占用的保证金；这是2026年1月升至100%后的反向调整，理论扩容额度不等于实际资金流入。",
+      "facts": "11月30日起，沪深北交易所融资保证金比例下限由100%调至80%。上交所通知允许会员对尚未了结的融资合约相应下调比例；报道指出1月曾由80%上调至100%。按最低比例计算，同额保证金对应的融资购买力可增加，但公告估算的理论空间并非实际新增入市资金。",
+      "affected": "使用融资交易的投资者、证券公司及A股市场流动性；融资杠杆提高也增加投资者风险敞口。",
+      "sourceIds": [
+        "s-margin-report"
+      ],
+      "claims": [
+        {
+          "text": "三地交易所11月30日起将融资保证金最低比例从100%降到80%。",
+          "sourceId": "s-margin-report",
+          "quote": "China's stock exchanges lowered the minimum margin requirement for A-share purchases from 100 percent to 80 percent starting Monday"
+        },
+        {
+          "text": "上交所允许券商对存量未了结合约按新规定调低保证金比例。",
+          "sourceId": "s-margin-sse",
+          "quote": "若投资者在本次通知实施前有尚未了结的融资合约，会员可以按照修改后的规定相应下调其保证金比例。"
+        },
+        {
+          "text": "最低比例曾在2026年1月由80%升至100%。",
+          "sourceId": "s-margin-report",
+          "quote": "In January, as margin trading picked up, they raised the minimum from 80 percent to 100 percent to curb the buildup of leverage."
+        }
+      ],
+      "sections": [
+        {
+          "title": "规则事实",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "11月30日起融资保证金最低比例为80%；上交所通知称，会员可对实施前未了结的融资合约按新规下调比例。媒体报道回顾1月曾由80%上调至100%，但因未能读取该历史官方公告全文，本条不据此作完整历史分析，也不将理论融资空间写作实际资金流入。"
+          ],
+          "sourceIds": [
+            "s-margin-sse",
+            "s-margin-report"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "本刊已读到交易所本次规则及媒体对1月调整的引述，但历史公告页面读取失败，无法完成完整官方历史序列与年同期比较，因此不据此展开趋势分析。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "未能读取上交所2026年1月14日调整公告全文及更早年度历史规则原文，无法完成至少三期及上年同期的官方可比序列。"
+        ],
+        "attempts": [
+          {
+            "query": "site:sse.com.cn 2026年1月14日 融资保证金比例 80% 100% 通知 上证发 2026 5号",
+            "url": "https://www.sse.com.cn/aboutus/mediacenter/hotandd/c/c_20260114_10805178.shtml",
+            "result": "unavailable",
+            "detail": "搜索结果找到上交所公告摘要及相关历史，但对该官方页面发起网页读取返回fetch failed，未取得可引用的完整正文。"
+          },
+          {
+            "query": "China stock exchanges margin ratio 80% 100% January 2026 official history",
+            "url": "https://english.sse.com.cn/newsrelease/c/c_20260115_10805262.shtml",
+            "result": "unavailable",
+            "detail": "搜索结果包含官方英文历史摘要；对英文上交所页面发起网页读取也返回fetch failed，无法核验全文及补齐年度序列。"
+          }
+        ]
+      }
+    }
+  ]
+}
