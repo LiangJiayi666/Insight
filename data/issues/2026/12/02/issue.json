@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-02",
+  "cutoff": "2026-12-02T11:50:02.373Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-01T11:50:02.609Z 至 2026-12-02T11:50:02.373Z；实际 2/12 条。",
+  "notice": "目前先列已读原文的2条；尚未完成广泛候选追查，后续继续补充。来源发布时间依据搜索结果精确时间及原文日期标示。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "CNA",
+      "title": "China imposes export controls on certain robots, Unitree shares plunge",
+      "url": "https://www.channelnewsasia.com/east-asia/china-imposes-export-controls-robots-unitree-shares-plunge-6598526",
+      "published": "2026-12-02T05:27:44.000Z",
+      "accessed": "2026-12-02T11:50:35.616Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Certain types of robots, particularly ones that may have military applications, will be added to China's dual-use item export control list and exporters must apply for licences before they can ship those goods overseas. The measures extend Beijing's growing use of export controls beyond rare earths and critical minerals. The robotics controls will take effect on Dec 29, China's commerce ministry and customs administration said in a joint statement late on Monday.",
+      "limits": "媒体对中国商务部与海关总署联合公告的报道；未另行读取公告原文。股价变化为报道事实，不代表公司影响已全面评估。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "BBC",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "url": "https://www.bbc.com/news/articles/c6j9myvpx1xvo",
+      "published": "2026-12-02T05:04:02.000Z",
+      "accessed": "2026-12-02T11:50:35.616Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "In bilateral talks, Kim Jong Un and Chinese President Xi Jinping agreed to further political and economic collaboration, the state-run Korean Central News Agency said on Wednesday. Xi, meanwhile, pledged \"firm support\" for Kim's leadership in North Korea, according to Chinese state media. Kim's rare state visit - the first for a North Korean leader since 1982 - comes as Pyongyang and Beijing rekindle a long-standing friendship.",
+      "limits": "涉及双方领导人表态及访问性质的内容由BBC转述朝鲜与中国官方媒体；文中部分战略动机为记者分析。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-robot-export-controls",
+      "category": "经济",
+      "title": "中国将对部分具军民两用属性的腿式机器人实施出口管制",
+      "published": "2026-12-02",
+      "eventDate": "2026-12-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "管制将要求符合特定性能或技术条件的机器人及相关物项出口前申请许可，规则定于12月29日生效；这不是对所有人形机器人的一概禁运。",
+      "facts": "中国商务部与海关总署宣布，部分可能具有军事用途的腿式机器人及相关物项将列入两用物项出口管制清单，出口商须申请许可，措施于12月29日生效。CNA报道，Unitree股价在周二交易中下跌8%，其他机器人企业股价亦下跌。报道列出的管制标准包含速度、通信能力及极端温度稳定运行等条件，并称部分机器人可获硬件规则豁免。",
+      "affected": "相关机器人、导航与运动控制技术出口商，以及依赖海外销售的中国机器人企业。",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "部分腿式机器人及相关物项将纳入两用物项出口管制清单，出口须申请许可，12月29日生效。",
+          "sourceId": "s-1",
+          "quote": "The robotics controls will take effect on Dec 29"
+        },
+        {
+          "text": "Unitree股价周二下跌8%。",
+          "sourceId": "s-1",
+          "quote": "Unitree, which has drawn global attention for its humanoid robots that can run, dance and perform martial arts, plunged 8 per cent in Tuesday trade."
+        },
+        {
+          "text": "报道所述标准包含腿式机器人速度门槛及特定通信、温度条件，部分机器人获豁免。",
+          "sourceId": "s-1",
+          "quote": "The rules exempt certain robots with one or two legs from hardware restrictions, potentially excluding many humanoids. However, they also cover specialised software and technologies used across all types of legged robots"
+        }
+      ],
+      "sections": [
+        {
+          "title": "管制边界与市场反应",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道显示政策边界按性能与技术能力设定，并非对所有人形机器人统一限制；硬件豁免也不等于相关软件和技术全部不受管制。Unitree股价下跌反映市场对海外收入暴露及规则范围的定价，但短期股价变化不能单独证明其出口或收入将下降。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        },
+        {
+          "title": "执行影响的检验点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "12月29日生效后，许可清单适用范围、实际审批与企业披露的受影响产品和海外订单，将决定管制对出口的实际覆盖程度。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xi-kim-state-visit",
+      "category": "政治",
+      "title": "金正恩访华：习近平承诺支持，双方同意深化合作",
+      "published": "2026-12-02",
+      "eventDate": "2026-12-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "金正恩首次以国事访问形式访华，习近平与其会谈并承诺支持其领导；双方表示将深化政治与经济合作。",
+      "facts": "BBC报道，朝鲜领导人金正恩在北京进行国事访问，这是朝鲜领导人自1982年以来首次对华国事访问。朝中社称，金正恩与中国国家主席习近平在会谈中同意进一步加强政治和经济合作；中国官方媒体称习近平承诺坚定支持金正恩的领导。访问发生在习近平计划本月稍后赴美国与特朗普会晤的背景下。",
+      "affected": "朝中双边关系、东北亚外交与区域安全相关各方。",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "金正恩此次是朝鲜领导人自1982年以来首次对华国事访问。",
+          "sourceId": "s-2",
+          "quote": "Kim's rare state visit - the first for a North Korean leader since 1982"
+        },
+        {
+          "text": "朝中社称双方同意加强政治和经济合作，中国官方媒体称习近平承诺支持金正恩领导。",
+          "sourceId": "s-2",
+          "quote": "In bilateral talks, Kim Jong Un and Chinese President Xi Jinping agreed to further political and economic collaboration, the state-run Korean Central News Agency said on Wednesday."
+        }
+      ],
+      "sections": [
+        {
+          "title": "会谈释放的信号",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "可确认的直接信号是双方公开承诺深化政治、经济协作，且北京以国事访问规格接待金正恩。BBC指出访问也为双方在特朗普计划访华前协调对美信息提供了场景；这属于对外交时点的报道分析，并非双方公布的会谈协议。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        },
+        {
+          "title": "后续可核对事项",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续若公布具体经贸安排、边境项目或安全合作文件，才能判断公开表态是否转化为新的制度性合作。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    }
+  ]
+}
