@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-03",
+  "cutoff": "2026-12-03T11:50:02.399Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-02T11:50:02.373Z 至 2026-12-03T11:50:02.399Z；实际 4/12 条。",
+  "notice": "当前核实入选4条，未达12条；搜索发现的若干重大线索存在窗口外发布时间或主来源读取失败，不据此补写。Warren Buffett逝世报道的Reuters首发为2026-12-01T23:05:40Z，早于本刊窗口；中国科技公司调整英伟达预算报道发布时间为2026-12-02T04:20:51Z，也早于窗口。Reuters原站另外两篇候选读取返回真实错误CRAWL_HTTP_401，未以成功证据使用。实际工具未提供读取时刻，仅记录访问日期。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "Reuters",
+      "title": "Morning Bid: Nvidia slides as Jensen twists and Teter totters",
+      "url": "https://www.reuters.com/5f374b32b07b/world/americas/global-markets-view-europe-2026-12-03/",
+      "published": "2026-12-03T05:33:20Z",
+      "accessed": "2026-12-03T11:50:29.164Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "US lawmakers grilling chipmaker Nvidia's (NVDA.O), opens new tab top decision makers say they have detected some inconsistencies between answers from the company's top lawyer, Tim Teter, and CEO Jensen Huang a day earlier. The lawmakers praised Teter for answering questions more candidly than his boss during a closed-door interview, but still were left unsettled by what Republican House Select Committee on China Chairman John Moolenaar described as \"alarming cluelessness about China's espionage efforts targeting American technology.\" All that has unnerved shareholders in the leading AI chip designer, which extended a slide in after-hours trading .",
+      "limits": "市场综述，不是完整的听证会逐字稿；股价变化及汇率数据只按Reuters该文归因。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "Reuters",
+      "title": "Takeaways from North Korean leader Kim's second and third days in China",
+      "url": "https://www.reuters.com/5f374b32b07b/world/china/takeaways-north-korean-leader-kims-second-third-days-china-2026-12-03/",
+      "published": "2026-12-03T10:09:26Z",
+      "accessed": "2026-12-03T11:50:29.164Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "SEOUL, Dec 3 (Reuters) - North Korean leader Kim Jong Un had tea with Chinese President Xi Jinping in Beijing and travelled to the port city of Tianjin, where he visited a historic shopping district and took a night cruise before his state visit wrapped up on Thursday. Here are key features of the visit's second and third days: AFFIRMED BILATERAL TIES, UNCLEAR ON FOREIGN POLICY North Korean and Chinese state media reports of Kim's meetings with Xi and his visit to a Communist Party school highlighted growing two-way ties and alignment on ideological and political fronts, analysts said. However, the Korean Central News Agency's summary omitted a typical line from past reports referring to the exchange of views on regional and international issues.",
+      "limits": "Reuters对官方报道及分析人士的综合转述；未将其分析判断当作双方正式政策承诺。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "Reuters（经Investing.com转载）",
+      "title": "China’s central bank to assess AI impact, keep policy supportive, governor says",
+      "url": "https://www.investing.com/news/economy-news/chinas-central-bank-to-assess-ai-impact-keep-policy-supportive-governor-says-5063096",
+      "published": "2026-12-03T02:27:26Z",
+      "accessed": "2026-12-03T11:52:35.333Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China’s central bank governor said on Thursday the bank will continue to assess the impact of artificial intelligence on economic growth, monetary policy and financial stability, while maintaining an accommodative policy stance. Here are more details about the People’s Bank of China (PBOC) Governor Pan Gongsheng’s remarks: China will continue to foster an environment conducive to steady growth, high-quality development and smooth functioning of financial markets, while strengthening policy coordination with international peers. While AI could lift productivity and lower inflation over the medium to long term, it may fuel investment demand and inflationary pressures in the near term.",
+      "limits": "Reuters经Investing.com转载；报道未提供具体政策利率或新的政策利率决定，不能据此判断利率变动。"
+    },
+    {
+      "id": "s-4",
+      "publisher": "Reuters（经StreetInsider转载）",
+      "title": "South Korea's Supreme Court upholds 5-year prison term for former first lady Kim",
+      "url": "https://www.streetinsider.com/Reuters/South+Korea%27s+Supreme+Court+upholds+5-year+prison+term+for+former+first+lady+Kim/27429959.html",
+      "published": "2026-12-03T02:25-05:00",
+      "accessed": "2026-12-03T11:52:35.333Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "SEOUL, Dec 3 (Reuters) - South Korea's Supreme Court on Thursday upheld a five-year sentence for former first lady Kim Keon Hee for accepting luxury gifts that included a golden turtle, jewelry and a painting worth $100,000 in exchange for political favours. Both Kim, who has also been convicted of stock manipulation and bribery linked to the Unification Church in a separate case, and her husband, former President Yoon Suk Yeol, are now in jail. Yoon was sentenced to life in prison in February for declaring martial law in 2024 which briefly plunged the country into political turmoil.",
+      "limits": "转载Reuters报道；未读取判决书原文。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "nvidia-lawmakers-questioning",
+      "category": "政治",
+      "title": "美国国会质疑英伟达高管涉华作证说法，报道指股价盘后跌势延续",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-02",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Reuters报道，美国众议院议员认为英伟达CEO黄仁勋与首席法务官蒂姆·泰特尔在闭门访谈中的回答存在不一致；报道将投资者不安及盘后股价跌势与此相连，但未提供跌幅数值或完整听证记录。",
+      "facts": "Reuters于12月3日05:33 UTC报道，美国众议院涉华委员会议员称，在前一天对英伟达高层的问询中，CEO黄仁勋与首席法务官蒂姆·泰特尔的回答存在若干不一致。委员会主席约翰·穆勒纳尔批评黄仁勋对中国针对美国技术的间谍活动表现出令人担忧的不了解。报道称，相关情况令投资者不安，英伟达盘后跌势延续；报道未给出该段行情的具体幅度。",
+      "affected": "英伟达及其投资者、美国国会涉华监督议程",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "Reuters报道议员称黄仁勋与蒂姆·泰特尔的回答存在不一致。",
+          "sourceId": "s-1",
+          "quote": "US lawmakers grilling chipmaker Nvidia's (NVDA.O), opens new tab top decision makers say they have detected some inconsistencies between answers from the company's top lawyer, Tim Teter, and CEO Jensen Huang a day earlier."
+        },
+        {
+          "text": "报道将投资者不安及英伟达盘后跌势延续与相关问询联系起来。",
+          "sourceId": "s-1",
+          "quote": "All that has unnerved shareholders in the leading AI chip designer, which extended a slide in after-hours trading ."
+        }
+      ],
+      "sections": [
+        {
+          "title": "争议焦点与市场反应",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "当前可确认的是Reuters对议员评价和盘后市场反应的报道；由于没有取得听证逐字稿及具体股价数据，不能判断回答不一致的实质范围，也不量化市场影响。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kim-xi-china-visit",
+      "category": "政治",
+      "title": "金正恩结束访华行程并赴天津，朝中关系表态未消除核议题分歧疑问",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Reuters报道，金正恩访华期间会见习近平并赴天津参访，朝中官方报道强调双边关系；但朝中社摘要未提及以往常见的地区与国际议题交流表述，韩国总统府强调不能据此解读为中方接受朝鲜拥核地位。",
+      "facts": "Reuters于12月3日10:09 UTC报道，朝鲜领导人金正恩在北京与中国国家主席习近平会面，随后赴天津参访，行程于周四结束。报道指出，朝中官方对会见的报道突出双边联系，但朝中社摘要未出现以往常见的双方讨论地区及国际问题的表述。韩国总统府称，中国对此保持沉默不应被解释为接受朝鲜核武国家地位。",
+      "affected": "朝鲜、中国及东北亚外交与安全相关各方",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "金正恩会见习近平并赴天津，访华行程周四结束。",
+          "sourceId": "s-2",
+          "quote": "North Korean leader Kim Jong Un had tea with Chinese President Xi Jinping in Beijing and travelled to the port city of Tianjin, where he visited a historic shopping district and took a night cruise before his state visit wrapped up on Thursday."
+        },
+        {
+          "text": "朝中社摘要未提及以往常见的地区和国际问题交流说法；韩国总统府反对将中方沉默解释为接受朝鲜拥核地位。",
+          "sourceId": "s-2",
+          "quote": "However, the Korean Central News Agency's summary omitted a typical line from past reports referring to the exchange of views on regional and international issues."
+        }
+      ],
+      "sections": [
+        {
+          "title": "关系展示与核议题信号",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "行程与官方报道的措辞显示双方公开强调关系维系，但摘要中缺少惯常的地区议题表述，构成外交信号的缺口而非明确政策转向。韩国总统府的回应进一步说明，不能从报道沉默推断中国改变核政策立场。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        },
+        {
+          "title": "可核验的后续信号",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续朝中官方会谈通报是否恢复涉及地区安全、无核化或国际议题的具体表述，将有助于判断此次措辞差异是否具有持续外交含义。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-pboc-ai-policy",
+      "category": "经济",
+      "title": "中国央行行长称将评估AI对经济与金融稳定的影响，货币政策维持支持性",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "央行行长潘功胜称，将继续评估人工智能对经济增长、货币政策和金融稳定的影响，同时维持支持性货币政策；他提到AI短期可能增加投资需求和通胀压力，长期则可能提高生产率并降低通胀。",
+      "facts": "Reuters报道，人民银行行长潘功胜表示将评估AI对经济增长、货币政策及金融稳定的影响，并维持支持性政策立场。报道概述其判断：AI中长期或提升生产率、降低通胀，短期则可能推高投资需求及通胀压力；央行将加强对科技创新的金融支持。报道没有给出政策利率数值、近期利率调整或量化通胀预测，因此这是一项政策表态，不是利率变动消息。",
+      "affected": "中国AI企业、金融机构及货币政策制定者",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "潘功胜称央行将评估AI影响并维持支持性货币政策。",
+          "sourceId": "s-3",
+          "quote": "China’s central bank governor said on Thursday the bank will continue to assess the impact of artificial intelligence on economic growth, monetary policy and financial stability, while maintaining an accommodative policy stance."
+        },
+        {
+          "text": "报道区分AI中长期与短期可能影响。",
+          "sourceId": "s-3",
+          "quote": "While AI could lift productivity and lower inflation over the medium to long term, it may fuel investment demand and inflationary pressures in the near term."
+        }
+      ],
+      "sections": [
+        {
+          "title": "央行表态",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "潘功胜称央行将评估人工智能对经济增长、货币政策和金融稳定的影响，并维持支持性政策立场。报道提出AI长期生产率效应与短期投资、通胀压力并存；未给出利率决定或量化影响。历史利率比较资料受限，不据此作利率路径分析。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "这篇新闻报告AI相关货币政策判断，并非一次利率决定；已检索到的背景提示中国在2026年11月更换政策利率锚，但本条报道未报告利率水平变化。因未取得同一工具在前次决议、上年同期及当前的可比完整序列，不据此推断利率路径。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "未取得本次新闻所涉同一政策工具的当前、前次及上年同期可比利率序列；报道本身未宣布利率变动。"
+        ],
+        "attempts": [
+          {
+            "query": "site:pbc.gov.cn Pan Gongsheng December 3 2026 accommodative monetary policy AI policy remarks interest rate history PBOC",
+            "url": "https://www.pbc.gov.cn/hanglingdao/128697/128734/128874/2026030620031975353/index.html",
+            "result": "no-comparable-data",
+            "detail": "搜索返回央行2026年3月记者会政策框架及工具介绍，但未找到12月3日AI讲话的央行原文，也未从该结果取得与本条新闻直接可比的决议利率序列。"
+          },
+          {
+            "query": "PBOC 7-day reverse repo policy rate latest December 2026 previous decision official China central bank 2025 2026",
+            "url": "https://www.pbc.gov.cn/en/3688110/3688181/5920454/index.html",
+            "result": "no-comparable-data",
+            "detail": "搜索发现2025年7天逆回购操作和2026年政策利率锚调整背景，但缺少同一工具涵盖当前、前次决定及至少一年前节点的完整可比历史；不得将不同期限利率拼接。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "south-korea-kim-sentence",
+      "category": "政治",
+      "title": "韩国最高法院维持前第一夫人金建希五年刑期",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "韩国最高法院维持前第一夫人金建希因收受奢侈礼品、以影响政治事务为交换的五年刑期；Reuters报道，丈夫、前总统尹锡悦也已入狱，两人分别涉及的案件与判决不可混为一谈。",
+      "facts": "Reuters报道，韩国最高法院周四维持前第一夫人金建希五年刑期，案件涉及收受奢侈礼品以换取政治便利。法院同意下级法院认定其在尹锡悦任总统前后收受贿赂，金建希否认不当行为，律师称尊重裁决。报道还指出她另因统一教相关案件被判四年，且前总统尹锡悦因2024年宣布戒严被判终身监禁；这些是彼此独立的案件。",
+      "affected": "韩国司法体系、前总统及其家属、公众对政治廉洁的信任",
+      "sourceIds": [
+        "s-4"
+      ],
+      "claims": [
+        {
+          "text": "最高法院维持金建希五年刑期，案涉奢侈礼物与政治便利。",
+          "sourceId": "s-4",
+          "quote": "South Korea's Supreme Court on Thursday upheld a five-year sentence for former first lady Kim Keon Hee for accepting luxury gifts that included a golden turtle, jewelry and a painting worth $100,000 in exchange for political favours."
+        },
+        {
+          "text": "Reuters报道尹锡悦因2024年宣布戒严被判终身监禁。",
+          "sourceId": "s-4",
+          "quote": "Yoon was sentenced to life in prison in February for declaring martial law in 2024 which briefly plunged the country into political turmoil."
+        }
+      ],
+      "sections": [
+        {
+          "title": "裁决及其边界",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "此次裁决维持的是金建希礼物与政治便利案的五年刑期。报道提及的统一教相关四年刑期与尹锡悦的终身监禁属于其他案件，不能加总为本案判决；判决书原文未取得。"
+          ],
+          "sourceIds": [
+            "s-4"
+          ]
+        }
+      ]
+    }
+  ]
+}
