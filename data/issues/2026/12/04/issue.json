@@ -1,0 +1,1074 @@
+{
+  "date": "2026-12-04",
+  "cutoff": "2026-12-04T11:50:02.550Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-03T11:50:02.399Z 至 2026-12-04T11:50:02.550Z；实际 12/12 条。",
+  "notice": "本期完成12条。未纳入的重大候选包括窗口外的中企AI芯片预算调整，以及NPR简报中的叙利亚军官遇难线索；后者独立原文查询工具实际返回‘fetch failed’，其他缺口见selectionAudit。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "China Daily",
+      "title": "Support for AI firms set to improve",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b1201aae4b03ebf851a0347.html",
+      "published": "2026-12-03T23:56:26.000Z",
+      "accessed": "2026-12-04T11:50:45.441Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China's central bank will broaden financing support for artificial intelligence companies and further assess how the technology affects economic growth, monetary policy and financial stability, People's Bank of China Governor Pan Gongsheng said on Thursday. In a recorded address to a symposium in Shanghai jointly organized by the PBOC and the International Monetary Fund, Pan said the central bank would diversify funding for technological innovation, with the fit between the financial system and the real economy having continuously improved.\n\nPan said that spending on AI could spur investment and lift inflation in the near term, while productivity gains could ease price pressures over the medium to long term. Its impact varies across economies and industries.",
+      "limits": "报道转述央行行长在研讨会上的讲话；未取得讲话原文或配套融资细则，不能据此推定新工具规模或已实施项目。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "Reuters（Business Recorder转载）",
+      "title": "China stocks slip as policy-driven rally fades",
+      "url": "https://www.brecorder.com/news/40452039/china-stocks-slip-as-policy-driven-rally-fades",
+      "published": "2026-12-03T23:51:10.000Z",
+      "accessed": "2026-12-04T11:50:45.441Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "SHANGHAI: China’s share benchmarks edged lower on Thursday as optimism from a sharp rally triggered by Beijing’s call for “national team” state investors to buy stocks faded.\n\nInvestors instead cast their eyes on the prospect of slower domestic growth next year, and the impact of higher US interest rates on Chinese assets.\n\nThe benchmark Shanghai Composite Index slipped 0.1 percent and the blue-chip CSI300 Index slipped 0.4 percent. The gauges surged the most in two years on Friday after Beijing pledged a bigger role for state-backed investors, and jumped further on Monday. In Hong Kong, the Hang Seng Index ended 0.6 percent lower.\n\n“Beijing’s firmer pledges to rescue its stock market through the newly formalised ‘national team’ look more like a market safety net than the start of significant stimulus,” Louise Loo, economist at Oxford Economics, wrote in a note.",
+      "limits": "Reuters报道由Business Recorder转载；报道行情及受访者判断，不是官方市场收盘公告。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "Associated Press",
+      "title": "Takeaways from a combative Senate hearing for Nvidia CEO Jensen Huang",
+      "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+      "published": "2026-12-03T21:00:29.000Z",
+      "accessed": "2026-12-04T11:52:33.013Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON (AP) — Jensen Huang, one of the world's richest men and CEO of one of the world's most valuable companies, endured more than three hours of hostile questioning Thursday by Democratic and Republican senators. It was in many ways a remarkable grilling of a man whose advanced chips are at the center of artificial intelligence technology that could transform the economy.\n\nAt the opening, the Republican chairman, Sen. Tim Scott of South Carolina, banged his gavel as Huang's initial remarks ran over the allotted time, signaling little patience. By the end, the senators voted to approve a subpoena compelling testimony from Secretary of Commerce Howard Lutnick, if the Trump ally fails to appear before the panel as scheduled on Dec. 17.",
+      "limits": "AP报道国会听证会及议员指控；涉出口管制和个人关系的内容应归因于证词或议员，不代表独立定罪或事实裁定。"
+    },
+    {
+      "id": "s-4",
+      "publisher": "Associated Press",
+      "title": "World shares are mixed, while bitcoin tumbles on worries over encryption risks",
+      "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
+      "published": "2026-12-04T05:36:00.000Z",
+      "accessed": "2026-12-04T11:52:33.013Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "BANGKOK (AP) — World shares were mixed Friday and bitcoin extended losses triggered by a U.S. government warning over a “significant threat” discovered by artificial intelligence companies that could ultimately make the internet riskier. Oil prices also declined.\n\nA U.S. government warning about a potential threat to some encryption systems has shaken the cryptocurrency industry, which fundamentally depends on encryption. Bitcoin has dropped below $52,000, down from more than $59,000 Wednesday afternoon, and from roughly $97,000 early this year. Early Friday, it was trading near $51,500, down about 2.7% according to Coindesk.com.",
+      "limits": "报道将币价下跌与加密风险警告联系起来；引述了政府称目前不构成立即且广泛威胁的限定，不能据此断定警告已证实密码系统被破解。"
+    },
+    {
+      "id": "s-5",
+      "publisher": "新华社",
+      "title": "央行：进一步完善人工智能企业融资支持体系",
+      "url": "http://www.xinhuanet.com/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html",
+      "published": "2026-12-03T06:47:56.000Z",
+      "accessed": "2026-12-04T11:54:15.325Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方通讯社报道",
+      "excerpt": "新华社北京12月3日电（记者任军、吴雨）记者12月3日从中国人民银行获悉，中国人民银行将进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。中国人民银行行长潘功胜12月3日在“人工智能、货币政策和金融稳定”高级别会议上作出上述表示。这一会议由中国人民银行、国际货币基金组织共同在上海举办。\n\n潘功胜说，人工智能对需求和供给的影响可能存在时差，中长期可以提升整体生产率、降低通胀水平，短期内可能拉动投资、推升通胀；人工智能发展对不同国家和地区、不同行业的影响也不均衡。",
+      "limits": "新华社记者引述央行消息，未直接链接央行演讲全文或正式融资细则。"
+    },
+    {
+      "id": "s-6",
+      "publisher": "国际清算银行（BIS）",
+      "title": "Thoughts on several issues of interest to the market",
+      "url": "https://www.bis.org/speeches/20261021-thoughts-several-issues-interest-market",
+      "published": "2026-10-21",
+      "accessed": "2026-12-04T11:54:15.325Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "央行行长讲话原文（BIS刊载）",
+      "excerpt": "In recent years, AI has developed rapidly around the world, with far-reaching impact on productivity, investment, employment, income distribution, and financial stability, among others. Discussions of international organizations and central banks have shed light on several issues that warrant attention.\n\nFirst, there may be a time lag between the demand-side and supply-side effects of AI. In the short term, AI could improve efficiency for market entities, boost investment, and push up inflation, while in the medium to long term, it could raise overall productivity and reduce inflation.\n\nThe PBOC will further improve policy framework to support financing by AI companies. We will focus on key areas including innovation in core technologies and “AI Plus”, and step up diverse financial support for sci-tech innovation.",
+      "limits": "这是2026年10月潘功胜在金融街论坛讲话的BIS刊载版本；用于说明本次表态的政策延续性，不是当日新闻。"
+    },
+    {
+      "id": "s-7",
+      "publisher": "Reuters",
+      "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
+      "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/least-62-killed-indonesias-papua-riots-police-says-2026-12-04/",
+      "published": "2026-12-04T05:43:19.000Z",
+      "accessed": "2026-12-04T11:55:37.808Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "At least 62 people have been killed in riots that broke out in Indonesia's Papua region this week, a police official said on Friday, with rights groups urging the authorities to de-escalate the conflict and protect human rights.\n\nProtests began in several parts of Papua, in Indonesia's east, on Tuesday, and turned into riots after rumours spread that Papuan students in Sulawesi had been killed as they marked the anniversary of Papua's 1961 declaration of independence. Rioters torched buildings and vehicles and attacked other residents, police said.\n\nJohnny Eddizon Isir, the national police spokesperson, told reporters that as of Friday, 62 people had been killed, 69 injured and at least 11,111 residents evacuated.",
+      "limits": "伤亡、伤者与撤离数字来自警方，Reuters称无法独立核实；记者进入巴布亚需要特别许可。"
+    },
+    {
+      "id": "s-8",
+      "publisher": "Reuters（gCaptain转载）",
+      "title": "Iran's Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+      "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+      "published": "2026-12-04T09:40:35.000Z",
+      "accessed": "2026-12-04T11:55:50.800Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Iran’s Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported.\n\nTwo of the tankers were hit in waters north of Oman’s Khasab port and a third in waters off Musandam in the eastern part of the strait, the Guards said, adding that two other tankers traveling alongside them were forced to turn back towards the Gulf. The statement did not identify the vessels or provide further details. Reuters could not independently verify the report.",
+      "limits": "Reuters转述伊朗革命卫队及伊朗国家电视台说法，明确称无法独立核实；船名、船员状况未披露。"
+    },
+    {
+      "id": "s-9",
+      "publisher": "Reuters（Dawn转载）",
+      "title": "India clears bills to expand legislatures, redraw electoral map",
+      "url": "https://www.dawn.com/news/2048906/india-clears-bills-to-expand-legislatures-redraw-electoral-map",
+      "published": "2026-12-04T00:03:50.000Z",
+      "accessed": "2026-12-04T11:58:45.657Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The upper house of India’s parliament approved bills on Thursday to expand legislatures and redraw constituency boundaries, clearing a key hurdle for Prime Minister Narendra Modi’s sweeping electoral overhaul.\n\nThe contentious three-bill package, approved by the lower house on Tuesday, would increase the size of the lower house for the first time in more than 50 years, redraw constituencies for the first time in nearly two decades and allow implementation of a 2023 law to reserve a third of seats in parliament and state assemblies for women.\n\nThe three bills will now become law, although the legislation to expand parliament and state legislatures will also require approval from at least half of India’s state legislatures.",
+      "limits": "Reuters转载报道议会表决；相关宪法修正案仍须至少半数邦批准，未完成全部生效程序。"
+    },
+    {
+      "id": "s-10",
+      "publisher": "印度新闻信息局（PIB）",
+      "title": "Prime Minister celebrates passage of key bills in Parliament ensuring greater representation for women in legislative bodies",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345197&lang=1&reg=1",
+      "published": "2026-12-03T11:00:00.000Z",
+      "accessed": "2026-12-04T11:58:45.657Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "政府公告",
+      "excerpt": "The Prime Minister, Shri Narendra Modi has described the passage of three landmark bills in Parliament- The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; The Delimitation (Second) Bill, 2026; and The Union Territories Laws (Amendment) Second Bill, 2026- as a day that will be remembered forever.\n\nNoting that women are getting greater representation in legislative bodies through these measures, the Prime Minister stated that this development will enrich decision-making, deepen democracy, and harness the full potential of Nari Shakti in realising the dream of a Viksit Bharat.",
+      "limits": "政府公告确认总理对三项法案通过的回应，不含详细投票记录；发布时间按网页标注印度标准时间16:30换算为UTC。"
+    },
+    {
+      "id": "s-11",
+      "publisher": "The Indian Express",
+      "title": "A sea(t) change: 50% more MPs, 33% women, India’s political map to be redrawn",
+      "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/",
+      "published": "2026-12-03",
+      "accessed": "2026-12-04T11:57:15.012Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体背景报道（主新闻时间窗外）",
+      "excerpt": "Parliament on Thursday cleared three Bills to expand the strength of Lok Sabha and State and Union Territories’ (UTs) Assemblies by 50 per cent, implement 33 per cent reservation for women in the legislatures and carry out delimitation of Parliamentary and Assembly constituencies, with Rajya Sabha voting 177 to 65 to clear the constitutional amendment Bill. The other two Bills were cleared by voice vote.\n\nWith the Upper House clearance in the bag, the Constitution (132nd Amendment) Bill, 2026, will require ratification by at least 14 states (half of the total 28 states) before it can be presented for the President’s assent.",
+      "limits": "背景报道页面标注更新于印度标准时间2026年12月3日17:48，按该时间换算已晚于本刊主新闻窗口；仅用其补充票数，主新闻使用窗口内Reuters报道。"
+    },
+    {
+      "id": "s-12",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
+      "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+      "published": "2026-12-04T05:40:45.000Z",
+      "accessed": "2026-12-04T12:00:54.241Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Dec 3 (Reuters) - OpenAI is falling behind internal targets it set for fourth-quarter revenue, the Wall Street Journal reported on Thursday, citing people familiar with the matter.\n\nThe ChatGPT maker ended the month of November with $50 billion in a measure of its annualized revenue, nearly 20% below its internal outlook for the quarter, the report said. OpenAI did not immediately respond to Reuters request for comment outside regular business hours. Reuters could not immediately verify the report.\n\nThe company has struggled to increase its sales since the end of the third quarter, in large part because of the lackluster debut of its latest model, GPT-6.2, the report added.",
+      "limits": "Reuters转述《华尔街日报》援引知情人士的内部目标信息，Reuters称未能即时核实，OpenAI未即时回应；年化收入指标不是单季实际收入。"
+    },
+    {
+      "id": "s-13",
+      "publisher": "CNBC",
+      "title": "OpenAI trails Q4 revenue target, WSJ reports",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "published": "2026-12-04T09:13:38.000Z",
+      "accessed": "2026-12-04T12:00:54.241Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "OpenAI ended the month of November with $50 billion in its measure of annualized revenue — about the same as where it was two months ago -- according to people familiar with the matter cited by the Journal. The total is almost 20% lower than OpenAI’s internal target, the WSJ said.\n\nThe company combines revenue from active subscriptions with an estimate of what customers would spend over a year at their recent rate of product usage. OpenAI did not immediately respond to CNBC’s request for comments.",
+      "limits": "CNBC同样转述《华尔街日报》及未具名知情人士，属于对同一报道的补充说明，不是独立审计财务数据。"
+    },
+    {
+      "id": "s-14",
+      "publisher": "The Guardian",
+      "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+      "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
+      "published": "2026-12-03T19:15:52.000Z",
+      "accessed": "2026-12-04T12:01:59.663Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment.\n\nThe roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police, in a Russian strike that was not preceded by an air raid warning.\n\nVolodymyr Zelenskyy, Ukraine’s president, said a Russian drone had “struck an ordinary shopping centre” and accused Moscow of continuing a bombing campaign that was “trying to disrupt life in cities and communities”.",
+      "limits": "报道依据乌克兰地方官员及警方数据；袭击责任及战场情况处于战争信息环境，事实与各方归因须区分。"
+    },
+    {
+      "id": "s-15",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "Meta faces fines as EU accuses it of failing to protect Facebook, Instagram users from scammers",
+      "url": "https://www.investing.com/news/stock-market-news/meta-faces-fines-as-eu-accuses-it-of-failing-to-protect-facebook-instagram-users-from-scammers-5063875",
+      "published": "2026-12-03T11:05:33.000Z",
+      "accessed": "2026-12-04T12:02:56.603Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "BRUSSELS, Dec 3 (Reuters) - Meta Platforms faces a potential hefty EU fine after the European Commission on Thursday accused the US tech giant of not doing enough to crack down on scammers on its social media services Facebook and Instagram.\n\nThe Commission, which is the EU tech enforcer, said its preliminary findings showed that Meta violated the EU’s Digital Services Act which requires Big Tech to do more to tackle illegal and harmful content on their platforms. The Commission said Meta did not adequately analyse and assess the risk of scam advertisements, including those that use AI-generated or manipulated content impersonating public figures claiming to have profited from investment opportunities.\n\nMeta, which will have a chance to defend itself in the coming months before the Commission issues a final decision, rejected the EU charges.",
+      "limits": "Reuters报道欧委会初步认定而非最终违规决定；Meta否认指控并称已采取反诈骗措施。"
+    },
+    {
+      "id": "s-16",
+      "publisher": "欧盟委员会",
+      "title": "Commission preliminarily finds Meta in breach of the Digital Services Act for failure to protect Instagram and Facebook users from scam advertisements",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2670/IP_26_2670_EN.pdf",
+      "published": "2026-12-03",
+      "accessed": "2026-12-04T12:02:56.603Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方公告",
+      "excerpt": "The European Commission has preliminarily found Meta in breach of the Digital Service Act (DSA) to protect its users from scam advertisements on Facebook and Instagram. The Commission's investigation shows that millions of these deceptive advertisements have generated billions of impressions in the European Union. This has exposed users to a risk of severe financial losses.\n\nThe Commission also preliminarily found that Meta failed to implement proportionate, reasonable, and effective mitigation measures to address this risk. Meta now has the possibility to exercise its right to defence. If the Commission's views are ultimately confirmed, the Commission may issue a non-compliance decision, which can trigger a fine proportionate to the nature, gravity, recurrence and duration of the infringement and reach up to but not more than 6% of the total worldwide annual turnover of the provider.",
+      "limits": "欧委会公告明确为初步认定，Meta仍有答辩权；可能的6%罚款是法律上限，不是已判罚款。"
+    },
+    {
+      "id": "s-17",
+      "publisher": "Associated Press",
+      "title": "EU regulator calls on Meta to overhaul how it handles scam ads on Facebook and Instagram",
+      "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774",
+      "published": "2026-12-03T16:01:04.000Z",
+      "accessed": "2026-12-04T12:02:56.603Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The European Commission — the EU's executive arm — preliminarily found Meta in breach of the Digital Services Act, a now-landmark law aimed at better protecting internet users in its 27-nation bloc. Thursday's announcement is part of a wider investigation the Commission launched in 2024.\n\nAmong its initial findings, the Commission said that Meta did not “properly assess” the severity of scam advertisements on Instagram and Facebook — or specific tactics now repeatedly used by bad actors on these platforms, including ads that feature content generated by artificial intelligence or other manipulation to impersonate public figures.\n\nMeta said that it “firmly” rejected the Commission's findings.",
+      "limits": "AP报道欧委会初步认定及Meta回应；并非最终裁决或独立审计。"
+    },
+    {
+      "id": "s-18",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "Tesla to deliver assisted driving upgrade in China",
+      "url": "https://www.investing.com/news/stock-market-news/tesla-to-deliver-assisted-driving-upgrade-in-china-5066884",
+      "published": "2026-12-04T10:55:13.000Z",
+      "accessed": "2026-12-04T12:05:41.476Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "BEIJING, Dec 4 (Reuters) - Tesla said on Friday that some vehicle models in China will receive its assisted driving functionality, a major step in the company’s long-delayed effort to expand its advanced driver-assistance offering in the country.\n\nSince 2024, Tesla chief executive Elon Musk has repeatedly set, or hinted at, near-term expectations for a broader FSD approval and rollout in China, but those expectations have since slipped.",
+      "limits": "Reuters区分Tesla Assisted Driving与美国版FSD，后者更先进；开通时间是购买交付后的预计2至6周，不代表中国已批准完整FSD。"
+    },
+    {
+      "id": "s-20",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+      "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702",
+      "published": "2026-12-04T10:05:44.000Z",
+      "accessed": "2026-12-04T12:13:16.423Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "PARIS, Dec 4 (Reuters) - The global economy has proved more resilient than expected in the face of this year’s energy shock, the OECD said on Friday as it raised its growth forecasts despite higher oil and gas prices and persistent geopolitical tensions.\n\nIn its latest outlook, the Organisation for Economic Co-operation and Development said it now expects global growth of 3.2% in 2026, rising to 3.3% in both 2027 and 2028. That compares with forecasts of 2.9% and 3.0%, respectively, in its September interim outlook.\n\nOutside the OECD, China is expected to remain a key driver of global growth, although its economy is forecast to slow steadily. The OECD expects growth in the world’s second-largest economy to ease from 4.6% in 2026 to 4.3% in 2027 and 4.1% in 2028. Those forecasts are 0.1 percentage point higher than in September.",
+      "limits": "Reuters转述OECD报告；预测是机构估计而非实际增长，采用报道的全球宏观背景和中国预测，口径以OECD报告为准。"
+    },
+    {
+      "id": "s-21",
+      "publisher": "中国国家统计局",
+      "title": "Preliminary Accounting Results of GDP for the Third Quarter of 2026",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html",
+      "published": "2026-10-21T09:30:00.000Z",
+      "accessed": "2026-12-04T12:09:58.278Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方统计表",
+      "excerpt": "Table 2 Year-on-Year Growth Rate of GDP\n\n| Unit: % | | | | |\n| --- | --- | --- | --- | --- |\n| Year | Q1 | Q2 | Q3 | Q4 |\n| 2025 | 5.4 | 5.2 | 4.8 | 4.5 |\n| 2026 | 5.0 | 4.3 | 4.5 | |\n| Note: The year-on-year growth rate refers to the growth rate over the same period last year. | | | | |\n\nTable 3 Quarter-on-Quarter Growth Rate of GDP\n\n| Unit: % | | | | |\n| --- | --- | --- | --- | --- |\n| Year | Q1 | Q2 | Q3 | Q4 |\n| 2025 | 1.1 | 1.1 | 1.1 | 1.1 |\n| 2026 | 1.3 | 0.9 | 1.2 | |\n| Note: The quarter-on-quarter growth rate refers to the seasonally adjusted growth rate over the previous quarter.",
+      "limits": "实际增速按不变价计算；环比序列为季调数据。最新一期为初步核算，NBS说明季调模型会回修历史环比值。"
+    },
+    {
+      "id": "s-22",
+      "publisher": "OECD",
+      "title": "OECD Economic Outlook, Interim Report September 2026",
+      "url": "https://www.oecd.org/en/publications/2026/09/oecd-economic-outlook-interim-report-september-2026_8312492f/full-report.html",
+      "published": "2026-09-23",
+      "accessed": "2026-12-04T12:11:01.530Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方预测报告（历史版本）",
+      "excerpt": "15. Economic growth in the G20 emerging-market economies is projected to remain broadly stable, though the pattern of growth differs across countries. In China, growth is anticipated to ease further from 5.0% in 2025 to 4.5% in 2026 and 4.2% in 2027, with a gradual rise in headline inflation weighing on consumption at the same time as investment growth is curtailed by the government’s anti-involution policies aimed at curbing excessive capacity.",
+      "limits": "这是2026年9月23日发布的预测版本，用于同一目标年度的预测修订比较，不能与实际GDP序列混为一谈。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "pboc-ai-financing",
+      "category": "政治",
+      "title": "中国央行拟完善人工智能企业融资支持体系，并评估AI对金融稳定的影响",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "潘功胜表示央行将拓宽科技创新融资支持，同时研究AI对增长、货币政策和金融稳定的影响；这表明政策部门开始把AI投融资机会与风险监测并置，但报道没有给出新增融资工具、额度或落地时间表。",
+      "facts": "新华社引述央行消息称，行长潘功胜在央行与IMF于上海共同举办的研讨会上表示，将进一步完善人工智能企业融资支持体系，并研究AI对增长、货币政策和金融稳定的影响。潘功胜10月在金融街论坛已提出完善AI企业融资政策框架，显示本次表述延续既有方向；新华社未披露新增工具、额度或执行期限。",
+      "affected": "人工智能企业、科技创新融资机构及负责监测金融风险的政策部门",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "潘功胜表示央行将拓宽人工智能企业融资支持，并评估AI对经济、货币政策及金融稳定的影响。",
+          "sourceId": "s-1",
+          "quote": "China's central bank will broaden financing support for artificial intelligence companies and further assess how the technology affects economic growth, monetary policy and financial stability, People's Bank of China Governor Pan Gongsheng said on Thursday."
+        },
+        {
+          "text": "潘功胜称AI投资或短期推升投资与通胀，生产率提升则可能在中长期缓解价格压力。",
+          "sourceId": "s-1",
+          "quote": "Pan said that spending on AI could spur investment and lift inflation in the near term, while productivity gains could ease price pressures over the medium to long term."
+        },
+        {
+          "text": "央行行长此前已提出完善AI企业融资政策框架及多元化科技金融支持。",
+          "sourceId": "s-6",
+          "quote": "The PBOC will further improve policy framework to support financing by AI companies. We will focus on key areas including innovation in core technologies and “AI Plus”, and step up diverse financial support for sci-tech innovation."
+        }
+      ],
+      "sections": [
+        {
+          "title": "融资支持与风险评估并行",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "方向并非全新：潘功胜10月已在金融街论坛提出完善AI企业融资政策框架、加强多元科技金融支持；本次央行与IMF会议再次表述这一方向，并补充评估AI对货币政策与金融稳定的要求。由此可将其理解为政策延续与议题扩展，报道没有给出新的工具、额度或落地时间表。"
+          ],
+          "sourceIds": [
+            "s-1",
+            "s-5",
+            "s-6"
+          ]
+        },
+        {
+          "title": "政策落地仍待细则",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应以央行正式文件或具体融资产品公告检验支持体系如何变化，并观察政策表述中提及的短期投资与通胀效应是否转化为可观测数据。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "china-stocks-rally-fades",
+      "category": "金融",
+      "title": "中国股市回吐部分涨幅：沪指跌0.1%，沪深300跌0.4%",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "路透报道，周四沪指与沪深300小幅下跌，先前由国家队增持信号推动的涨势有所消退。受访分析人士将国家队定位为市场安全网而非全面刺激；当日行情体现政策托底预期与增长担忧并存，不能单凭一天回落判断趋势逆转。",
+      "facts": "路透报道，中国沪指周四下跌0.1%，沪深300下跌0.4%，香港恒生指数下跌0.6%。此前北京释放国家队投资者增持信号后，相关指数周五创两年来最大涨幅，并于周一继续上涨。Oxford Economics经济学家Louise Loo认为，国家队更像市场安全网，而非重大刺激的开端。",
+      "affected": "中国股票投资者、上市公司及关注中国资产配置的国际投资者",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "路透报道沪指、沪深300和恒生指数周四分别下跌0.1%、0.4%和0.6%。",
+          "sourceId": "s-2",
+          "quote": "The benchmark Shanghai Composite Index slipped 0.1 percent and the blue-chip CSI300 Index slipped 0.4 percent. The gauges surged the most in two years on Friday after Beijing pledged a bigger role for state-backed investors, and jumped further on Monday. In Hong Kong, the Hang Seng Index ended 0.6 percent lower."
+        },
+        {
+          "text": "Oxford Economics经济学家认为国家队更像市场安全网，而非重大刺激的起点。",
+          "sourceId": "s-2",
+          "quote": "“Beijing’s firmer pledges to rescue its stock market through the newly formalised ‘national team’ look more like a market safety net than the start of significant stimulus,” Louise Loo, economist at Oxford Economics, wrote in a note."
+        }
+      ],
+      "sections": [
+        {
+          "title": "托底信号未消除增长担忧",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "本次小幅回落发生在此前大涨之后，Reuters引述的观点强调国家队支持偏向抑制单边下跌，而不是等同于全面刺激。报道还提及投资者关注明年增长放缓与美国利率对中国资产的影响；这些是市场定价背景，并非当日跌幅的单一因果证明。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        },
+        {
+          "title": "观察后续政策和盈利预期",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "若后续国家队相关政策进一步扩大并改善企业盈利预期，行情表现将不同于仅靠托底预期的短线反弹；还需结合后续指数和宏观数据判断。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "nvidia-huang-senate-hearing",
+      "category": "政治",
+      "title": "参议院两党严厉质询英伟达CEO黄仁勋，并授权必要时传唤商务部长卢特尼克",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "黄仁勋在参议院银行委员会就英伟达芯片疑似流入中国及公司合规接受逾三小时质询；委员会表决授权若商务部长卢特尼克未按期出席，可传唤其作证。议员还质疑黄仁勋未向董事会披露与Megaspeed相关人士的关系，属于听证会中的质询与证词，不能写成已证实违法。",
+      "facts": "美联社报道，英伟达CEO黄仁勋在参议院银行委员会接受两党议员逾三小时质询，议员追问先进AI芯片是否被转运至中国以及公司对相关风险的处理。委员会表决授权若商务部长霍华德·卢特尼克未按计划于12月17日出席，可对其发出传票。黄仁勋称自己从未向英伟达董事会披露相关婚外关系；该报道记录听证内容，并非违法裁决。",
+      "affected": "英伟达及其投资者、AI芯片供应链企业、美国出口管制与国家安全政策相关部门",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "黄仁勋在听证会上受到两党议员逾三小时质询。",
+          "sourceId": "s-3",
+          "quote": "Jensen Huang, one of the world's richest men and CEO of one of the world's most valuable companies, endured more than three hours of hostile questioning Thursday by Democratic and Republican senators."
+        },
+        {
+          "text": "参议员表决授权若卢特尼克未按计划出席，可传唤其作证。",
+          "sourceId": "s-3",
+          "quote": "By the end, the senators voted to approve a subpoena compelling testimony from Secretary of Commerce Howard Lutnick, if the Trump ally fails to appear before the panel as scheduled on Dec. 17."
+        },
+        {
+          "text": "报道记载黄仁勋称自己未向英伟达董事会披露这段关系。",
+          "sourceId": "s-3",
+          "quote": "Huang said he never told Nvidia’s board about the affair."
+        }
+      ],
+      "sections": [
+        {
+          "title": "听证焦点从芯片转运延伸至公司治理",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "AP记录的核心是两党议员把芯片转运风险、管理层对风险的认知及董事会监督放在同一场听证中追问。传唤授权针对商务部长是否按期出席，并非对英伟达或黄仁勋的违法认定；关于芯片流向的指控仍应与公司说法及后续调查区分。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        },
+        {
+          "title": "后续看传唤与调查是否推进",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "可检验节点是卢特尼克是否在12月17日出席、委员会是否实际发出传票，以及政府调查是否公布芯片转运核查结果。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "bitcoin-encryption-warning",
+      "category": "金融",
+      "title": "美国加密风险警告后比特币跌破5.2万美元",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美联社称，美国政府关于AI研究发现密码系统面临潜在风险的警告冲击加密资产市场，比特币周五早间跌至约5.15万美元；同一报道同时引述政府评估，称现有进展尚未构成立即且广泛威胁。币价变动是市场反应，不等于密码已被攻破。",
+      "facts": "美联社报道，比特币周五早间约报5.15万美元，低于周三下午的5.9万美元以上，也明显低于年初约9.7万美元。报道将近期下跌与美国政府发布的加密系统潜在风险警告联系起来；NSA称AI公司报告密码系统面临重大威胁，但NSA、白宫网络主管办公室和CISA的联合声明同时表示，当前进展尚不构成立即且广泛威胁。",
+      "affected": "加密资产持有人、依赖公钥密码保护数据的企业与网络安全部门",
+      "sourceIds": [
+        "s-4"
+      ],
+      "claims": [
+        {
+          "text": "比特币周五早间约报5.15万美元，低于周三下午的5.9万美元以上。",
+          "sourceId": "s-4",
+          "quote": "Bitcoin has dropped below $52,000, down from more than $59,000 Wednesday afternoon, and from roughly $97,000 early this year. Early Friday, it was trading near $51,500, down about 2.7% according to Coindesk.com."
+        },
+        {
+          "text": "美国政府相关机构表示，风险目前并非立即且广泛的密码威胁。",
+          "sourceId": "s-4",
+          "quote": "The advances “do not present an immediate and widespread threat to that cryptography,” the NSA said in a joint statement with the Office of the National Cyber Director and the Cybersecurity and Infrastructure Security Agency."
+        }
+      ],
+      "sections": [
+        {
+          "title": "市场波动不能替代技术验证",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道把比特币跌势与加密风险警告联系起来，但同文明确转述政府认为尚无立即、广泛威胁。因此当日价格下行说明投资者重新评估加密资产的技术与信心风险，不是密码算法已失效的证据。"
+          ],
+          "sourceIds": [
+            "s-4"
+          ]
+        },
+        {
+          "title": "观察风险评估与迁移指引",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "判断风险是否升级，应看NSA及网络安全机构是否发布可验证的技术细节、正式风险等级或迁移期限，并观察市场价格能否在后续交易中稳定。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "papua-riot-deaths",
+      "category": "社会",
+      "title": "印尼巴布亚骚乱至少62人死亡，逾万人撤离",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-02至2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "路透援引印尼警方称，本周巴布亚骚乱至少62人死亡、69人受伤，超过1.1万人撤离；警方称骚乱由学生遇害谣言引发。路透无法独立核实警方统计，且地区采访受限，死亡数字和因果叙述应视为官方说法而非独立确认。",
+      "facts": "路透报道，印尼警方发言人称，截至周五，巴布亚骚乱造成至少62人死亡、69人受伤，至少11,111名居民撤离；死亡与受伤者包括居民、军警。抗议周二开始，谣言称在苏拉威西的巴布亚学生遭杀害后演变为骚乱。警方称已从外地调派约1,900名警员并逮捕两名被指传播谣言者。路透无法独立核实警方伤亡统计。",
+      "affected": "印尼巴布亚地区居民、撤离家庭、地方警察及军方人员",
+      "sourceIds": [
+        "s-7"
+      ],
+      "claims": [
+        {
+          "text": "警方称骚乱已造成62人死亡、69人受伤、至少11,111人撤离，数字未经路透独立核实。",
+          "sourceId": "s-7",
+          "quote": "Johnny Eddizon Isir, the national police spokesperson, told reporters that as of Friday, 62 people had been killed, 69 injured and at least 11,111 residents evacuated."
+        },
+        {
+          "text": "警方称已从巴布亚以外调派约1,900名警员。",
+          "sourceId": "s-7",
+          "quote": "Isir said the national police had sent around 1,900 personnel from outside Papua to the region to help restore order."
+        }
+      ],
+      "sections": [
+        {
+          "title": "信息限制使伤亡数字仍待核实",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "目前能确认的是警方公开给出的伤亡及撤离统计，以及路透明确说明无法独立核实；警方又把骚乱起因归结为学生遇害谣言。由于外媒进入当地受限，数字和事件链都需独立调查佐证，不能把警方归因当作已证实的唯一原因。"
+          ],
+          "sourceIds": [
+            "s-7"
+          ]
+        },
+        {
+          "title": "观察独立调查与人员安全",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续需看印尼国家人权委员会或独立调查是否公布核验结果、撤离人员能否安全返回，以及政府是否回应人权组织要求降级冲突的呼吁。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "hormuz-tanker-mine-claims",
+      "category": "政治",
+      "title": "伊朗称霍尔木兹海峡三艘油轮触雷，路透称尚无法独立核实",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-03至2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "伊朗革命卫队海军称三艘油轮自周四夜间起在霍尔木兹海峡触雷并发生爆炸、起火，另两艘折返；路透无法独立核实，且未获船名与更多细节。该说法指向重要航道安全风险，但不能当作已确认袭船事件。",
+      "facts": "路透报道，伊朗革命卫队海军经伊朗国家电视台称，三艘油轮自周四夜间起在霍尔木兹海峡触雷并发生爆炸和火灾，无法继续航行；另有两艘同行油轮折返。伊朗方面称两艘在阿曼海塞卜港以北遇袭，第三艘在穆桑代姆附近。声明未公布船名或更多细节，路透无法独立核实。",
+      "affected": "通过霍尔木兹海峡的船员、船运企业、能源交易与沿岸安全力量",
+      "sourceIds": [
+        "s-8"
+      ],
+      "claims": [
+        {
+          "text": "伊朗革命卫队称三艘油轮触雷爆炸起火，另两艘同行船只折返。",
+          "sourceId": "s-8",
+          "quote": "Iran’s Revolutionary Guards navy said on Friday that three oil tankers had struck naval mines in the Strait of Hormuz since Thursday night, causing explosions and fires that prevented them from continuing their journey, Iranian state TV reported."
+        },
+        {
+          "text": "路透称无法独立核实伊朗方面说法，且声明未识别船只。",
+          "sourceId": "s-8",
+          "quote": "The statement did not identify the vessels or provide further details. Reuters could not independently verify the report."
+        }
+      ],
+      "sections": [
+        {
+          "title": "航运风险信号尚未独立确认",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "多艘油轮遇雷的说法来自伊朗革命卫队，经国家电视台传播，路透明确表示无法独立核实。若属实将影响战略航道风险评估，但目前缺少船舶身份、船东或独立海事监测方确认，不能将政府声明写成已核实袭击。"
+          ],
+          "sourceIds": [
+            "s-8"
+          ]
+        },
+        {
+          "title": "等待船舶身份与第三方确认",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应核对涉事船名、船旗国、船东或海事安全机构通报，并看海峡通航是否出现可验证的中断或保险成本变化。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "india-delimitation-womens-quota-bills",
+      "category": "政治",
+      "title": "印度议会上院通过扩员、选区重划与女性席位法案",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "印度联邦院通过三项法案，为议会及邦和中央直辖区议会扩员、选区重划与落实女性三分之一席位保留铺路。关键程序尚未完成：宪法修正案还须至少半数邦批准，选区重划也待后续实施程序，因此不能写成配额或新选区已即时生效。",
+      "facts": "路透报道，印度联邦院周四以177票赞成、65票反对通过宪法修正案，另两项法案以口头表决通过。法案拟将人民院及邦和中央直辖区议会席位增加50%，重划选区，并为女性预留三分之一席位。印度政府新闻信息局也确认三项法案通过；路透指出宪法修正案仍需至少半数邦批准，现阶段尚非全部制度变更已生效。",
+      "affected": "印度选民、女性参政者、各邦代表及将受选区边界调整影响的议员和政党",
+      "sourceIds": [
+        "s-9"
+      ],
+      "claims": [
+        {
+          "text": "联邦院通过三项法案，宪法修正案表决为177票赞成、65票反对，另两项以口头表决通过。",
+          "sourceId": "s-11",
+          "quote": "Parliament on Thursday cleared three Bills to expand the strength of Lok Sabha and State and Union Territories’ (UTs) Assemblies by 50 per cent, implement 33 per cent reservation for women in the legislatures and carry out delimitation of Parliamentary and Assembly constituencies, with Rajya Sabha voting 177 to 65 to clear the constitutional amendment Bill. The other two Bills were cleared by voice vote."
+        },
+        {
+          "text": "宪法修正案须至少半数邦批准后才能提交总统批准。",
+          "sourceId": "s-9",
+          "quote": "With the Upper House clearance in the bag, the Constitution (132nd Amendment) Bill, 2026, will require ratification by at least 14 states (half of the total 28 states) before it can be presented for the President’s assent."
+        }
+      ],
+      "sections": [
+        {
+          "title": "议会通过不等于制度立即生效",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "法案组合把扩员、选区重划和女性席位保留捆绑推进，扩大代表人数的同时也会影响各邦政治代表安排。程序上，宪法修正案仍须至少14个邦批准；法案是否最终生效及选区如何划定，仍取决于后续批准、总统批准和委员会工作。"
+          ],
+          "sourceIds": [
+            "s-9",
+            "s-10",
+            "s-11"
+          ]
+        },
+        {
+          "title": "关注各邦批准与边界方案",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "接下来可核验的节点包括至少14个邦的批准、总统签署及官方公报公布，以及划界委员会是否成立并公开选区安排；在这些步骤完成前，女性席位比例和新边界不应表述为已实施。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "openai-q4-revenue-target",
+      "category": "经济",
+      "title": "OpenAI年化收入约500亿美元，低于内部第四季度目标近两成",
+      "published": "2026-12-04",
+      "eventDate": "2026-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "路透转述《华尔街日报》称，OpenAI截至11月底的年化收入指标约500亿美元，与两个月前大致持平，较内部第四季度目标低近20%。这是基于订阅收入和近期使用率外推的年化指标，不是单季确认收入；报道引用未具名知情人士，Reuters未能即时核实，公司也未即时回应。",
+      "facts": "路透援引《华尔街日报》报道称，OpenAI截至11月底的年化收入指标约为500亿美元，较内部第四季度目标低近20%，且大致与两个月前的水平持平。CNBC说明该指标结合活跃订阅收入及按近期产品使用率推算的一年收入。Reuters称未能即时核实，OpenAI未即时回应；该指标不等同于第四季度实际营收。",
+      "affected": "OpenAI员工与投资者、AI基础设施供应商及评估生成式AI商业化的市场参与者",
+      "sourceIds": [
+        "s-12"
+      ],
+      "claims": [
+        {
+          "text": "路透转述《华尔街日报》称OpenAI 11月底年化收入指标为500亿美元，低于内部第四季度目标近20%。",
+          "sourceId": "s-12",
+          "quote": "The ChatGPT maker ended the month of November with $50 billion in a measure of its annualized revenue, nearly 20% below its internal outlook for the quarter, the report said."
+        },
+        {
+          "text": "该指标大致与两个月前相同，按订阅收入和近期使用率外推。",
+          "sourceId": "s-13",
+          "quote": "OpenAI ended the month of November with $50 billion in its measure of annualized revenue — about the same as where it was two months ago -- according to people familiar with the matter cited by the Journal. The total is almost 20% lower than OpenAI’s internal target, the WSJ said."
+        },
+        {
+          "text": "Reuters称无法即时核实报道，OpenAI未即时回应。",
+          "sourceId": "s-12",
+          "quote": "OpenAI did not immediately respond to Reuters request for comment outside regular business hours. Reuters could not immediately verify the report."
+        }
+      ],
+      "sections": [
+        {
+          "title": "年化指标趋平，且与季度营收不可混用",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "若报道数字准确，11月底年化收入指标与两个月前大致持平，说明近期增长较公司内部目标放缓；但指标把当下订阅收入与近期使用率外推为全年，不能视为季度财报确认收入。现有依据来自未具名人士转述，Reuters也明确说无法即时核实。"
+          ],
+          "sourceIds": [
+            "s-12",
+            "s-13"
+          ]
+        },
+        {
+          "title": "等待公司披露与后续实际收入",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续需看OpenAI是否公布可比的实际季度营收、年化指标定义及内部目标口径，并观察下一期数据是否证实停滞还是短期波动。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "kyiv-mall-strike",
+      "category": "社会",
+      "title": "基辅购物中心遭袭致死伤，乌方称俄军连续第三天轰炸首都",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "《卫报》报道，基辅奥博隆区Oasis购物中心遭袭，造成4人死亡、26人受伤；基辅全市当天袭击共造成5人死亡，19人住院。数字来自当地警方及市方，乌方将袭击归于俄罗斯；报道亦提到俄方否认此前一处袭击责任，战争现场信息仍需审慎归因。",
+      "facts": "《卫报》更新报道说，基辅Oasis购物中心中央大厅屋顶在上午9时前遭袭，造成4人死亡、26人受伤；市方称周四基辅各处袭击共5人死亡、19人住院。乌克兰总统泽连斯基称俄罗斯无人机击中购物中心。报道还记载俄罗斯否认对周三歌剧院及德国使馆附近袭击负责，但该否认针对前一日事件，不改变本次购物中心报道中的归因。",
+      "affected": "基辅居民、购物中心工作人员与顾客、当地急救及防空力量",
+      "sourceIds": [
+        "s-14"
+      ],
+      "claims": [
+        {
+          "text": "《卫报》报道周四袭击造成5人死亡、19人住院，购物中心袭击造成4人死亡、26人受伤。",
+          "sourceId": "s-14",
+          "quote": "Russia has bombed Kyiv for the third day in a row, striking a shopping centre in the north of the Ukrainian capital and elsewhere in attacks that killed five people and led to 19 being taken to hospital for treatment.\n\nThe roof above a central lobby of the Oasis mall in the Obolon district was hit before 9am, killing four and injuring 26, according to the city’s police"
+        },
+        {
+          "text": "泽连斯基称俄罗斯无人机击中普通购物中心。",
+          "sourceId": "s-14",
+          "quote": "Volodymyr Zelenskyy, Ukraine’s president, said a Russian drone had “struck an ordinary shopping centre”"
+        }
+      ],
+      "sections": [
+        {
+          "title": "民用商业设施成为袭击现场",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道援引警方称，购物中心屋顶受击后造成4死26伤；全市数字则是当天5死、19人住院，二者口径不同，不能混为一组。商场遭袭反映首都民用空间持续暴露于空袭风险，但对武器类型、目标及责任的独立核验仍受战时信息环境限制。"
+          ],
+          "sourceIds": [
+            "s-14"
+          ]
+        },
+        {
+          "title": "关注救治、调查与防空变化",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应以基辅警方和紧急服务部门更新核对伤亡与损毁，并观察德国等盟国新增防空支援是否落实；不能仅依据单次袭击推断防空体系整体变化。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "meta-eu-scam-ads-proceeding",
+      "category": "经济",
+      "title": "欧盟初步认定Meta未充分遏制诈骗广告，后续罚款上限可达全球营收6%",
+      "published": "2026-12-03",
+      "eventDate": "2026-12-03",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "欧委会对Facebook和Instagram诈骗广告作出《数字服务法》初步违规认定，指其风险评估和治理措施不足；这不是最终裁决，Meta否认指控并可答辩。若最终认定成立，法律允许罚款最高达全球年营收6%，但目前并未作出处罚决定。",
+      "facts": "路透报道，欧委会初步认定Meta未充分评估及治理Facebook、Instagram上的诈骗广告风险，部分广告借AI生成或篡改名人形象诱导投资。欧委会公告称相关欺诈广告在欧盟获得数十亿次展示，并提出广告主核验、简化举报及与银行共享可疑信号等措施。Meta否认初步认定并称已移除诈骗账号和广告；公司仍有答辩权，罚款尚未决定。",
+      "affected": "Facebook和Instagram用户、数字广告市场、Meta及其广告客户",
+      "sourceIds": [
+        "s-17"
+      ],
+      "claims": [
+        {
+          "text": "欧委会初步认定Meta的诈骗广告风险评估与缓解措施不足。",
+          "sourceId": "s-17",
+          "quote": "The European Commission — the EU's executive arm — preliminarily found Meta in breach of the Digital Services Act, a now-landmark law aimed at better protecting internet users in its 27-nation bloc."
+        },
+        {
+          "text": "若欧委会最终认定成立，潜在罚款上限可达Meta全球年营业额的6%，目前仍为初步程序。",
+          "sourceId": "s-17",
+          "quote": "If Thursday's findings are “ultimately confirmed,” the Commission said it may fine Meta up to 6% of its annual global revenue."
+        },
+        {
+          "text": "Meta否认欧委会指控，并称去年移除1.59亿条诈骗广告。",
+          "sourceId": "s-17",
+          "quote": "Meta said that it “firmly” rejected the Commission's findings."
+        }
+      ],
+      "sections": [
+        {
+          "title": "程序进入初步认定而非处罚阶段",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "欧委会以《数字服务法》追究平台风险评估和减害义务，争议焦点包括名人冒充广告、虚假账号及举报渠道。当前仍是初步认定，Meta可答辩；6%是法规允许的最高罚款比例，不是本案已判金额。Meta反驳称去年已移除大量诈骗广告，双方数据口径尚未由最终决定裁定。"
+          ],
+          "sourceIds": [
+            "s-17",
+            "s-16"
+          ]
+        },
+        {
+          "title": "关注最终认定与平台整改",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续节点是Meta提交答辩、欧盟是否确认违规并要求具体整改，以及最终罚款是否启动；另可观察广告主核验和银行风险信号共享是否实际落实。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "tesla-china-assisted-driving",
+      "category": "科技",
+      "title": "特斯拉在华推出部分车型辅助驾驶套件，完整FSD审批仍未确认",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "特斯拉中国官网列出部分适配车型，车主交付并购买套件后预计2至6周完成开通准备；Reuters指出该功能不及美国版FSD，马斯克所称中国完整FSD审批仍只是预计12月获得。该更新是辅助驾驶产品推进，不等同于自动驾驶获批或已全面开放。",
+      "facts": "Reuters报道，特斯拉称中国部分车型将获得辅助驾驶功能，完成交付并购买套件后预计2至6周可准备开通。Reuters称该系统功能弱于美国版FSD；马斯克此前预计中国完整FSD审批可能于12月取得，但报道未确认监管已批准。此次消息是产品推进，不等同于完整FSD获批或全面开放。",
+      "affected": "符合车型条件的中国Tesla车主、潜在购车者及道路安全监管与使用者",
+      "sourceIds": [
+        "s-18"
+      ],
+      "claims": [
+        {
+          "text": "Tesla称中国部分车型将获得辅助驾驶功能，购车套件后预计2至6周准备开通。",
+          "sourceId": "s-18",
+          "quote": "Tesla said on Friday that some vehicle models in China will receive its assisted driving functionality, a major step in the company’s long-delayed effort to expand its advanced driver-assistance offering in the country."
+        },
+        {
+          "text": "Reuters称中国功能弱于美国版FSD，完整审批仍是马斯克预期而非已确认事实。",
+          "sourceId": "s-18",
+          "quote": "Tesla Assisted Driving, which offers features similar to those marketed as Full Self-Driving but is less advanced than the version available in the United States, was previously briefly delivered in February 2025 in China but a full rollout was soon suspended pending regulatory approval."
+        },
+        {
+          "text": "Tesla中国说明该功能需驾驶员监管，不能视为自动驾驶。",
+          "sourceId": "s-18",
+          "quote": "Tesla Assisted Driving, which offers features similar to those marketed as Full Self-Driving but is less advanced than the version available in the United States"
+        }
+      ],
+      "sections": [
+        {
+          "title": "产品升级与监管审批需分开理解",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "Reuters称此次是Tesla Assisted Driving辅助驾驶功能的推进，且弱于美国版FSD；完整FSD仍待中国监管批准。由此不能把本次更新称为完整FSD正式获批或全面开放。"
+          ],
+          "sourceIds": [
+            "s-18"
+          ]
+        },
+        {
+          "title": "观察车型覆盖与实际激活进度",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "未来两至六周可核验符合条件车辆是否按计划完成开通、后续适配车型是否扩展，以及监管部门是否对更完整的FSD功能作出正式审批。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "oecd-china-growth-forecast-revision",
+      "category": "经济",
+      "title": "OECD上调中国2026、2027年增长预测各0.1个百分点，实际同比增速仍低于上年同期",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "OECD将中国2026年和2027年增长预测分别上调至4.6%和4.3%，较9月版本各高0.1个百分点；2028年预测为4.1%。这不是实际增长转强的证据：国家统计局数据显示，2026年三季度实际GDP同比增4.5%，低于2025年同期4.8%，但季调环比增速从二季度0.9%回升至1.2%。",
+      "facts": "Reuters报道，OECD将中国2026、2027年增长预测分别上调至4.6%和4.3%，比9月预测各高0.1个百分点，2028年预测为4.1%。国家统计局实际数据则显示，2026年三季度GDP同比增4.5%，较二季度4.3%回升，但低于2025年三季度4.8%；季调环比增速由二季度0.9%升至1.2%。预测上调与当季实际增速是不同指标。",
+      "affected": "中国政策制定者、企业投资者、家庭与跟踪中国增长前景的国际机构",
+      "sourceIds": [
+        "s-20"
+      ],
+      "claims": [
+        {
+          "text": "OECD将中国2026、2027、2028年GDP增速分别预测为4.6%、4.3%、4.1%，前两年较9月预测各上调0.1个百分点。",
+          "sourceId": "s-20",
+          "quote": "The OECD expects growth in the world’s second-largest economy to ease from 4.6% in 2026 to 4.3% in 2027 and 4.1% in 2028. Those forecasts are 0.1 percentage point higher than in September."
+        },
+        {
+          "text": "NBS实际GDP同比增速从2026年二季度4.3%回升至三季度4.5%，但仍低于2025年三季度4.8%。",
+          "sourceId": "s-21",
+          "quote": "| 2025 | 5.4 | 5.2 | 4.8 | 4.5 |\n| 2026 | 5.0 | 4.3 | 4.5 | |"
+        },
+        {
+          "text": "NBS季调环比增速从2026年二季度0.9%回升至三季度1.2%，上年同期为1.1%。",
+          "sourceId": "s-21",
+          "quote": "| 2025 | 1.1 | 1.1 | 1.1 | 1.1 |\n| 2026 | 1.3 | 0.9 | 1.2 | |"
+        }
+      ],
+      "sections": [
+        {
+          "title": "预测上修与实际走势分开看",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "OECD把2026、2027年预测各上调0.1个百分点，意味着对全年增长的判断较9月略乐观，不等于已实现季度增速上升。NBS实际序列显示同比增速在2026年一季度5.0%、二季度4.3%后，三季度回到4.5%；季调环比也从0.9%回升至1.2%，说明二季度放缓后出现部分反弹，但同比仍低于2025年三季度的4.8%。"
+          ],
+          "sourceIds": [
+            "s-20",
+            "s-21",
+            "s-22"
+          ]
+        },
+        {
+          "title": "能源冲击缓和是预测成立条件之一",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "OECD报告把增长韧性归因于AI相关投资、贸易和对能源冲击的适应，同时提示能源供应扰动仍构成下行风险。后续应核验实际GDP、能源价格和AI相关生产贸易是否支持预测，而不能把预测上调直接当作家庭收入或企业盈利改善。"
+          ],
+          "sourceIds": [
+            "s-20"
+          ]
+        }
+      ],
+      "history": {
+        "status": "complete",
+        "interpretation": "实际季度数据表明中国GDP同比增速从2025年三季度4.8%降至2026年三季度4.5%，但2026年三季度比二季度4.3%回升；季调环比从0.9%回升至1.2%，也高于2025年三季度1.1%，显示二季度放缓后出现反弹而非同比趋势完全恢复。OECD把2026和2027年预测各上调0.1个百分点；这是同一目标年度预测版本之差，不是实际GDP环比或同比增速。2028年4.1%没有在所读9月版本中找到可比预测。",
+        "series": [
+          {
+            "id": "cn-gdp-yoy",
+            "metric": "中国实际GDP同比增速",
+            "unit": "%",
+            "measure": "growth-rate",
+            "kind": "observed",
+            "frequency": "quarterly",
+            "basis": "NBS按不变价计算的季度GDP同比增速；季度值，与上年同季比较；Q3 2026为初步核算版本。",
+            "points": [
+              {
+                "period": "2025-Q3",
+                "value": 4.8,
+                "sourceId": "s-21",
+                "quote": "| 2025 | 5.4 | 5.2 | 4.8 | 4.5 |"
+              },
+              {
+                "period": "2025-Q4",
+                "value": 4.5,
+                "sourceId": "s-21",
+                "quote": "| 2025 | 5.4 | 5.2 | 4.8 | 4.5 |"
+              },
+              {
+                "period": "2026-Q1",
+                "value": 5,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 5.0 | 4.3 | 4.5 | |"
+              },
+              {
+                "period": "2026-Q2",
+                "value": 4.3,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 5.0 | 4.3 | 4.5 | |"
+              },
+              {
+                "period": "2026-Q3",
+                "value": 4.5,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 5.0 | 4.3 | 4.5 | |"
+              }
+            ]
+          },
+          {
+            "id": "cn-gdp-qoq",
+            "metric": "中国实际GDP季调环比增速",
+            "unit": "%",
+            "measure": "growth-rate",
+            "kind": "observed",
+            "frequency": "quarterly",
+            "basis": "NBS按不变价计算，季节调整后与上一季度比较；历史值可能随季调模型回修。",
+            "points": [
+              {
+                "period": "2025-Q3",
+                "value": 1.1,
+                "sourceId": "s-21",
+                "quote": "| 2025 | 1.1 | 1.1 | 1.1 | 1.1 |"
+              },
+              {
+                "period": "2025-Q4",
+                "value": 1.1,
+                "sourceId": "s-21",
+                "quote": "| 2025 | 1.1 | 1.1 | 1.1 | 1.1 |"
+              },
+              {
+                "period": "2026-Q1",
+                "value": 1.3,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 1.3 | 0.9 | 1.2 | |"
+              },
+              {
+                "period": "2026-Q2",
+                "value": 0.9,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 1.3 | 0.9 | 1.2 | |"
+              },
+              {
+                "period": "2026-Q3",
+                "value": 1.2,
+                "sourceId": "s-21",
+                "quote": "| 2026 | 1.3 | 0.9 | 1.2 | |"
+              }
+            ]
+          },
+          {
+            "id": "cn-gdp-forecast-2026",
+            "metric": "中国实际GDP年度增速预测（目标2026年）",
+            "unit": "%",
+            "measure": "growth-rate",
+            "kind": "forecast",
+            "frequency": "vintage",
+            "basis": "OECD对中国实际GDP同比年度增长的预测；按预测发布版本比较，非实际值。",
+            "points": [
+              {
+                "period": "2026-09-23 OECD forecast for target 2026",
+                "value": 4.5,
+                "sourceId": "s-22",
+                "quote": "In China, growth is anticipated to ease further from 5.0% in 2025 to 4.5% in 2026 and 4.2% in 2027, with a gradual rise in headline inflation weighing on consumption at the same time as investment growth is curtailed by the government’s anti-involution policies aimed at curbing excessive capacity."
+              },
+              {
+                "period": "2026-12-04 OECD forecast for target 2026",
+                "value": 4.6,
+                "sourceId": "s-20",
+                "quote": "The OECD expects growth in the world’s second-largest economy to ease from 4.6% in 2026 to 4.3% in 2027 and 4.1% in 2028."
+              }
+            ]
+          },
+          {
+            "id": "cn-gdp-forecast-2027",
+            "metric": "中国实际GDP年度增速预测（目标2027年）",
+            "unit": "%",
+            "measure": "growth-rate",
+            "kind": "forecast",
+            "frequency": "vintage",
+            "basis": "OECD对中国实际GDP同比年度增长的预测；按预测发布版本比较，非实际值。",
+            "points": [
+              {
+                "period": "2026-09-23 OECD forecast for target 2027",
+                "value": 4.2,
+                "sourceId": "s-22",
+                "quote": "In China, growth is anticipated to ease further from 5.0% in 2025 to 4.5% in 2026 and 4.2% in 2027, with a gradual rise in headline inflation weighing on consumption at the same time as investment growth is curtailed by the government’s anti-involution policies aimed at curbing excessive capacity."
+              },
+              {
+                "period": "2026-12-04 OECD forecast for target 2027",
+                "value": 4.3,
+                "sourceId": "s-20",
+                "quote": "The OECD expects growth in the world’s second-largest economy to ease from 4.6% in 2026 to 4.3% in 2027 and 4.1% in 2028."
+              }
+            ]
+          },
+          {
+            "id": "cn-gdp-forecast-2028",
+            "metric": "中国实际GDP年度增速预测（目标2028年）",
+            "unit": "%",
+            "measure": "growth-rate",
+            "kind": "forecast",
+            "frequency": "vintage",
+            "basis": "OECD对中国实际GDP同比年度增长的预测；OECD 2026-12-04版本，未找到同目标期的9月预测。",
+            "points": [
+              {
+                "period": "2026-12-04 OECD forecast for target 2028",
+                "value": 4.1,
+                "sourceId": "s-20",
+                "quote": "The OECD expects growth in the world’s second-largest economy to ease from 4.6% in 2026 to 4.3% in 2027 and 4.1% in 2028."
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "seriesId": "cn-gdp-yoy",
+            "from": "2026-Q2",
+            "to": "2026-Q3",
+            "method": "percentage-points",
+            "label": "实际GDP同比增速与上一季度同比增速之差（非GDP环比增速）"
+          },
+          {
+            "seriesId": "cn-gdp-yoy",
+            "from": "2025-Q3",
+            "to": "2026-Q3",
+            "method": "percentage-points",
+            "label": "实际GDP同比增速与上年同季同比增速之差（非GDP同比增速本身）"
+          },
+          {
+            "seriesId": "cn-gdp-qoq",
+            "from": "2026-Q2",
+            "to": "2026-Q3",
+            "method": "percentage-points",
+            "label": "季调GDP环比增速与上一季度环比增速之差"
+          },
+          {
+            "seriesId": "cn-gdp-qoq",
+            "from": "2025-Q3",
+            "to": "2026-Q3",
+            "method": "percentage-points",
+            "label": "季调GDP环比增速与上年同季环比增速之差"
+          },
+          {
+            "seriesId": "cn-gdp-forecast-2026",
+            "from": "2026-09-23 OECD forecast for target 2026",
+            "to": "2026-12-04 OECD forecast for target 2026",
+            "method": "percentage-points",
+            "label": "OECD对2026年中国GDP增速预测的版本修订"
+          },
+          {
+            "seriesId": "cn-gdp-forecast-2027",
+            "from": "2026-09-23 OECD forecast for target 2027",
+            "to": "2026-12-04 OECD forecast for target 2027",
+            "method": "percentage-points",
+            "label": "OECD对2027年中国GDP增速预测的版本修订"
+          }
+        ]
+      }
+    }
+  ]
+}
