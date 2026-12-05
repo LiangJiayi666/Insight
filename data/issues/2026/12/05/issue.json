@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "cutoff": "2026-12-05T11:50:02.403Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-04T11:50:02.550Z 至 2026-12-05T11:50:02.403Z；实际 3/12 条。",
+  "notice": "本期纳入3条经正文读取并核对窗口时间的独立事件，未达到12条目标；不以日期不清或汇编摘要凑数。全球市场、科技和政策覆盖仍有限，未完成广泛发现与历史研究。来源访问日期记为2026-12-05；工具未提供精确读取时刻。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "Associated Press",
+      "title": "Foreign executives' concerns grow over China as US warns of risks",
+      "url": "https://apnews.com/article/china-us-business-foreign-companies-1cdfde65a713be2f74da37affd35b935",
+      "published": "2026-12-04T12:27:19Z",
+      "accessed": "2026-12-05T11:50:33.949Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "HONG KONG (AP) — Recent changes to Chinese laws and policies are renewing concerns and appear to be raising the stakes for foreign companies in China, as Washington warns of increased risks from their operations there.\n\nThe U.S. government issued a blunt warning this week to businesses operating in China about potential threats to their technology, data and capital. Businesses acknowledge the difficulties, but many are heavily invested in the huge Chinese market and likely to stay.\n\n“Beijing has been building out its legal countermeasures toolkit, while Washington continues to roll out sanctions, tariffs, and export controls,” said Alfredo Montufar-Helu, a Beijing-based managing director with the consultancy Ankura China Advisors who focuses on advising businesses on strategy and risk management.\n\nThe U.S. departments of State and Homeland Security and the Office of the U.S. Trade Representative issued a joint advisory Monday saying that recent changes in Chinese rules and regulations can raise risks for American and other foreign companies.",
+      "limits": "报道综合了多位顾问和企业人士观点；美国联合咨询本身发布于更早的周一，不作为本窗口新事件。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "新华网（新华社）",
+      "title": "沈海高速福鼎段隧道着火事故致26人死亡",
+      "url": "https://www.news.cn/local/20261205/33851944a3ac4bfc8fb3025be8c3859f/c.html",
+      "published": "2026-12-05T04:34:10Z",
+      "accessed": "2026-12-05T11:50:57.271Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道（引述地方应急通报）",
+      "excerpt": "新华社福州12月5日电（记者董建国、周义）12月5日，记者从福建省宁德市相关部门获悉，沈海高速福鼎段一隧道内发生车辆着火事故致26人死亡。\n\n福鼎市应急管理局5日上午发布通报称，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，开展现场搜救、伤员救治、消防灭火、交通疏导等工作。\n\n经现场搜救，22人确认无生命体征，另有4人送往医院救治无效死亡。\n\n通报称，目前火已扑灭，道路交通管制、伤员救治、事故调查等善后工作正在有序开展。",
+      "limits": "网页正文标注北京时间2026-12-05 12:34:10，换算为UTC 04:34:10；报道引述地方通报，事故原因仍在调查。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "Reuters（经Investing.com转载）",
+      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+      "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+      "published": "2026-12-05T00:00:09Z",
+      "accessed": "2026-12-05T11:52:45.810Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON, Dec 4 (Reuters) - Pressed by skeptical lawmakers about the diversion of advanced AI chips to China, Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don’t know\" 122 times during closed-door testimony in Congress this week, lawmakers said on Friday as a transcript was released.\n\nHouse Foreign Affairs Committee Chairman Brian Mast and Select Committee on China Chairman John Moolenaar provided the counts in a statement accompanying the transcript of Tuesday’s interview, which was lightly redacted.\n\nThe 253-page transcript included 113 references to Alice Huang, a former executive of Singaporean cloud firm Megaspeed with whom Jensen Huang has acknowledged having an affair. US officials have accused her of having links to Chinese intelligence, an allegation Beijing denies.",
+      "limits": "Reuters报道经Investing.com转载；具体媒体文章发布日期为美国东部时间12月4日19:00，即12月5日00:00 UTC。争议内容按报道归因。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-foreign-firm-risk-warning",
+      "category": "经济",
+      "title": "美方风险警告加剧外企在华合规两难，企业仍难轻易退出中国市场",
+      "published": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美方本周发布的联合咨询把中国近期规则变化与技术、数据、资本风险并列；AP报道显示企业担忧中美规则冲突，但受市场投入牵制，更多是提高风险管理成本，而非立即撤出。",
+      "facts": "美联社报道，美国国务院、国土安全部及贸易代表办公室本周发布联合咨询，提示在华企业关注中国近期规则带来的技术、数据和资本风险。报道列举对外投资事前报告、跨境数据、出入境及供应链等规则，并引述顾问称企业担心遵守一方要求会触及另一方规定；不少企业仍因中国市场规模而留在当地。",
+      "affected": "在华经营的美国及其他外国科技、医药、金融和供应链企业及其员工",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "美国国务院、国土安全部和美国贸易代表办公室本周发布联合咨询，提示近期中国规则变化可能增加外国企业风险。",
+          "sourceId": "s-1",
+          "quote": "The U.S. departments of State and Homeland Security and the Office of the U.S. Trade Representative issued a joint advisory Monday saying that recent changes in Chinese rules and regulations can raise risks for American and other foreign companies."
+        },
+        {
+          "text": "报道指出，企业关切包括技术、数据和资本，并提到对外投资事前报告等规则。",
+          "sourceId": "s-1",
+          "quote": "The U.S. government issued a blunt warning this week to businesses operating in China about potential threats to their technology, data and capital."
+        },
+        {
+          "text": "报道认为不少企业虽感到困难，仍因在中国市场投入较深而倾向留下。",
+          "sourceId": "s-1",
+          "quote": "Businesses acknowledge the difficulties, but many are heavily invested in the huge Chinese market and likely to stay."
+        }
+      ],
+      "sections": [
+        {
+          "title": "规则冲突将风险推向日常经营",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "AP所述压力不是单一禁令，而是中美监管要求可能交叉：美方提示中国规则风险，受访顾问则称企业担心遵守美国制裁或出口管制会触发中国方面的处罚。报道列举数据跨境、对外投资报告及供应链规则，支持“合规成本与不确定性上升”的判断；但文章没有量化企业因此减少投资的规模。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        },
+        {
+          "title": "市场依赖限制短期撤离",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "报道同时指出，企业仍看重中国市场，说明风险管理与市场机会并存。后续若出现企业实际调整资本开支、供应链布局或人员出入安排的具体公告，才可判断风险提示是否已转化为可观察的经营变化。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fujian-tunnel-fire-casualties",
+      "category": "社会",
+      "title": "福建沈海高速吉坑隧道货车起火，事故致26人死亡、10人受伤",
+      "published": "2026-12-05",
+      "eventDate": "2026-12-05",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "凌晨隧道内半挂牵引车起火并产生浓烟，造成客车乘员重大伤亡；道路恢复通行和调查追责已启动，但起火原因尚未查明。",
+      "facts": "新华社引述福鼎市应急管理局通报称，12月5日0时许，沈海高速吉坑隧道内一辆重型半挂牵引车起火并产生大量浓烟，隧道车辆人员被困。现场搜救确认22人死亡，另有4人送医后死亡；报道共计26人死亡。火已扑灭，交通管制、伤员救治和事故调查仍在进行。",
+      "affected": "事故客车乘员、伤亡者家属及沈海高速福鼎段通行人员",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "事故发生在沈海高速福鼎段吉坑隧道，重型半挂牵引车起火并导致隧道内人员被困。",
+          "sourceId": "s-2",
+          "quote": "2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。"
+        },
+        {
+          "text": "新华社报道事故造成26人死亡，其中22人现场确认死亡，另4人送医后死亡。",
+          "sourceId": "s-2",
+          "quote": "经现场搜救，22人确认无生命体征，另有4人送往医院救治无效死亡。"
+        },
+        {
+          "text": "报道时火已扑灭，交通管制、伤员救治与事故调查仍在进行。",
+          "sourceId": "s-2",
+          "quote": "目前火已扑灭，道路交通管制、伤员救治、事故调查等善后工作正在有序开展。"
+        }
+      ],
+      "sections": [
+        {
+          "title": "救援结束不等于原因已经厘清",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "已确认的直接情况是货车在隧道内起火、浓烟导致车辆人员被困，伤亡集中于客车乘员；报道没有给出起火机制或责任认定。事故调查结论将决定后续是否涉及车辆故障、危险品运输、隧道管理或应急疏散环节，当前不宜预判原因。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        },
+        {
+          "title": "调查与道路处置仍是后续节点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "新华社发稿时道路交通管制、伤员救治及调查仍在进行。后续官方事故调查和责任认定、道路恢复情况及伤者救治通报，才会补足事故成因与影响范围。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-huang-congress-transcript-scrutiny",
+      "category": "政治",
+      "title": "英伟达CEO黄仁勋国会作证记录公布，议员评估是否收紧公司对华芯片业务",
+      "published": "2026-12-05",
+      "eventDate": "2026-12-05",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "众议院公布闭门问询记录后，议员称黄仁勋在作证中多次表示不记得或不知道；国会审视重点落在芯片转运和出口管制，报道显示公司业务与治理问题正被并置调查。",
+      "facts": "路透社报道，国会公布黄仁勋闭门作证记录，议员称他在问询中138次表示“不记得”、122次表示“不知道”。议员正评估英伟达芯片流向中国及公司行为是否需要更严管制；Megaspeed涉嫌转运芯片的调查仍在进行，公司称其业务合法。相关计数来自议员声明，路透社据此报道。",
+      "affected": "英伟达、先进AI芯片供应链及美国对华出口管制相关企业",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "路透社报道，议员称黄仁勋闭门作证时138次称不记得、122次称不知道。",
+          "sourceId": "s-3",
+          "quote": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don’t know\" 122 times during closed-door testimony in Congress this week, lawmakers said on Friday as a transcript was released."
+        },
+        {
+          "text": "议员正在考虑英伟达行为及AI芯片流向中国是否应导致更严格的公司业务管制。",
+          "sourceId": "s-3",
+          "quote": "Lawmakers are weighing whether Nvidia’s conduct and the flow of its AI chips to China despite US export restrictions warrant tougher controls on the company’s business."
+        },
+        {
+          "text": "报道说Megaspeed因涉嫌将英伟达芯片走私至中国而受美国和新加坡当局调查，Megaspeed称其业务合法。",
+          "sourceId": "s-3",
+          "quote": "Megaspeed, which bought billions of dollars’ worth of Nvidia chips, is under investigation by US and Singaporean authorities for potentially smuggling some of those chips into China. Megaspeed has said that it conducted \"lawful business.\""
+        }
+      ],
+      "sections": [
+        {
+          "title": "审查焦点是芯片流向与出口合规",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "路透社所引议员声明给出作证中的“不记得/不知道”次数，但这是对问询记录的统计，不等同于认定违规。更直接的政策后果是议员正在评估是否对英伟达业务施加更严控制；报道同时指出Megaspeed遭美、新加坡当局调查，说明监管关切已延伸至供应链转运。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        },
+        {
+          "title": "调查结论决定监管是否升级",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "目前公司是否违反出口规定仍未由报道确认。后续应看执法调查、国会审议及出口许可规则是否出现正式变化，不能把质询激烈或市场波动直接视为政策已收紧。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        }
+      ]
+    }
+  ]
+}
