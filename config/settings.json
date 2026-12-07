@@ -1,6 +1,7 @@
 {
   "targetStories": 12,
-  "scheduleLocalTime": "19:50",
+  "scheduleLocalTime": "23:30",
+  "deliveryLocalTime": "08:30",
   "initialLookbackHours": 24,
   "maxCatchupHours": 72
 }

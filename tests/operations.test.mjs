@@ -39,13 +39,13 @@ test('ledger attributes backfill to execution day, excludes copies and local cac
   assert.deepEqual((await updateLedger(root, '2026-11-22')).total, ledger.total);
 });
 
-test('report shares authentication, preserves yesterday fallback, and deduplicates deliveries', async () => {
+test('report shares authentication, uses the release time across midnight, and deduplicates deliveries', async () => {
   const root = await mkdtemp(path.join(os.tmpdir(), 'insight-delivery-'));
   try {
     const bridgeDirectory = path.join(root, 'fake-bridge');
     await saveJson(path.join(bridgeDirectory, 'config.json'), { appId: 'test-app', appSecret: 'test-secret' });
     await saveJson(path.join(bridgeDirectory, 'owner.json'), { chatId: 'test-chat', openId: 'test-user' });
-    await saveJson(path.join(root, 'data/runtime/state.json'), { published: { '2026-11-11': { count: 12 } } });
+    await saveJson(path.join(root, 'data/runtime/state.json'), { published: { '2026-11-11': { count: 12, publishedAt: '2026-11-11T16:10:00Z', cutoff: '2026-11-11T15:30:00Z' } } });
     const archive = path.join(root, 'public/issues/2026/11/11');
     await mkdir(archive, { recursive: true });
     await writeFile(path.join(archive, 'index.html'), '<link rel="stylesheet" href="styles.css"><p>fixture</p><script src="app.js" defer></script>');
@@ -58,24 +58,25 @@ test('report shares authentication, preserves yesterday fallback, and deduplicat
         : url.endsWith('/files') ? { data: { file_key: 'test-file' } } : { data: { message_id: 'test-message' } };
       return { ok: true, json: async () => ({ code: 0, ...data }) };
     };
-    const options = { now: new Date('2026-11-12T14:00:00Z'), request, bridgeDirectory };
+    const options = { now: new Date('2026-11-12T16:10:00Z'), request, bridgeDirectory };
     assert.deepEqual(await deliverDailyReport(root, options), { cost: 'sent', daily: 'file-sent' });
     assert.equal(calls.filter(call => call.url.includes('/auth/')).length, 1);
     assert.equal(calls.filter(call => call.url.endsWith('/files')).length, 1);
     const messages = calls.filter(call => call.url.includes('/messages')).map(call => JSON.parse(call.options.body));
     assert.equal(messages.length, 2);
-    assert.match(JSON.parse(messages[0].content).text, /昨天（2026-11-11）/);
+    assert.match(JSON.parse(messages[0].content).text, /见微每日用量｜2026-11-11/);
     assert.equal(messages[1].msg_type, 'file');
     const beforeRetry = calls.length;
     assert.deepEqual(await deliverDailyReport(root, options), { cost: 'already-sent', daily: 'already-sent' });
     assert.equal(calls.length, beforeRetry);
     await deliverDailyReport(root, { ...options, requestId: 'new-user-command' });
     assert.equal(calls.length, beforeRetry + 4);
-    // An older archive is not silently substituted when yesterday is missing.
-    await deliverDailyReport(root, { ...options, now: new Date('2026-11-14T14:00:00Z') });
+    await deliverDailyReport(root, { ...options, scheduledEdition: '2026-11-11', now: new Date('2026-11-12T00:30:00Z') });
+    assert.equal(calls.length, beforeRetry + 4);
+    await deliverDailyReport(root, { ...options, requestId: 'expired-command', now: new Date('2026-11-12T16:10:00.001Z') });
     const unavailable = JSON.parse(calls.at(-1).options.body);
     assert.equal(unavailable.msg_type, 'text');
-    assert.match(JSON.parse(unavailable.content).text, /昨天也没有/);
+    assert.match(JSON.parse(unavailable.content).text, /没有可发送的新日报/);
   } finally { await rm(root, { recursive: true, force: true }); }
 });
 

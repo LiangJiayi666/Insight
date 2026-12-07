@@ -102,7 +102,7 @@ async function produceIssue({ date, now, state, config, settings, smoke, resumeD
   const position = publicationPosition(state, date, checkpoint.window.end);
   await publish(root, issue, { latest: position.latest });
   state.lastCutoff = position.lastCutoff;
-  state.published[date] = { engine: 'pi', count: issue.stories.length, cutoff: issue.cutoff, path: `issues/${dp}/index.html`, ...(backfill ? { backfilledAt: new Date().toISOString() } : {}) };
+  state.published[date] = { engine: 'pi', count: issue.stories.length, publishedAt: new Date().toISOString(), cutoff: issue.cutoff, path: `issues/${dp}/index.html`, ...(backfill ? { backfilledAt: new Date().toISOString() } : {}) };
   await saveJson(stateFile, state);
   checkpoint.status = 'published'; await saveJson(checkpointFile, checkpoint);
   console.log(`已发布 ${issue.stories.length}/${target} 条：${date}，public/issues/${dp}/index.html${position.latest ? '（最新首页已更新）' : '（最新首页保持不变）'}`);

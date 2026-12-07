@@ -119,11 +119,11 @@ async function authorizeFeishu(directory, request) {
   return { owner, request, headers: { Authorization: `Bearer ${auth.tenant_access_token}` } };
 }
 
-async function notifyCosts(root, ledger, deliveryKey, { editionDate, count, getClient }) {
+async function notifyCosts(root, ledger, deliveryKey, { count, getClient }) {
   const file = path.join(root, 'data/delivery-ledger', `${deliveryKey}-cost.json`);
   const record = await readJson(file, { date: ledger.date, uuid: randomUUID(), status: 'pending', attempts: 0 });
   if (record.status === 'sent') return 'already-sent';
-  const text = costText(ledger, count) + (editionDate && editionDate !== ledger.date ? `\n今天尚未出刊，本次附上昨天（${editionDate}）的日报。` : '');
+  const text = costText(ledger, count);
   const { owner, headers, request } = await getClient();
   record.attempts++; record.status = 'sending'; record.lastAttempt = new Date().toISOString();
   await saveJson(file, record);
@@ -164,7 +164,7 @@ async function notifyDaily(root, date, deliveryKey, { editionDate, getClient }) 
       }
       type = 'file'; content = { file_key: record.fileKey };
     } else {
-      type = 'text'; content = { text: `${date}的日报尚未生成，昨天也没有可用日报。制作完成后，再发送“日报”即可获取台账和日报。` };
+      type = 'text'; content = { text: `目前没有可发送的新日报。出刊后发送“日报”即可获取附件。` };
     }
     const response = await request('https://open.feishu.cn/open-apis/im/v1/messages?receive_id_type=chat_id', { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify({ receive_id: owner.chatId, msg_type: type, content: JSON.stringify(content), uuid: record.uuid }), signal: AbortSignal.timeout(30000) });
     const data = await response.json();
@@ -175,18 +175,28 @@ async function notifyDaily(root, date, deliveryKey, { editionDate, getClient }) 
   return attachment ? 'file-sent' : 'unavailable-notice-sent';
 }
 
-// Both the 21:00 job and the bound user's 日报 command call this exact action.
-export async function deliverDailyReport(root, { requestId, now = new Date(), request = fetch, bridgeDirectory = path.join(os.homedir(), '.pi/feishu-bridge') } = {}) {
+export async function deliverDailyReport(root, { requestId, scheduledEdition, now = new Date(), request = fetch, bridgeDirectory = path.join(os.homedir(), '.pi/feishu-bridge') } = {}) {
   const release = await acquireLock(path.join(root, 'data/runtime/report-delivery.lock'));
   try {
-    const date = chinaDate(now);
+    const today = chinaDate(now);
     const state = await readJson(path.join(root, 'data/runtime/state.json'), { published: {} });
-    const yesterday = chinaDate(new Date(now.getTime() - 86400000));
-    const editionDate = state.published[date] ? date : state.published[yesterday] ? yesterday : null;
+    let editionDate = null;
+    if (scheduledEdition) {
+      shiftDate(scheduledEdition, 0);
+      if (state.published[scheduledEdition]) editionDate = scheduledEdition;
+    } else {
+      const earliest = now.getTime() - 86400000;
+      editionDate = Object.keys(state.published).sort().reverse().find(date => {
+        const issue = state.published[date];
+        const publishedAt = Date.parse(issue.publishedAt ?? issue.backfilledAt ?? issue.cutoff);
+        return date <= today && publishedAt >= earliest && publishedAt <= now.getTime();
+      }) ?? null;
+    }
+    const date = scheduledEdition ?? editionDate ?? today;
     let client;
-    const delivery = { editionDate, count: state.published[date]?.count, getClient: () => client ||= authorizeFeishu(bridgeDirectory, request) };
-    const key = requestId ? `${date}-request-${createHash('sha256').update(requestId).digest('hex').slice(0, 24)}` : date;
-    const costKey = !requestId && state.published[date] ? `${date}-published` : key;
+    const delivery = { editionDate, count: editionDate ? state.published[editionDate].count : 0, getClient: () => client ||= authorizeFeishu(bridgeDirectory, request) };
+    const key = requestId ? `${today}-request-${createHash('sha256').update(requestId).digest('hex').slice(0, 24)}` : date;
+    const costKey = !requestId && editionDate ? `${date}-published` : key;
     const ledger = await updateLedger(root, date);
     const result = {}; const errors = [];
     try { result.cost = await notifyCosts(root, ledger, costKey, delivery); } catch (e) { errors.push(e.message); }

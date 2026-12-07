@@ -91,6 +91,6 @@ Pi每次write/insight_update_bundle本刊bundle后，会立即收到与外层发
 | `public/index.html`、`public/issues/` | 最新页面与历史刊期 |
 | `archive/` | 早期原型和试刊，仅作历史资料，不参与制作或预览回退 |
 
-`Insight-Daily` 每天北京时间19:50执行 `scripts/pi-daily.mjs`。安装或更新使用 `scripts/install-task.ps1`；卸载追加 `-Remove`。任务不设整批两小时硬截止，避免补刊占用时间后强制中断当天刊期；每次 Pi 调用仍受自身超时约束，任务禁止并行重复启动。需要电脑开机、当前用户登录并联网，睡眠会延迟运行。飞书发送和备份由单独的维护任务执行，见 [维护手册](OPERATIONS.md)。
+`Insight-Daily` 每天北京时间23:30执行 `scripts/pi-daily.mjs`。安装或更新使用 `scripts/install-task.ps1`；卸载追加 `-Remove`。任务不设整批两小时硬截止，避免补刊占用时间后强制中断当天刊期；每次 Pi 调用仍受自身超时约束，任务禁止并行重复启动。需要电脑开机、当前用户登录并联网，睡眠会延迟运行。飞书发送和备份由单独的维护任务执行，见 [维护手册](OPERATIONS.md)。
 
 只将 `public/` 用作站点目录。运行日志、缓存和证据可能包含完整来源内容，不公开、不提交。

@@ -11,9 +11,12 @@ export async function inspectHealth(root, now = new Date()) {
   const published = Object.keys(state.published || {}).sort();
   const today = chinaDate(now);
   const config = await readJson(path.join(root, 'config/pi.json'), {});
-  const settings = await readJson(path.join(root, 'config/settings.json'), { scheduleLocalTime: '19:50' });
-  const deadline = Date.parse(`${today}T${settings.scheduleLocalTime}:00+08:00`) + (config.timeoutMinutes || 90) * 60000;
-  const dueThrough = now.getTime() >= deadline ? today : shiftDate(today, -1);
+  const settings = await readJson(path.join(root, 'config/settings.json'), { scheduleLocalTime: '23:30' });
+  const yesterday = shiftDate(today, -1);
+  const productionDuration = (config.timeoutMinutes || 90) * 60000;
+  const deadline = date => Date.parse(`${date}T${settings.scheduleLocalTime}:00+08:00`) + productionDuration;
+  const dueThrough = now.getTime() >= deadline(today) ? today
+    : now.getTime() >= deadline(yesterday) ? yesterday : shiftDate(yesterday, -1);
   const runRoot = path.join(root, 'data/pi-runs');
   const checkpoints = [];
   for (const year of await readdir(runRoot).catch(e => { if (e.code === 'ENOENT') return []; throw e; })) {
@@ -73,7 +76,7 @@ export async function inspectHealth(root, now = new Date()) {
     const date = shiftDate(today, -n);
     const record = await readJson(path.join(root, 'data/delivery-ledger', `${date}-daily.json`), null);
     if (record) deliveries.push({ date, status: record.status, kind: record.kind, editionDate: record.editionDate || null, sentAt: record.sentAt });
-    if (date === today && record?.status === 'sent' && (record.kind !== 'file' || record.editionDate !== today)) {
+    if (date === yesterday && record?.status === 'sent' && (record.kind !== 'file' || record.editionDate !== date)) {
       findings.push({ severity: 'error', code: 'delivery-edition-mismatch', date, editionDate: record.editionDate || null, message: `今日投递未包含当期日报：${record.editionDate || '缺刊提示'}，不能视为当期投递成功` });
     }
   }

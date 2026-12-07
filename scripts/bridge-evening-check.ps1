@@ -1,10 +1,13 @@
 $ErrorActionPreference = 'Stop'
 # Local-only watchdog: no model calls and no Feishu messages.
 $root = Split-Path $PSScriptRoot -Parent
-$now = Get-Date
-if ($now.TimeOfDay -lt [TimeSpan]::Parse('21:00:00')) { exit 0 }
-$date = $now.ToString('yyyy-MM-dd')
-while ((Get-Date).ToString('yyyy-MM-dd') -eq $date) {
+$config = Get-Content -LiteralPath (Join-Path $root 'config/settings.json') -Raw | ConvertFrom-Json
+$now = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTimeOffset]::UtcNow, 'China Standard Time')
+$start = [TimeSpan]::Parse($config.deliveryLocalTime)
+$deadline = $now.Date.Add($start).AddHours(3)
+if ($now.TimeOfDay -lt $start -or $now.DateTime -ge $deadline) { exit 0 }
+$date = $now.AddDays(-1).ToString('yyyy-MM-dd')
+while ([TimeZoneInfo]::ConvertTimeBySystemTimeZoneId([DateTimeOffset]::UtcNow, 'China Standard Time').DateTime -lt $deadline) {
 $done = $true
 foreach ($kind in @('cost', 'daily')) {
     $file = Join-Path $root "data\delivery-ledger\$(if ($kind -eq 'cost') { "$date-published-cost" } else { "$date-daily" }).json"

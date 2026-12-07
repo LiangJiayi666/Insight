@@ -3,7 +3,7 @@ $ErrorActionPreference = 'Stop'
 if ($Remove) { Unregister-ScheduledTask -TaskName $TaskName -Confirm:$false; exit }
 $Root = Split-Path -Parent $PSScriptRoot
 $Node = (Get-Command node -ErrorAction Stop).Source
-if ((Get-TimeZone).Id -ne 'China Standard Time') { throw '当前任务按北京时间19:50安装；请先将Windows时区设为中国标准时间，或自行配置触发器。' }
+if ((Get-TimeZone).Id -ne 'China Standard Time') { throw '当前任务按北京时间23:30安装；请先将Windows时区设为中国标准时间，或自行配置触发器。' }
 & $Node (Join-Path $PSScriptRoot 'pi-daily.mjs') --check
 if ($LASTEXITCODE -ne 0) { throw 'Pi 配置检查未通过，不安装定时任务。' }
 $Config = Get-Content (Join-Path $Root 'config/settings.json') -Raw | ConvertFrom-Json
