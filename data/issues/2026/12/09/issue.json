@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-09",
+  "cutoff": "2026-12-09T15:30:01.851Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-08T15:30:01.995Z 至 2026-12-09T15:30:01.851Z；实际 1/12 条。",
+  "notice": "本期仅完成1条合格报道，未达到12条目标。已发现的中国通胀、贸易、国防科技、美国芯片限制与拘押案等候选尚未完成足够的独立原文及历史资料核查；不得视为已覆盖。AP搜索结果提供精确发布时间，正文读取页仅显示日期。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "Associated Press",
+      "title": "EU rolls out economic defenses aimed at China in all but name",
+      "url": "https://apnews.com/article/eu-china-trade-tariffs-critical-minerals-21e5e5a7a61b5b94ccefcebe312c1884",
+      "published": "2026-12-09T14:45:14.000Z",
+      "accessed": "2026-12-09T15:31:04.006Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The European Commission announced a package of measures on Wednesday to protect European industries and secure access to materials needed for leading technologies, including electric vehicles, clean energy and artificial intelligence. “Openness must never become a vulnerability, and dependency must never become a weapon,” said Maroš Šefčovič, the European Union’s trade commissioner. “We always want to make sure that there will be a proportionate response because we are not seeking revenge. We are seeking a correction of behavior from our partners.” The measures include funding for companies that switch suppliers and restrictions on access to the EU’s single market. The commission also wants broader powers to impose defensive measures without first seeking approval from EU lawmakers and national leaders. Officials named no country when they unveiled the proposal, known as DiversifyEU. Many of its measures appear aimed at China, the 27-nation bloc’s biggest economic challenger.",
+      "limits": "AP正文读取页仅标注发布日期；精确发布时间2026-12-09T14:45:14Z来自本次Exa搜索结果。该报道描述的是提案，不能表述为已生效法律。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "eu-diversifyeu-trade-defense",
+      "category": "经济",
+      "title": "欧盟公布DiversifyEU贸易防御提案，拟扩大供应链与反胁迫工具",
+      "published": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "欧盟委员会提出DiversifyEU方案，拟为供应商转换提供资金并扩大贸易防御权限；这是委员会提案而非已经生效的规则，后续立法和成员国审议将决定其实际约束力。",
+      "facts": "美联社报道，欧盟委员会于周三公布DiversifyEU方案，称其旨在保护欧洲产业并保障电动车、清洁能源和人工智能所需材料。方案包括支持企业更换供应商、限制进入欧盟单一市场，并希望扩大委员会采取防御措施的权限。报道指出，官方没有点名任何国家，但多项措施被认为主要针对中国。",
+      "affected": "欧盟依赖关键原材料和进口供应的制造商、寻求供应商转换资金的企业，以及可能受贸易防御措施影响的境外出口商。",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "欧盟委员会公布了旨在保护产业并保障电动车、清洁能源和人工智能所需材料供应的方案。",
+          "sourceId": "s-1",
+          "quote": "The European Commission announced a package of measures on Wednesday to protect European industries and secure access to materials needed for leading technologies, including electric vehicles, clean energy and artificial intelligence."
+        },
+        {
+          "text": "方案包括支持企业更换供应商、限制进入欧盟单一市场，并扩大委员会采取防御措施的权限。",
+          "sourceId": "s-1",
+          "quote": "The measures include funding for companies that switch suppliers and restrictions on access to the EU’s single market. The commission also wants broader powers to impose defensive measures without first seeking approval from EU lawmakers and national leaders."
+        },
+        {
+          "text": "欧盟官员没有点名任何国家；报道认为多项措施主要针对中国。",
+          "sourceId": "s-1",
+          "quote": "Officials named no country when they unveiled the proposal, known as DiversifyEU. Many of its measures appear aimed at China, the 27-nation bloc’s biggest economic challenger."
+        }
+      ],
+      "sections": [
+        {
+          "title": "从供应链韧性转向更主动的贸易防御",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "提案把供应商转换支持与单一市场准入限制放在同一套工具中，显示委员会希望将降低依赖与贸易防御并行推进。其政策影响取决于委员会最终获得何种权限，以及具体措施是否经过成员国和立法程序；现阶段不能把提案等同于已实施的关税或限制。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        },
+        {
+          "title": "审议程序决定政策是否落地",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应核对欧盟委员会正式提案文本及理事会、欧洲议会的审议结果，重点看启动防御措施的授权范围、触发条件和成员国制衡机制是否与报道所述一致。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  ]
+}
