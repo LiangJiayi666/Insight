@@ -1,0 +1,783 @@
+{
+  "date": "2026-12-11",
+  "cutoff": "2026-12-11T15:30:01.455Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-10T15:59:59.999Z 至 2026-12-11T15:30:01.455Z；实际 12/12 条。",
+  "notice": "本期收录12条窗口内新闻，达到12条目标，覆盖中国经济政策与统计、科技企业、全球市场、公共安全及政治。中央经济工作会议、樟宜机场数据事件、DeepSeek原始传闻及美股前一交易日下跌等重要候选因原始新闻发布时间早于窗口而未作为新事件；市场跨地区历史序列资料受限，已标注为资料受限简讯。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "South China Morning Post",
+      "title": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable",
+      "url": "https://www.scmp.com/economy/china-economy/article/3377790/beijing-urges-officials-move-quickly-keep-economy-markets-stable",
+      "published": "2026-12-11T13:12:19Z",
+      "accessed": "2026-12-11T15:34:11.925Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Chinese Vice-Premier He Lifeng has pledged to prevent financial “blow-ups” and called for the financial sector to better support innovation and high-quality economic growth, as Beijing seeks to maintain financial stability and guard against systemic risks. Meanwhile, Premier Li Qiang called for the swift implementation of policies in line with the economic priorities laid out during Beijing’s recently concluded central economic work conference, with measures brought forward where possible to keep the economy on a stable footing next year. At an annual national work conference on the financial system on Friday, He underscored the need to maintain a “tough stance” on financial regulation and strengthen oversight throughout the entire life cycle of financial institutions – from market entry to exit – over the coming year.",
+      "limits": "报道概述会议讲话，未提供量化政策目标或实施细则；时间由搜索结果给出，正文显示香港时间21:12（UTC 13:12）。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "Associated Press",
+      "title": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended",
+      "url": "https://apnews.com/article/china-xi-jinping-g20-trump-94e8982d64faf43f20c6ef1e95e9efc1",
+      "published": "2026-12-11T08:30:41Z",
+      "accessed": "2026-12-11T15:34:25.644Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Chinese President Xi Jinping will attend the Group of 20 summit in Florida next week and deliver a speech outlining China’s proposals for promoting global economic growth, the Foreign Ministry said Friday. China stands ready to work with all parties to jointly address challenges, advance global governance and discuss global development, and ensure that the Miami Summit delivers positive outcomes, Chinese Foreign Ministry spokesperson Mao Ning said Friday during a regular briefing in Beijing. She said that Xi will travel from Sunday to Wednesday. China’s announcement came after President Donald Trump said Thursday that Washington and Beijing would extend a trade truce set to expire Jan. 10, but Mao didn't confirm it.",
+      "limits": "外交部表态经美联社转述；贸易休战延期仅为特朗普方面说法，中方发言人未确认。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "Channel NewsAsia (CNA), Reuters供稿",
+      "title": "Closed-door Nvidia CEO hearing exposes 'counterintelligence catastrophe', lawmaker says",
+      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-hearing-counterintelligence-catastrophe-6708986",
+      "published": "2026-12-10T22:52:00Z",
+      "accessed": "2026-12-11T15:34:32.066Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "A classified hearing with Nvidia CEO Jensen Huang on Thursday (Dec 10) exposed a \"counterintelligence catastrophe\" in US efforts to protect its semiconductor supply chains, a senior Democrat in the House of Representatives said. The chip company faces growing pressure from US lawmakers following revelations that US and Singaporean authorities are investigating Megaspeed, a key former Nvidia customer, for potentially smuggling Nvidia's advanced chips to China, in violation of US export regulations.",
+      "limits": "Reuters供稿；潜在走私为调查事项。CNA页面发布时间06:52新加坡时间，另于11:18更新。"
+    },
+    {
+      "id": "s-4",
+      "publisher": "Channel NewsAsia (CNA), Reuters供稿",
+      "title": "DeepSeek weighs US$250 billion IPO valuation, filing by early February: Sources",
+      "url": "https://www.channelnewsasia.com/business/deepseek-ipo-filing-250-billion-valuation-february-2027-6688846",
+      "published": "2026-12-11T02:03:00Z",
+      "accessed": "2026-12-11T15:34:37.324Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said. The people declined to be named as they were not authorised to speak to the media. DeepSeek did not respond to a Reuters request for comment. The IPO timetable and valuation have not been finalised and could still change, the people said.",
+      "limits": "Reuters供稿，匿名消息人士说法；DeepSeek未回应，估值和上市计划未定。"
+    },
+    {
+      "id": "s-5",
+      "publisher": "Associated Press",
+      "title": "Eisenkot vows to ‘write a new chapter for Israel' as world leaders congratulate him",
+      "url": "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88",
+      "published": "2026-12-11T10:13:17Z",
+      "accessed": "2026-12-11T15:41:10.794Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The vote of confidence that made him prime minister on Thursday saw Eisenkot win enough support to defeat Netanyahu but less than a majority of lawmakers in the 120-member Knesset. Eisenkot's government took initial steps Friday toward combatting Israeli settler violence against Palestinians. On his first day as defense minister in Eisenkot’s government, Avigdor Liberman announced he would reinstate rules allowing the detention of Israeli settlers accused of violence against Palestinians. Netanyahu, Israel's longest-serving prime minister, has promised that after losing the election, he will keep fighting.",
+      "limits": "AP报道了新政府首日措施，但未证明政策已实施后的效果；与Netanyahu下台事件合并描述，未另计旧事件。"
+    },
+    {
+      "id": "s-6",
+      "publisher": "Al Jazeera（含Reuters报道）",
+      "title": "US House votes again to end war on Iran, with support of four Republicans",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+      "published": "2026-12-11T04:16:11Z",
+      "accessed": "2026-12-11T15:41:17.853Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The United States House of Representatives has passed a resolution seeking to end US military involvement in the war on Iran unless Congress authorises the use of force, in the latest legislative challenge to President Donald Trump over the conflict. The Republican-controlled House voted 213-208 on Thursday in favour of the measure, championed by Republican Congressman Thomas Massie of Kentucky and Democratic Congressman Ro Khanna of California. The measure, introduced by Massie on November 10, invokes the 1973 War Powers Resolution to direct the withdrawal of US forces from hostilities against Iran in the absence of congressional authorisation.",
+      "limits": "决议不设撤军期限、不增加执行机制、不削减战争拨款；文章说明其实效可能有限。发布时间精确时刻来自搜索结果，网页正文只显示日期。"
+    },
+    {
+      "id": "s-7",
+      "publisher": "国家统计局农村司",
+      "title": "国家统计局农村司司长魏锋华解读粮食生产情况",
+      "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261211_1966058.html",
+      "published": "2026-12-11T01:30:00Z",
+      "accessed": "2026-12-11T15:43:33.285Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方统计解读",
+      "excerpt": "2026年，全国粮食产量 14446.9亿斤，比上年增加 149.4亿斤，增长 1.0%，稳定在 1.4万亿斤以上。全国粮食播种面积 17.94亿亩，比上年增加 274.9万亩，增长 0.2%。全国粮食单产首次突破 400公斤，达 402.7公斤/亩，每亩产量比上年增加 3.6公斤，增长 0.9%。",
+      "limits": "官方解读给出总产量、面积和单产变化及官方解释，年度总量为调查统计数据。"
+    },
+    {
+      "id": "s-8",
+      "publisher": "国家统计局（NBS）",
+      "title": "Bulletin on the National Grain Production in 2025",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202512/t20251215_1962079.html",
+      "published": "2025-12-13",
+      "accessed": "2026-12-11T15:43:33.285Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方历史统计表",
+      "excerpt": "China’s grain yield per unit area came in at 5,987 kg/ha (399 kg/mu), an increase of 65.7 kg/ha (4.4 kg/mu) or 1.1% compared with 2024. Among them, the yield per unit area of cereals was 6,561 kg/ha (437 kg/mu), an increase of 68.3 kg/ha (4.6 kg/mu) or 1.1% compared with 2024. China’s total grain production amounted to 714.88 million tons (1,429.8 billion jin), an increase of 8.38 million tons (16.8 billion jin) or 1.2% compared with 2024. Among them, cereal production was 660.21 million tons (1,320.4 billion jin), an increase of 7.92 million tons (15.8 billion jin) or 1.2% compared with 2024.",
+      "limits": "历史比较只用于年度总量序列；此页面显示发布时间日期，作为历史官方统计版本。"
+    },
+    {
+      "id": "s-9",
+      "publisher": "国家统计局（NBS）",
+      "title": "Bulletin on the National Grain Production in 2024",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202412/t20241219_1957784.html",
+      "published": "2024-12-14",
+      "accessed": "2026-12-11T15:43:33.285Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方历史统计表",
+      "excerpt": "China's grain yield per unit area came in at 5,921 kg / ha (395 kg / mu), an increase of 75.8 kg / ha (5.1 kg / mu) or 1.3 percent compared with that in 2023. Among them, the yield per unit area of cereals was 6,493 kg / ha (433 kg / mu), an increase of 74.1 kg / ha (4.9 kg / mu) or 1.2 percent compared with that in 2023. China's total grain production amounted to 706.50 million tons (1,413.0 billion jin), an increase of 11.09 million tons (22.2 billion jin) or 1.6 percent compared with that in 2023. Among them, cereal production was 652.29 million tons (1,304.6 billion jin), an increase of 10.86 million tons (21.7 billion jin) or 1.7 percent compared with 2023.",
+      "limits": "历史比较只用于年度总量序列；官方表说明总量为31省数据汇总，分项四舍五入可能与总量有差异。"
+    },
+    {
+      "id": "s-10",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "US futures bounce but AI selloff knocks Asia and Europe",
+      "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
+      "published": "2026-12-11T01:31:22Z",
+      "accessed": "2026-12-11T15:34:55.190Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "US stock market futures ticked up on Friday after doubts about AI hit Wall Street in the previous session, although European stocks remained in the red following sharp falls in Asia. Futures for the tech-dominated US Nasdaq index were last up 0.4% after falling more than 1% earlier in the session. The index dropped more than 3% on Thursday. South Korea’s tech-heavy KOSPI dropped 5.4% overnight while Japan’s Nikkei lost 3.8%. That left MSCI’s broadest index of Asia-Pacific shares down more than 3%.",
+      "limits": "Reuters行情报道；价格与指数为文中观察时点数据，反映的市场波动不构成因果证明。"
+    },
+    {
+      "id": "s-11",
+      "publisher": "中国政府网（Xinhua转述国家统计局）",
+      "title": "China reports bumper grain harvest in 2026",
+      "url": "https://english.www.gov.cn/archive/statistics/202612/11/content_WS6b1b98e7c6d00ca5f9a0ed5c.html",
+      "published": "2026-12-11",
+      "accessed": "2026-12-11T15:44:04.092Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方发布（政府网转载）",
+      "excerpt": "The country's grain output reached 722.345 million tonnes, up 7.47 million tonnes, or 1 percent, year on year, according to the National Bureau of Statistics (NBS). China's grain output has remained above 700 million tonnes for three consecutive years. Higher crop yields were the main driver of this year's increase in grain production. The country's average grain yield rose 0.9 percent year on year to exceed 400 kg per mu for the first time, equivalent to about six tonnes per hectare, while total grain sown area grew 0.2 percent.",
+      "limits": "Xinhua在中国政府网发布，原始统计数据归因国家统计局；页面标示北京时间14:32更新，公告主体时间以NBS本页s-7为准。"
+    },
+    {
+      "id": "s-12",
+      "publisher": "Associated Press",
+      "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+      "url": "https://apnews.com/article/xinjiang-detention-deaths-china-uyghurs-mourning-cf1607780391405051dc7d9d0751ff7c",
+      "published": "2026-12-11T15:17:34Z",
+      "accessed": "2026-12-11T15:49:36.575Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体调查报道",
+      "excerpt": "The leaked police files document 294 deaths, the majority of them in two counties in southern Xinjiang that are part of Kashgar Prefecture, one of the region’s most populous areas. The files cover just a small part of the campaign — 2017 to 2018. Much remains unclear: how the people died, when and where. AP could not independently verify the group’s work other than through interviews with some family members of victims. But experts say the snapshot suggests that the total number of detention deaths in all of Xinjiang over the entire period of the crackdown is much higher.",
+      "limits": "294为研究组织对泄露文件的部分统计，范围仅两县及2017-2018年；AP称未能独立核实该组织工作，且中国政府未公布总体拘押死亡数据。"
+    },
+    {
+      "id": "s-13",
+      "publisher": "South China Morning Post",
+      "title": "Over 100,000 in northern China left in the cold by hasty energy switch",
+      "url": "https://www.scmp.com/news/china/politics/article/3377628/over-100000-northern-china-left-cold-hasty-energy-switch",
+      "published": "2026-12-11T04:00:10Z",
+      "accessed": "2026-12-11T15:49:36.575Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "As a cold snap swept across much of northern China from early December, more than 100,000 residents in Shandong province were left without heating because of a breakdown in planning during an energy infrastructure transition. On Tuesday, state broadcaster CCTV said central heating in Shandong’s Yanggu county, which was originally scheduled to begin on November 15, had been delayed twice until Monday, when radiators finally began warming up. According to CCTV, the delay stemmed from the local drive to meet provincial coal-industry upgrade targets, which saw authorities forcibly shut down the county’s sole heat source, Senquan Cogen power station, in April despite warnings that construction of the new power plant might not be finished by the end of October as planned.",
+      "limits": "供暖恢复日期及原因由SCMP转述CCTV；新设施仍在试运行，报道未提供各社区恢复供暖比例或室内温度数据。"
+    },
+    {
+      "id": "s-14",
+      "publisher": "中国政府网（Xinhua）",
+      "title": "Chinese premier chairs State Council executive meeting",
+      "url": "https://english.www.gov.cn/news/202612/11/content_WS6b1beb78c6d00ca5f9a0ed75.html",
+      "published": "2026-12-11T12:24:00Z",
+      "accessed": "2026-12-11T15:49:13.461Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方会议报道",
+      "excerpt": "Chinese Premier Li Qiang on Friday chaired a State Council executive meeting to arrange implementation of the decisions and plans of the annual Central Economic Work Conference, and hear a report on the progress of comprehensive pilot reforms for the market-based allocation of production factors. The meeting also reviewed and approved a draft decision of the State Council on amending and repealing certain administrative regulations. It also called for front-loading efforts to ensure stable economic performance next year, stressing the need to expedite implementation of already decided measures, and strengthen cross-year policy coordination.",
+      "limits": "政府网Xinhua稿；会议公布实施方向及法规草案审议，不提供后续改革完成时点或量化效果。网页更新时刻为北京时间20:24。"
+    },
+    {
+      "id": "s-15",
+      "publisher": "China Daily",
+      "title": "Beijing cracks down on hospital appointment scalpers",
+      "url": "https://global.chinadaily.com.cn/a/202612/11/WS6b1b7bf4e4b03ebf851a1a13.html",
+      "published": "2026-12-11T04:28:36Z",
+      "accessed": "2026-12-11T15:51:25.727Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Beijing police announced on Thursday that they have detained 285 individuals suspected of scalping hospital appointments since the start of this year, as part of their efforts to maintain order in the public healthcare system. According to the Beijing Public Security Bureau, police across the city have collaborated with relevant authorities to crack down on the scalping of hospital registration and appointment slots, which often occurs in and around hospitals. In a recent operation, Beijing police uncovered a gang using technology to secure appointment slots, leading to the arrest of 14 suspects and the seizure of 61 electronic devices used in the scheme.",
+      "limits": "数量来自北京市公安机关，属于执法机关公布的涉嫌倒号案件累计数；报道未提供投诉总量或执法后预约可得性变化。"
+    },
+    {
+      "id": "s-16",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "Republican senator blocks fast-track approval of US Chinese car ban",
+      "url": "https://www.investing.com/news/stock-market-news/fate-of-us-chinese-car-ban-remains-in-doubt-despite-house-vote-5080683",
+      "published": "2026-12-10T23:05:00Z",
+      "accessed": "2026-12-11T15:52:59.411Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Republican Rand Paul blocked a fast-track request by Senator Bernie Moreno, an Ohio Republican, and Michigan Democratic Senator Elissa Slotkin to approve the bill unanimously. Paul argued the bill benefited the United Auto Workers union and would punish German automaker Mercedes-Benz. Moreno said 534 of 535 lawmakers in Congress support the bill and noted Mercedes has also endorsed the measure. \"He’s just dead wrong on this issue,\" Moreno said, vowing to repeatedly return to the Senate floor in the coming days.",
+      "limits": "Reuters报道的关键变化是Rand Paul阻止一致同意快速通过，国会最终是否通过仍未定；依据媒体报道，非最终法案状态。"
+    },
+    {
+      "id": "s-17",
+      "publisher": "新浪新闻（小米官方微博内容镜像）",
+      "title": "小米手机官方账号：小米18现已开售",
+      "url": "https://www.sina.cn/media/2202387347",
+      "published": "2026-12-11T01:00:00Z",
+      "accessed": "2026-12-11T15:54:09.625Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "企业官方账号内容镜像",
+      "excerpt": "小米手机 2026-12-11 09:00来自 Xiaomi 18 #小米18# 现已开售，国补到手价4999元起！ 6.4″ 经典直屏，极窄四等边，精致好手感 第六代骁龙8至尊版，新一代 2nm 旗舰制程 徕卡 2 亿大底主摄，徕卡 2 亿大底潜望长焦「传奇一瞬」大模型影像，还原相机光学质感 还有新一代超级像素屏，7250mAh 大电池 小米 Pro 级标准版，欢迎进店选购！ 小米手机 2026-12-11 08:52来自 Xiaomi 18 感谢大家支持，#小米18#已开售，欢迎到店选购[心] #小米18#开售4小时，销量超过上代同期28小时。感谢大家的信任和支持[祈祷]",
+      "limits": "新浪页面转引小米手机官方账号内容；“4小时销量超过上代同期28小时”是公司自述，未获独立销量数据核验。"
+    },
+    {
+      "id": "s-18",
+      "publisher": "Android Authority",
+      "title": "Xiaomi 18 launches with a 7,250mAh battery and 200MP cameras",
+      "url": "https://www.androidauthority.com/xiaomi-18-launch-3745460/",
+      "published": "2026-12-11T06:46:55Z",
+      "accessed": "2026-12-11T15:53:27.790Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The company has launched the Xiaomi 18 in China with a 6.4-inch display and an impressive 7,250mAh battery. That’s 250mAh more than the similarly sized Xiaomi 18 Pro, which launched in September. The Xiaomi 18 also supports 100W wired and 50W wireless fast charging. The flat 6.4-inch display supports an adaptive refresh rate of 1Hz to 120Hz and a peak brightness of 4,000 nits. Under the hood, the phone runs HyperOS 4 on the Snapdragon 8 Elite Gen 6 chip, with up to 16GB of RAM and 1TB of storage.",
+      "limits": "科技媒体规格报道；产品上市首日销量数字仍只来自小米官方社交账号。"
+    },
+    {
+      "id": "s-19",
+      "publisher": "China Daily",
+      "title": "Investigations underway in deadly blaze that killed 3, injured 33 in Ningbo",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b8c7ee4b03ebf851a1a42.html",
+      "published": "2026-12-11T05:39:00Z",
+      "accessed": "2026-12-11T15:59:15.957Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道（引述当地应急管理部门）",
+      "excerpt": "Three people were killed and 33 others injured in a fire involving two companies in Ningbo, Zhejiang province, on Thursday, according to local emergency management authorities. The blaze broke out at 2:52 pm Thursday and was brought under control at 3:39 am Friday, Beilun district's emergency management bureau said. The fire occurred in a single-story factory building with a large-span steel structure. Large quantities of flammable materials, including expanded polyethylene (EPE) foam, were stored on the premises, fueling the rapid spread of the fire and hampering firefighting efforts. The cause of the fire is under investigation.",
+      "limits": "伤亡与起火、控制时间引述当地应急部门；调查尚未确定起火原因。事件起火时间早于窗口，稿件依据窗口内发布的伤亡及调查进展报道。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-financial-system-meeting-20261211",
+      "category": "经济",
+      "title": "何立峰要求防范金融“爆雷”，李强要求加快落实明年经济政策",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "全国金融系统工作会议释放两项执行信号：金融监管继续从严并覆盖机构全生命周期，已定的经济工作部署要求尽快落地；报道没有给出量化政策或新时间表。",
+      "facts": "据《南华早报》报道，副总理何立峰在周五全国金融系统工作会议上要求防范金融爆雷，并强调对金融机构从准入到退出实施全过程监管；总理李强要求加快落实中央经济工作会议部署，能提前的措施尽量提前，以稳住明年经济。报道未列具体量化目标。",
+      "affected": "金融机构、金融市场参与者及等待政策落地的企业和居民",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "何立峰在全国金融系统工作会议上强调防范风险并加强机构全生命周期监管。",
+          "sourceId": "s-1",
+          "quote": "At an annual national work conference on the financial system on Friday, He underscored the need to maintain a “tough stance” on financial regulation and strengthen oversight throughout the entire life cycle of financial institutions – from market entry to exit – over the coming year."
+        },
+        {
+          "text": "李强要求加快执行经济工作会议政策，尽可能提前措施以稳定明年经济。",
+          "sourceId": "s-1",
+          "quote": "Premier Li Qiang called for the swift implementation of policies in line with the economic priorities laid out during Beijing’s recently concluded central economic work conference, with measures brought forward where possible to keep the economy on a stable footing next year."
+        }
+      ],
+      "sections": [
+        {
+          "title": "执行重心落在风险监管与政策速度",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道呈现的是执行取向，而非新增刺激规模：何立峰把风险处置与机构准入至退出的监管连在一起，李强则要求把中央经济工作会议部署尽快转化为措施。由于报道没有列出工具参数、进度表或风险数据，现阶段不能据此判断金融条件将宽松多少。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xi-g20-florida-trip-20261211",
+      "category": "政治",
+      "title": "中国确认习近平下周赴美出席G20峰会，但未确认延长中美贸易休战",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "中国外交部确认习近平将赴佛罗里达参加G20并发表讲话，但没有为特朗普所称延长贸易休战背书；峰会期间的中美元首会晤仍面对未定的贸易安排。",
+      "facts": "美联社报道，中国外交部确认习近平下周将赴佛罗里达参加G20峰会并发表讲话，行程为周日至周三。特朗普此前称美中将把1月10日到期的贸易休战延长，但外交部发言人毛宁未予确认，只表示双方应落实两国领导人重要共识、保持经贸关系稳定。",
+      "affected": "中美出口商、跨境供应链企业及关注贸易政策的投资者",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "中国外交部确认习近平将出席下周在佛罗里达举行的G20峰会并发表讲话。",
+          "sourceId": "s-2",
+          "quote": "Chinese President Xi Jinping will attend the Group of 20 summit in Florida next week and deliver a speech outlining China’s proposals for promoting global economic growth, the Foreign Ministry said Friday."
+        },
+        {
+          "text": "中方没有确认特朗普所称延长贸易休战。",
+          "sourceId": "s-2",
+          "quote": "China’s announcement came after President Donald Trump said Thursday that Washington and Beijing would extend a trade truce set to expire Jan. 10, but Mao didn't confirm it."
+        }
+      ],
+      "sections": [
+        {
+          "title": "确认行程不等于确认贸易安排",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "新事实是习近平的G20行程和外交部未确认休战延期，而不是延期已经达成。美联社称两国领导人预计在峰会期间会面；若会后出现双方正式表述，才可判断1月10日到期安排是否改变。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nvidia-huang-hearing-chip-ownership-20261210",
+      "category": "科技",
+      "title": "黄仁勋受美国众议院闭门质询，英伟达拟保留部分云客户AI芯片所有权",
+      "published": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "黄仁勋提出对部分区域云服务商供货由英伟达保留芯片所有权并定期检查；议员仍质疑出口管控失守，方案适用范围尚不明确。",
+      "facts": "CNA（Reuters供稿）报道，众议院情报委员会对英伟达CEO黄仁勋举行近三小时闭门质询，议员Jim Himes称事件暴露反情报重大失误。黄仁勋书面表示，英伟达将保留提供给部分区域云公司的芯片所有权并定期检查。报道未明确模式覆盖范围。",
+      "affected": "英伟达及其云服务客户、AI芯片供应链、受美国出口管制影响的企业",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "Jim Himes称闭门听证暴露芯片供应链安全失误。",
+          "sourceId": "s-3",
+          "quote": "A classified hearing with Nvidia CEO Jensen Huang on Thursday (Dec 10) exposed a \"counterintelligence catastrophe\" in US efforts to protect its semiconductor supply chains, a senior Democrat in the House of Representatives said."
+        },
+        {
+          "text": "黄仁勋提出英伟达保留提供给部分区域云公司的芯片所有权并定期检查。",
+          "sourceId": "s-3",
+          "quote": "In a written statement for the House Intelligence Committee, Huang said Nvidia would own chips it provides to regional cloud companies and periodically inspect those chips, to crack down on the smuggling to China that has drawn fierce scrutiny in Washington."
+        }
+      ],
+      "sections": [
+        {
+          "title": "所有权安排回应可追踪性问题，但覆盖面未明",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "保留所有权并定期检查，回应设备出货后转售及去向难追踪的担忧；这是黄仁勋提出的安排，不等于已证明能阻止违规转运。CNA报道未明确覆盖哪些客户；潜在走私是调查事项，不能写成公司违规已被认定。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepseek-ipo-valuation-plan-20261211",
+      "category": "经济",
+      "title": "DeepSeek据称谋求2500亿美元IPO估值，拟于2月初前提交申请",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Reuters引述匿名人士称DeepSeek讨论约2500亿美元IPO目标估值并拟于2027年2月初前递交申请；这是未定方案，不是融资完成或市场确认的估值。",
+      "facts": "CNA转述Reuters称，两名知情人士表示DeepSeek考虑在上海IPO时寻求约2500亿美元估值，并计划在2027年2月初前提交文件。报道说本次估值和时间表尚未敲定，DeepSeek未回应置评请求。",
+      "affected": "DeepSeek、潜在投资者及中国人工智能企业融资市场",
+      "sourceIds": [
+        "s-4"
+      ],
+      "claims": [
+        {
+          "text": "匿名知情人士称DeepSeek拟以约2500亿美元估值上市，并计划2月初前递交申请。",
+          "sourceId": "s-4",
+          "quote": "Chinese AI startup DeepSeek is seeking a valuation of around US$250 billion in an initial public offering and aims to file documents for the planned Shanghai listing by early February, two people with knowledge of the matter said."
+        },
+        {
+          "text": "估值和IPO时间表未定，DeepSeek未回应Reuters。",
+          "sourceId": "s-4",
+          "quote": "DeepSeek did not respond to a Reuters request for comment. The IPO timetable and valuation have not been finalised and could still change, the people said."
+        }
+      ],
+      "sections": [
+        {
+          "title": "目标估值不等于已完成融资",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "约2500亿美元是匿名人士所述的目标估值，且报道明确说估值与时间表尚未敲定，不能当作公司公告或成交价。报道列出的既往融资估值来自不同轮次和币种，不足以证明此次目标已经兑现。"
+          ],
+          "sourceIds": [
+            "s-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-first-day-20261211",
+      "category": "政治",
+      "title": "艾森科特接替内塔尼亚胡任以色列总理，首日宣布打击约旦河西岸定居者暴力措施",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "艾森科特在以色列议会以58比50获得信任票、接替内塔尼亚胡后，新政府首日宣布恢复对涉嫌袭击巴勒斯坦人的以色列定居者适用行政拘留规则；少数派政府的议席基础脆弱。",
+      "facts": "美联社报道，艾森科特周四以色列议会信任票58比50击败内塔尼亚胡、出任总理，但未取得120席中的61席多数。周五，国防部长利伯曼宣布恢复可对涉嫌暴力的以色列定居者实施行政拘留的规则；内塔尼亚胡则号召支持者抗议并誓言推翻新政府。",
+      "affected": "以色列政府与议会、约旦河西岸巴勒斯坦居民及相关定居者",
+      "sourceIds": [
+        "s-5"
+      ],
+      "claims": [
+        {
+          "text": "艾森科特以58比50获议会信任票击败内塔尼亚胡，但未取得多数席位。",
+          "sourceId": "s-5",
+          "quote": "The vote of confidence that made him prime minister on Thursday saw Eisenkot win enough support to defeat Netanyahu but less than a majority of lawmakers in the 120-member Knesset."
+        },
+        {
+          "text": "新任国防部长宣布恢复对涉嫌暴力的以色列定居者使用行政拘留规则。",
+          "sourceId": "s-5",
+          "quote": "On his first day as defense minister in Eisenkot’s government, Avigdor Liberman announced he would reinstate rules allowing the detention of Israeli settlers accused of violence against Palestinians."
+        }
+      ],
+      "sections": [
+        {
+          "title": "人事更替之后，首日政策动作与执政脆弱性并存",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "政府更替已通过议会表决完成，但58比50且低于120席中的61席多数，意味着新内阁依赖有限支持。新国防部长宣布恢复行政拘留规则，是具体政策动作；AP指出行政拘留可在未起诉情况下拘留嫌疑人。其执行范围、持续性和对西岸暴力的实际影响尚未在报道中验证，不能从首日宣布推断局势已经改变。"
+          ],
+          "sourceIds": [
+            "s-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-house-iran-war-powers-resolution-20261211",
+      "category": "政治",
+      "title": "美国众议院以213比208通过限制对伊朗战争授权的决议",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "众议院通过要求未经国会授权撤出对伊朗敌对行动的决议，但文本没有撤军期限、执行机制或削减战争资金；象征性立场强于即时约束。",
+      "facts": "半岛电视台报道，美国众议院以213比208通过一项援引1973年《战争权力决议》的措施，要求未经国会授权时撤出对伊朗敌对行动中的美军。四名共和党议员与民主党支持该案。决议不设撤军期限、不新增执行机制，也不削减战争资金；类似决议此前未能终止军事行动。",
+      "affected": "美国总统与国会、部署于中东的美军及受美伊战争影响的区域",
+      "sourceIds": [
+        "s-6"
+      ],
+      "claims": [
+        {
+          "text": "众议院以213比208通过要求未经国会授权时撤出对伊朗敌对行动的决议。",
+          "sourceId": "s-6",
+          "quote": "The Republican-controlled House voted 213-208 on Thursday in favour of the measure, championed by Republican Congressman Thomas Massie of Kentucky and Democratic Congressman Ro Khanna of California."
+        },
+        {
+          "text": "该措施不设撤军期限、不新增执行机制且不削减战争拨款。",
+          "sourceId": "s-6",
+          "quote": "Like previous resolutions, the measure sets no deadline for the withdrawal of US forces, introduces no new enforcement mechanism and does not cut funding for the war."
+        }
+      ],
+      "sections": [
+        {
+          "title": "票数显示国会反战压力，但决议即刻效力有限",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "213比208的窄幅通过显示两党中出现跨党支持，但决议本身没有撤军期限、执行机制或拨款约束；报道还指出类似措施曾通过但未能停止行动。因此，它标记国会制衡压力上升，却不能据此判断美军将立即撤离或战争资金已经中断。"
+          ],
+          "sourceIds": [
+            "s-6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-grain-output-2026-statistics",
+      "category": "经济",
+      "title": "中国2026年粮食总产量增至7.223亿吨，增幅放缓至1%",
+      "published": "2026-12-11",
+      "eventDate": "2026年度",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "国家统计局公布全年粮食产量7.22345亿吨、同比增长1.0%；产量连续上升但增速连续放缓，官方数据将本年增量主要归因于单产提高而非播种面积扩张。",
+      "facts": "国家统计局称，2026年全国粮食总产量14446.9亿斤，折合7.22345亿吨，同比增长1.0%；播种面积增长0.2%，亩产402.7公斤、增长0.9%。官方解释称玉米面积和产量增加带动增产，27个省份实现增产，六个主产区贡献全国增量七成以上。",
+      "affected": "农户、粮食加工与贸易企业、粮食安全和农业政策相关部门",
+      "sourceIds": [
+        "s-7"
+      ],
+      "claims": [
+        {
+          "text": "2026年全国粮食产量为14446.9亿斤，同比增长1.0%。",
+          "sourceId": "s-7",
+          "quote": "2026年，全国粮食产量 14446.9亿斤，比上年增加 149.4亿斤，增长 1.0%，稳定在 1.4万亿斤以上。"
+        },
+        {
+          "text": "2026年播种面积增长0.2%，亩产增长0.9%。",
+          "sourceId": "s-7",
+          "quote": "全国粮食播种面积 17.94亿亩，比上年增加 274.9万亩，增长 0.2%。全国粮食单产首次突破 400公斤，达 402.7公斤/亩，每亩产量比上年增加 3.6公斤，增长 0.9%。"
+        }
+      ],
+      "sections": [
+        {
+          "title": "三年增产延续，但增速逐年回落",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "国家统计局年度总量显示，粮食产量从2024年的7.065亿吨、2025年的7.1488亿吨升至2026年的7.22345亿吨；同比增幅由1.6%降至1.2%、再降至1.0%，是连续增产但边际放缓，而非产量下降。2026年面积仅增0.2%、亩产增0.9%，与单产提升贡献更大的官方解释相符；这组总量不能单独证明具体农艺措施的因果效果。"
+          ],
+          "sourceIds": [
+            "s-7",
+            "s-8",
+            "s-9"
+          ]
+        }
+      ],
+      "history": {
+        "status": "complete",
+        "interpretation": "年度粮食总量连续三年上升，但同比增速从2024年1.6%降至2025年1.2%、2026年1.0%，说明增产延续而增长略趋缓；2026年官方报告面积增长0.2%、亩产增长0.9%，指出单产提升是主要增量来源。",
+        "series": [
+          {
+            "id": "china-grain-total-output",
+            "metric": "全国粮食总产量",
+            "unit": "百万吨",
+            "measure": "level",
+            "kind": "observed",
+            "frequency": "annual",
+            "basis": "国家统计局全国31省年度粮食调查总量；各年当年官方统计公告/解读，百万公吨；2026年由国家统计局14446.9亿斤按1斤=0.5千克换算为722.345百万吨",
+            "points": [
+              {
+                "period": "2024",
+                "value": 706.5,
+                "sourceId": "s-9",
+                "quote": "China's total grain production amounted to 706.50 million tons (1,413.0 billion jin)"
+              },
+              {
+                "period": "2025",
+                "value": 714.88,
+                "sourceId": "s-8",
+                "quote": "China’s total grain production amounted to 714.88 million tons (1,429.8 billion jin)"
+              },
+              {
+                "period": "2026",
+                "value": 722.345,
+                "sourceId": "s-11",
+                "quote": "The country's grain output reached 722.345 million tonnes, up 7.47 million tonnes, or 1 percent, year on year, according to the National Bureau of Statistics (NBS)."
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "seriesId": "china-grain-total-output",
+            "from": "2025",
+            "to": "2026",
+            "method": "percent-change",
+            "label": "2026年全国粮食总产量较2025年变化"
+          },
+          {
+            "seriesId": "china-grain-total-output",
+            "from": "2025",
+            "to": "2026",
+            "method": "percent-change",
+            "label": "最新年度（2026）对上年同期（2025）的全国粮食总产量变化"
+          }
+        ]
+      }
+    },
+    {
+      "id": "asia-europe-markets-ai-risk-20261211",
+      "category": "金融",
+      "title": "AI融资疑虑拖累亚洲股市，美股期指反弹但欧洲市场仍跌",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "亚洲股市在AI投资回报与融资担忧下大幅下跌，欧洲股市延续跌势；美股期指盘中反弹，市场呈现风险偏好分化而非同步反转。",
+      "facts": "Reuters报道，韩国KOSPI隔夜下跌5.4%、日本日经指数下跌3.8%，亚太股指跌逾3%；欧洲STOXX 600下跌1.3%。纳指期指盘中转涨0.4%，但周四纳指现货此前下跌逾3%。报道将担忧与AI融资、通胀及利率前景并列。",
+      "affected": "亚太和欧洲股票投资者、AI基础设施公司及依赖资本市场融资的云计算企业",
+      "sourceIds": [
+        "s-10"
+      ],
+      "claims": [
+        {
+          "text": "亚洲股市下跌，韩国KOSPI跌5.4%、日本日经跌3.8%。",
+          "sourceId": "s-10",
+          "quote": "South Korea’s tech-heavy KOSPI dropped 5.4% overnight while Japan’s Nikkei lost 3.8%. That left MSCI’s broadest index of Asia-Pacific shares down more than 3%."
+        },
+        {
+          "text": "纳指期指盘中反弹0.4%，欧洲STOXX 600仍跌1.3%。",
+          "sourceId": "s-10",
+          "quote": "Futures for the tech-dominated US Nasdaq index were last up 0.4% after falling more than 1% earlier in the session. The index dropped more than 3% on Thursday."
+        }
+      ],
+      "sections": [
+        {
+          "title": "报道所列市场截面",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "Reuters报道时，韩国KOSPI隔夜下跌5.4%、日本日经下跌3.8%，欧洲STOXX 600下跌1.3%；纳指期指盘中反弹0.4%，但周四纳指现货此前下跌逾3%。这些是不同市场、不同交易时点的行情截面，不能据此视为同一时段的可比回报。"
+          ],
+          "sourceIds": [
+            "s-10"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "本条报道的主要指标为跨市场每日涨跌和期指盘中变化；本次已检索韩国、日本及官方指数历史页面，但未取得覆盖文中所有市场、同口径且包含完整相邻日与一年前可比时点的单一历史序列。因此只保留Reuters窗口内报道的当日截面，不据此外推长期趋势。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "缺少覆盖韩国、日本、欧洲与美国相关指数的统一同口径历史序列，无法完成整组市场的相邻交易日及一年前比较。"
+        ],
+        "attempts": [
+          {
+            "query": "KOSPI historical closing data December 11 2025 daily percentage change official Korea Exchange KRX; KOSPI December 11 2026 dropped 5.4 historical one-year comparator",
+            "url": "https://openapi.krx.co.kr/contents/OPP/USES/service/OPPUSES001_S2.cmd?BO_ID=EREKZauXnMmxyIlqzeDN",
+            "result": "no-comparable-data",
+            "detail": "搜索到KRX KOSPI日频API说明但不是具体历史行情返回；另有Stooq与Yonhap结果，不足以形成覆盖报道多地市场的统一官方历史序列。"
+          },
+          {
+            "query": "Nikkei 225 historical daily close December 11 2025 and December 11 2026 daily percentage change historical table official JPX data",
+            "url": "https://indexes.nikkei.co.jp/en/nkave/archives/data?list=daily&month=12&year=2026",
+            "result": "no-comparable-data",
+            "detail": "检索到Nikkei官方2026日收盘历史和FRED转载日序列，但与韩国、欧洲及美国市场报道口径不一致；未形成报道全部指数的同口径连续对照。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xinjiang-detention-deaths-partial-count-20261211",
+      "category": "社会",
+      "title": "研究组织称新疆泄露档案记载294起羁押死亡，统计仅覆盖两县及2017至2018年",
+      "published": "2026-12-11",
+      "eventDate": "2017-2018年档案；2026-12-11发布研究",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Xinjiang Victims Database称，泄露警务档案记录了南疆两县2017至2018年的294起羁押死亡；这是一项范围有限的档案统计，不是新疆全区总数，AP也说明未能独立核实研究组织的完整工作。",
+      "facts": "美联社报道，Xinjiang Victims Database向AP提供的分析称，泄露警务档案记载294起羁押死亡，多数发生在喀什地区两个县，档案仅覆盖2017至2018年。AP审阅了档案，但表示除部分家属访谈外无法独立核实研究组织的工作；中国政府未发布总体死亡数据。",
+      "affected": "新疆少数民族家庭、拘押人员及关注人权与羁押透明度的公众",
+      "sourceIds": [
+        "s-12"
+      ],
+      "claims": [
+        {
+          "text": "研究组织称泄露警务文件记载294起死亡，多数在喀什地区两县，时间范围为2017至2018年。",
+          "sourceId": "s-12",
+          "quote": "The leaked police files document 294 deaths, the majority of them in two counties in southern Xinjiang that are part of Kashgar Prefecture, one of the region’s most populous areas. The files cover just a small part of the campaign — 2017 to 2018."
+        },
+        {
+          "text": "AP称无法独立核实研究组织的整体工作。",
+          "sourceId": "s-12",
+          "quote": "AP could not independently verify the group’s work other than through interviews with some family members of victims."
+        }
+      ],
+      "sections": [
+        {
+          "title": "档案部分计数不能外推为全疆总量",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道把统计边界限定为泄露文件中两县、2017至2018年的294例；它不能代表全疆或整个拘押行动的死亡总数。AP称记者查看了警务文件，但对研究组织整体工作只能通过部分家属访谈核查；因此应把数字归因于研究组织和其分析，而非当作完整官方统计。"
+          ],
+          "sourceIds": [
+            "s-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shandong-yanggu-heating-disruption-20261211",
+      "category": "社会",
+      "title": "山东阳谷供暖延迟波及逾10万人，新热源试运行期间供应不稳",
+      "published": "2026-12-11",
+      "eventDate": "2026年12月供暖季",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "山东阳谷县供暖启动两度延迟，逾10万居民一度受影响；原热源在新设施未完工前关闭，替代热源仍处试运行，凸显能源转型安排与冬季民生保障衔接失当。",
+      "facts": "南华早报援引央视称，山东阳谷县原定11月15日开始集中供暖，延迟两次后于周一才开始供热；报道估计山东逾10万居民曾无暖气。县内唯一热源4月关闭时，新电厂可能无法赶在10月底前投运的警告已存在，替代设施仍在试运行，供热不稳。",
+      "affected": "山东阳谷县逾10万居民，尤其依赖集中供暖的家庭和脆弱群体",
+      "sourceIds": [
+        "s-13"
+      ],
+      "claims": [
+        {
+          "text": "山东逾10万居民因能源设施转换的规划问题曾失去供暖，阳谷县供暖启动延迟两次后于周一开始。",
+          "sourceId": "s-13",
+          "quote": "As a cold snap swept across much of northern China from early December, more than 100,000 residents in Shandong province were left without heating because of a breakdown in planning during an energy infrastructure transition. On Tuesday, state broadcaster CCTV said central heating in Shandong’s Yanggu county, which was originally scheduled to begin on November 15, had been delayed twice until Monday, when radiators finally began warming up."
+        },
+        {
+          "text": "县内唯一热源在4月关闭时，新热源的建设进度已面临未能按时完工的警告。",
+          "sourceId": "s-13",
+          "quote": "According to CCTV, the delay stemmed from the local drive to meet provincial coal-industry upgrade targets, which saw authorities forcibly shut down the county’s sole heat source, Senquan Cogen power station, in April despite warnings that construction of the new power plant might not be finished by the end of October as planned."
+        }
+      ],
+      "sections": [
+        {
+          "title": "重点是转换时序与供暖连续性",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "CCTV披露的时间顺序是旧热源4月关闭、新设施原计划10月底前完工、供暖原定11月15日启动却延误两次；这一衔接链条与供暖延迟相符。新设施虽开始供暖但处于试运行，报道未提供故障频次、用户恢复比例或居民损失，因此可确认的是供暖安排失序及供应不稳，不能推断所有受影响住户仍持续断暖。"
+          ],
+          "sourceIds": [
+            "s-13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-senator-rand-paul-blocks-china-car-ban-20261210",
+      "category": "政治",
+      "title": "美国共和党参议员兰德·保罗阻止快速通过对华汽车禁令",
+      "published": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "众议院前一日一致通过对华联网汽车限制法案后，肯塔基州共和党参议员兰德·保罗阻止参议院以一致同意方式快速通过；法案能否赶在本届国会结束前通过仍不确定。",
+      "facts": "Reuters报道，兰德·保罗阻止伯尼·莫雷诺与埃莉莎·斯洛特金提出的快速一致通过请求；保罗称法案会有利于汽车工人联合会并惩罚Mercedes-Benz。莫雷诺称国会535名议员中有534人支持法案，并表示将继续推动参议院表决。法案能否在本届国会结束前通过仍不确定。",
+      "affected": "中国汽车出口商、美国汽车产业及有中国股权联系的跨国车企",
+      "sourceIds": [
+        "s-16"
+      ],
+      "claims": [
+        {
+          "text": "兰德·保罗阻止参议院对该法案快速一致通过的请求。",
+          "sourceId": "s-16",
+          "quote": "Republican Rand Paul blocked a fast-track request by Senator Bernie Moreno, an Ohio Republican, and Michigan Democratic Senator Elissa Slotkin to approve the bill unanimously."
+        },
+        {
+          "text": "莫雷诺称535名国会议员中有534人支持该法案，并誓言继续推动。",
+          "sourceId": "s-16",
+          "quote": "Moreno said 534 of 535 lawmakers in Congress support the bill and noted Mercedes has also endorsed the measure."
+        }
+      ],
+      "sections": [
+        {
+          "title": "众议院通过并不等于禁令生效",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "新进展不是禁令实施，而是参议院快速通过受阻。Reuters称法案可能在本届国会结束前仍无法获批；报道援引的修订案对车企中国持股比例设置分阶段门槛，并允许商务部对个别厂商豁免。因此汽车企业面对的是立法不确定性，而非已生效的全面禁售规则。"
+          ],
+          "sourceIds": [
+            "s-16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ningbo-factory-fire-casualties-20261211",
+      "category": "社会",
+      "title": "宁波厂房火灾造成3死33伤，当地已启动调查",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-10火灾；2026-12-11公布伤亡与调查情况",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "宁波北仑两家公司厂房火灾造成3人死亡、33人受伤；当地应急部门称火灾在周五凌晨受控，起火原因仍在调查。",
+      "facts": "China Daily援引当地应急管理部门报道，宁波一处涉及两家公司的厂房周四下午起火，周五凌晨3时39分受控，造成3人死亡、33人受伤。厂房存放大量可燃材料，包括发泡聚乙烯；当地正在调查起火原因，伤者在医院接受治疗。",
+      "affected": "遇难者及伤者家属、厂房相关员工和当地应急与安全监管部门",
+      "sourceIds": [
+        "s-19"
+      ],
+      "claims": [
+        {
+          "text": "宁波厂房火灾造成3死33伤。",
+          "sourceId": "s-19",
+          "quote": "Three people were killed and 33 others injured in a fire involving two companies in Ningbo, Zhejiang province, on Thursday, according to local emergency management authorities."
+        },
+        {
+          "text": "火灾周五凌晨受控，原因仍在调查；现场存有可燃物。",
+          "sourceId": "s-19",
+          "quote": "The blaze broke out at 2:52 pm Thursday and was brought under control at 3:39 am Friday, Beilun district's emergency management bureau said. The fire occurred in a single-story factory building with a large-span steel structure. Large quantities of flammable materials, including expanded polyethylene (EPE) foam, were stored on the premises, fueling the rapid spread of the fire and hampering firefighting efforts. The cause of the fire is under investigation."
+        }
+      ],
+      "sections": [
+        {
+          "title": "调查焦点是火灾原因与现场可燃物管理",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "当地应急部门称厂房存有大量发泡聚乙烯等可燃材料，且火势蔓延迅速、增加灭火难度；这是需要调查的事故条件，不等于已经认定起火责任。当前可确认伤亡和凌晨受控时间，起火原因仍未公布，后续调查结论将决定责任认定与整改范围。"
+          ],
+          "sourceIds": [
+            "s-19"
+          ]
+        }
+      ]
+    }
+  ]
+}
