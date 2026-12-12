@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-12",
+  "cutoff": "2026-12-12T15:30:01.600Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-11T15:30:01.455Z 至 2026-12-12T15:30:01.600Z；实际 10/12 条。",
+  "notice": "本期收录10条窗口内新闻。检索覆盖中国政策、全球市场、科技、政治与社会；多个候选原创报道时间早于窗口，或无窗口内新进展。目标12条未达，因严格时窗及证据限制而少发。IMF拨款条目缺少当前官方原公告及可比历史序列，已降为资料受限事实简讯；电池调查正式刊载时间晚于本期截止，正文依据窗口内Reuters报道。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "Reuters",
+      "title": "Blasts at Serbian defence facility kill 11, injure more than 1,600",
+      "url": "https://www.reuters.com/3fec1b0a85a0/world/powerful-explosions-rip-through-industrial-area-serbia-2026-12-12/",
+      "published": "2026-12-12T05:38:48Z",
+      "accessed": "2026-12-12T15:32:20.720Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "BARIC, Serbia, Dec 12 (Reuters) - A series of blasts at an explosives plant in a suburb of Serbia's capital Belgrade early on Saturday killed 11 people and injured more than 1,600, leaving swathes of a residential neighbourhood severely damaged. The initial explosion occurred at around 3 a.m. (0200 GMT) at the facility run by Prva Iskra-Namenska Proizvodnja, a state-owned Serbian defence and chemical manufacturing company, and was followed by several secondary blasts. Local officials ordered evacuations of areas near the plant, which is in Baric, roughly 20 km (12 miles) southwest of central Belgrade. Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage. The air is safe. However, the drinking water is not. Residents of this area ... can only use the water as technical (non-potable) water,",
+      "limits": "报道时原因仍在调查；伤亡数字为当地官员所报。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "Reuters",
+      "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power",
+      "url": "https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/",
+      "published": "2026-12-11T15:49:07Z",
+      "accessed": "2026-12-12T15:33:03.572Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "JERUSALEM, Dec 11 (Reuters) - Prime Minister Gadi Eisenkot vowed on Friday to bolster the military's ranks on his first full day in office, which he spent attending a memorial for his son killed in Gaza and meeting his predecessor Benjamin Netanyahu, now head of the opposition. Eisenkot took power on Thursday night after winning approval in parliament for his minority coalition, an unwieldy bloc of right-wing, ultra-Orthodox, centrist and left-wing factions with deep ideological differences. The former military chief says he and his partners can work past disagreements on security and domestic policy, saying they have no choice but to open a new page after ending the tenure of Netanyahu, Israel's longest-serving leader.",
+      "limits": "政府后续政策尚未由本篇首日报道验证。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "CNBC / Reuters",
+      "title": "China summons U.S. automakers over connected-vehicle security bill",
+      "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+      "published": "2026-12-12T12:46:42Z",
+      "accessed": "2026-12-12T15:32:05.310Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China has summoned General Motors and other U.S. automakers over proposed legislation restricting Chinese connected vehicles, the commerce ministry said on Saturday, warning against actions that could undermine bilateral trade ties. The ministry said it strongly opposed the U.S. bill and had sought details from the automakers, urging them to help safeguard global automotive supply chains. \"Some companies have benefited from automotive cooperation between China and the United States while also making statements detrimental to such cooperation,\" the ministry said in a statement, adding that Beijing would take measures if necessary to protect Chinese companies' interests.",
+      "limits": "Reuters稿由CNBC刊载；报道未列出被约谈车企完整名单或中国后续措施。"
+    },
+    {
+      "id": "s-4",
+      "publisher": "Reuters（经Investing.com刊载）",
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+      "published": "2026-12-12T15:04:06Z",
+      "accessed": "2026-12-12T15:31:59.319Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON, Dec 12 (Reuters) - US President Donald Trump will have dinner with Chinese President Xi Jinping on Tuesday night at the end of the Group of 20 summit in Miami, a White House official said on Saturday. Trump, who plans to arrive in Florida on Saturday after attending the Army-Navy college football game in New Jersey, has been adamant about improving US-Chinese relations despite tensions over trade and semiconductor chips. The White House official, speaking on condition of anonymity, said Trump will host a small bilateral dinner on Tuesday night at Trump National Doral Miami, the Miami-area golf resort where the summit will take place on Monday and Tuesday. The dinner, the official said, is aimed at paying Xi back for a friendly lunch the two leaders had in November, when Trump visited Shenzhen, China, for an Asia-Pacific summit.",
+      "limits": "关于晚宴安排的信息来自未具名白宫官员；报道时尚未举行。"
+    },
+    {
+      "id": "s-5",
+      "publisher": "Reuters（经Investing.com刊载）",
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident",
+      "url": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
+      "published": "2026-12-11T20:08:51Z",
+      "accessed": "2026-12-12T15:38:39.951Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Deloitte said on Friday its US business had experienced a cybersecurity incident involving personal information linked to employee payroll records, but said no clients or client systems were affected. The incident comes as companies worldwide grapple with increasingly sophisticated cyber threats, raising concerns about the security of sensitive corporate and employee data. Deloitte said the incident involved certain personal information relating to internal personnel payroll records. The accounting firm said no clients or client systems were affected by the incident. Deloitte reported the incident to law enforcement authorities. The company said it was notifying regulatory authorities and providing support to affected personnel.",
+      "limits": "Reuters短讯未说明涉事人数、入侵方式、数据字段或攻击者。"
+    },
+    {
+      "id": "s-6",
+      "publisher": "Reuters（经Yahoo Finance刊载）",
+      "title": "IMF clears $1.2 billion for Pakistan",
+      "url": "https://finance.yahoo.com/economy/policy/articles/imf-clears-1-2-billion-012440082.html",
+      "published": "2026-12-12T01:24:40Z",
+      "accessed": "2026-12-12T15:38:39.951Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The International Monetary Fund said on Friday it had approved the disbursement of about $1.2 billion to Pakistan after completing reviews of two lending programs, although warning that risks to the country's economic outlook remained high. Pakistan's strong policy performance has continued to anchor macroeconomic stability despite the disruptions from the war in the Middle East, IMF Deputy Managing Director Nigel Clarke said. The fund warned that geopolitical tensions, volatile energy prices, tighter global financial conditions and trade disruptions could still impact the country's economic outlook. The IMF said Pakistan's central bank should stand ready to tighten monetary policy further if needed to keep inflation expectations anchored, while allowing exchange rate flexibility to absorb shocks. Pakistan secured a $7 billion bailout programme from the International Monetary Fund in 2024. The latest approvals bring total disbursements to about $6 billion, the IMF said.",
+      "limits": "Reuters短讯转述IMF决定及警示；未读取到当前董事会公告原文。"
+    },
+    {
+      "id": "s-7",
+      "publisher": "Reuters",
+      "title": "US to require export licenses for quantum-related tech amid encryption fears",
+      "url": "https://www.reuters.com/5f374b32b07b/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/",
+      "published": "2026-12-11T19:14:44Z",
+      "accessed": "2026-12-12T15:32:31.099Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON, Dec 11 (Reuters) - The United States is implementing a worldwide export licensing requirement on certain critical quantum and semiconductor commodities, according to a Federal Register notice posted on Friday, a sign of the government's increasing concern over technology that could threaten the security of commonly used encryption. The requirement from the Commerce Department's Bureau of Industry and Security would apply to large helium refrigeration systems, cryogenic electronic computer design automation software (Cryo-ECAD), ultra-stable resonator cavities and backside power delivery software and technology, the Federal Register showed. All of these parts are important components in the manufacture or operation of quantum computers, advanced devices that harness the exotic properties of subatomic particles and may soon far outstrip the performance of classical computers. That improved performance, in turn, could allow them to easily crack the encryption that underpins the digital world, with potentially catastrophic implications for digital privacy, financial integrity and national security. So far quantum computers, which require extraordinarily low temperatures to operate reliably, are not publicly known to pose a threat.",
+      "limits": "读取Reuters报道，未单独读取其所引《联邦公报》公告；报道未详列实施日期、许可标准或例外。"
+    },
+    {
+      "id": "s-8",
+      "publisher": "Reuters（经Dawn刊载）",
+      "title": "Oil plunges over 6pc",
+      "url": "https://www.dawn.com/news/2050654/oil-plunges-over-6pc",
+      "published": "2026-12-12T02:21:18Z",
+      "accessed": "2026-12-12T15:41:12.498Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Crude oil futures fell more than six per cent on Friday to their lowest since August, as the market’s geopolitical risk premium faded after a vote in the US House of Representatives to curb the Iran war and Benjamin Netanyahu’s ouster as Israel’s prime minister. Brent crude futures dropped $5.67, or 6.29pc, to $84.51 a barrel at 10:29am CDT (1636 GMT). US West Texas Intermediate crude futures were down $5.03, or 6.14pc, at $76.88 a barrel. Both benchmarks were on track for a second straight weekly decline, with Brent down more than 6pc and WTI off by more than 7pc so far this week.",
+      "limits": "报道将跌势归因于市场风险溢价回落；未提供更长历史价格序列或单一事件因果识别。"
+    },
+    {
+      "id": "s-9",
+      "publisher": "Reuters（经Investing.com刊载）",
+      "title": "US opens tariff probes into imported batteries, storage systems",
+      "url": "https://www.investing.com/news/economy-news/us-opens-tariff-probes-into-imported-batteries-storage-systems-5082863",
+      "published": "2026-12-11T22:30:50Z",
+      "accessed": "2026-12-12T15:42:20.864Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON, Dec 11 (Reuters) - The US Commerce Department said on Friday it has opened a new national security investigation into the import of batteries, high-performance energy storage systems and other related components. The Section 232 investigation could be used as a basis for even higher tariffs on a wide swath of batteries and battery-related components and includes anodes, cathodes, electrolytes and battery cells. The probe will review batteries and components used in the electric grid, electric vehicles, defense systems, battery energy storage systems, inverters and other power conversion systems. China dominates the world’s battery production. The Commerce Department said the investigation will review the role of foreign supply chains, particularly of major exporters, in meeting the demand in the United States for batteries and their derivatives, including battery energy storage systems.",
+      "limits": "Reuters报道；本期读取的联邦公报页面显示正式刊载计划为12月16日，晚于本刊截止，故未将未刊载的后续版本作为当时已知事实。"
+    },
+    {
+      "id": "s-10",
+      "publisher": "Reuters（经Investing.com刊载）",
+      "title": "US Senate passes stopgap bill to avert weekend government shutdown",
+      "url": "https://www.investing.com/news/economy-news/us-senate-passes-stopgap-bill-to-avert-government-shutdown-5083099",
+      "published": "2026-12-12T01:58:47Z",
+      "accessed": "2026-12-12T15:44:47.595Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "WASHINGTON, Dec 11 (Reuters) - The Republican-led US Senate on Friday passed legislation to avert a midnight government shutdown and sent it to President Donald Trump to sign into law. The legislation, which passed the House of Representatives on Wednesday, extends funding for federal agencies through March 19, when Democrats will be in charge of both chambers of Congress. Current funding is due to expire at 12:01 a.m. on Saturday.",
+      "limits": "短讯只说明参议院通过并送交总统签署；报道时特朗普尚未签署。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "serbia-plant-blasts",
+      "category": "社会",
+      "title": "塞尔维亚国防化工厂爆炸致11死逾1600伤，供水风险与起因待查",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-12",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "巴里奇国有军工化工厂连环爆炸造成大量伤亡和居民区破坏；当局尚未确定原因，并提示附近饮水不可饮用。",
+      "facts": "路透报道，贝尔格莱德附近巴里奇一家国有炸药厂周六凌晨发生连环爆炸，造成11人死亡、逾1600人就医；当局下令疏散，调查事故或破坏原因。当地应急负责人称空气安全但饮水不能饮用；受损厂区及消防废水引发污染担忧，报道时未有检测结果。",
+      "affected": "工厂周边居民、伤者与救援人员，以及依赖受影响水源的社区。",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "巴里奇国有军工化工厂爆炸致11人死亡、逾1600人就医。",
+          "sourceId": "s-1",
+          "quote": "A series of blasts at an explosives plant in a suburb of Serbia's capital Belgrade early on Saturday killed 11 people and injured more than 1,600"
+        },
+        {
+          "text": "Serbian authorities said the cause of the initial blast remained under investigation.",
+          "sourceId": "s-1",
+          "quote": "Serbian authorities said an investigation would establish whether the cause of the initial blast was an accident or sabotage."
+        }
+      ],
+      "sections": [
+        {
+          "title": "伤亡之外的即时风险",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "目前确认的影响是大规模伤亡、住房损毁和疏散。应急负责人称空气安全但饮水不可饮用；在检测结果公布前，污染范围与持续时间仍不能确定，环境担忧不等于已证实污染。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        },
+        {
+          "title": "调查与环境检测",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "爆炸起因调查、供水恢复条件及水体检测结果，将决定风险是否超出厂区并影响更广社区。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-takes-office",
+      "category": "政治",
+      "title": "以色列总理更替：加迪·艾森科特接替内塔尼亚胡，组建少数派政府",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "艾森科特在议会信任表决后接任总理，内塔尼亚胡转任反对党领袖；新联盟存在公开分歧，艾森科特首日承诺扩军。",
+      "facts": "路透于12月11日报道，前军方首长加迪·艾森科特在议会通过其少数派联盟后接任以色列总理，内塔尼亚胡成为反对党领袖。艾森科特首个完整执政日承诺扩充军队并与前任交接；联盟围绕超正统派服役豁免存在分歧，政府稳定性尚待检验。",
+      "affected": "以色列民众、军人与预备役人员，以及受以色列安全政策影响的周边地区。",
+      "sourceIds": [
+        "s-2"
+      ],
+      "claims": [
+        {
+          "text": "艾森科特通过议会信任表决接任总理。",
+          "sourceId": "s-2",
+          "quote": "Eisenkot took power on Thursday night after winning approval in parliament for his minority coalition"
+        },
+        {
+          "text": "艾森科特上任首个完整执政日承诺增强军队兵力。",
+          "sourceId": "s-2",
+          "quote": "Prime Minister Gadi Eisenkot vowed on Friday to bolster the military's ranks on his first full day in office"
+        }
+      ],
+      "sections": [
+        {
+          "title": "权力交接与执政约束",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "总理更替已由议会信任表决落实；但艾森科特依赖多个立场差异明显的党派，报道指出联盟对神学院学生兵役豁免有分歧。因此扩军承诺受到联盟妥协约束，不能据此断言安全政策立即转向。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        },
+        {
+          "title": "后续指标",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "观察联盟能否维持、兵役豁免安排及扩军具体措施；外交和军事政策变化须以实际决策或行动为证。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-us-auto-summons",
+      "category": "政治",
+      "title": "中国约谈通用等美国车企，反对美国联网汽车限制法案",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-12",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "中国商务部称已就美国拟限制中国联网汽车的法案约谈美国车企，并警告必要时采取措施；争议将汽车供应链与中美贸易关系进一步绑定，但美国法案尚未完成立法。",
+      "facts": "路透报道，中国商务部周六称已召集通用汽车及其他美国车企，询问美国拟限制中国联网汽车的立法，并反对以国家安全为由政治化经贸问题。美国众议院周三一致通过法案，参议员兰德·保罗周四阻止快速审议；报道未显示法案已成为法律。",
+      "affected": "通用及其他在华经营的美国车企、汽车供应链企业，以及中美汽车与贸易关系相关方。",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "中国商务部称已约谈通用及其他美国车企，反对美国拟议联网汽车限制法案。",
+          "sourceId": "s-3",
+          "quote": "China has summoned General Motors and other U.S. automakers over proposed legislation restricting Chinese connected vehicles"
+        },
+        {
+          "text": "众议院通过法案，但参议员阻止快速审议，法案尚未确定通过。",
+          "sourceId": "s-3",
+          "quote": "Republican Senator Rand Paul on Thursday blocked fast-track approval of the bill"
+        }
+      ],
+      "sections": [
+        {
+          "title": "争端处在立法与外交施压阶段",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "目前确定的是中国商务部约谈并提出反对，美方法案仍在国会程序中。由于尚未成为法律，不能把潜在市场准入限制当成已经生效的禁令；北京所称可能采取措施也尚无具体实施内容。",
+            "该事件与即将举行的中美元首会晤同处贸易关系背景，但现有报道没有证明约谈会改变法案进程或谈判结果。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        },
+        {
+          "title": "可检验的后续",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "关注法案在参议院的立法程序、中国是否公布具体反制措施，以及企业是否披露供应链或合规调整。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trump-xi-g20-dinner",
+      "category": "政治",
+      "title": "特朗普将在G20峰会末段宴请习近平，贸易休战延长料列议程",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-15",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "白宫官员称特朗普将在迈阿密G20峰会周二晚宴请习近平；双方预计讨论1月10日到期的贸易休战，但报道并未宣布续期协议。",
+      "facts": "路透报道，一名未具名白宫官员称特朗普将于12月15日G20峰会结束时在迈阿密宴请习近平。两国元首预计讨论1月10日到期的贸易休战；报道将稀土供应链列为关系背景，但未确认谈判成果或延期安排。",
+      "affected": "中美出口商、依赖稀土及相关供应链的制造商，以及关注双边贸易政策的市场参与者。",
+      "sourceIds": [
+        "s-4"
+      ],
+      "claims": [
+        {
+          "text": "白宫官员称特朗普计划在周二晚宴请习近平。",
+          "sourceId": "s-4",
+          "quote": "US President Donald Trump will have dinner with Chinese President Xi Jinping on Tuesday night at the end of the Group of 20 summit in Miami"
+        },
+        {
+          "text": "两人预计讨论1月10日到期的贸易休战。",
+          "sourceId": "s-4",
+          "quote": "They are expected to discuss extending the US-China trade truce, which expires on January 10."
+        }
+      ],
+      "sections": [
+        {
+          "title": "会晤安排不是协议结果",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "消息确认的是峰会末段晚宴安排，相关对话仍属预期；贸易休战到期日为1月10日，报道没有给出双方已同意延期的证据。故其即时意义是议程和外交接触，而非贸易规则已改变。"
+          ],
+          "sourceIds": [
+            "s-4"
+          ]
+        },
+        {
+          "title": "观察谈判是否产生可执行结果",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "需等待双方正式声明或具体协议条款，尤其是休战期限与稀土供应链安排；白宫未具名官员的预告不等同于正式联合公报。"
+          ],
+          "sourceIds": [
+            "s-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deloitte-payroll-cyber-incident",
+      "category": "社会",
+      "title": "德勤美国业务披露网络安全事件，员工薪资记录个人信息受影响",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "德勤称美国业务发生涉及员工薪资记录个人信息的网络事件，客户及客户系统未受影响；公司已报告执法部门并通知监管机构，泄露范围和攻击方式尚未披露。",
+      "facts": "路透报道，德勤称其美国业务发生网络安全事件，涉及内部员工薪资记录相关的部分个人信息；公司表示客户及客户系统未受影响，已向执法部门报告，并将通知监管机构、为受影响员工提供支持。报道没有披露人数、入侵原因或具体数据类别。",
+      "affected": "德勤美国员工及其个人信息；目前没有证据显示客户数据或系统受影响。",
+      "sourceIds": [
+        "s-5"
+      ],
+      "claims": [
+        {
+          "text": "德勤美国业务发生涉及员工薪资记录个人信息的网络事件，客户和客户系统未受影响。",
+          "sourceId": "s-5",
+          "quote": "Deloitte said on Friday its US business had experienced a cybersecurity incident involving personal information linked to employee payroll records, but said no clients or client systems were affected."
+        },
+        {
+          "text": "公司已向执法部门报告，并通知监管机构及支持受影响人员。",
+          "sourceId": "s-5",
+          "quote": "Deloitte reported the incident to law enforcement authorities"
+        }
+      ],
+      "sections": [
+        {
+          "title": "已知影响与未披露范围",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "目前公开信息把影响限定在内部人员薪资记录相关个人信息，并明确称客户及客户系统未受影响；但没有说明涉及人数、具体字段或攻击路径，因此不能推断身份盗用风险规模。"
+          ],
+          "sourceIds": [
+            "s-5"
+          ]
+        },
+        {
+          "title": "后续披露重点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "公司向监管机构的通报、员工通知内容及调查结果，将决定信息暴露的实际范围；现阶段报道没有提供这些细节。"
+          ],
+          "sourceIds": [
+            "s-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imf-pakistan-disbursement",
+      "category": "金融",
+      "title": "IMF批准向巴基斯坦拨付约12亿美元，同时警示外部风险仍高",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "IMF完成两项贷款计划审查并批准约12亿美元拨付，累计拨款约60亿美元；基金仍警告地缘冲突、能源价格和全球金融条件可能冲击前景。",
+      "facts": "路透报道，IMF董事会完成巴基斯坦两项贷款计划审查后批准约12亿美元拨款，累计拨款约60亿美元。基金称政策表现支撑宏观稳定，但地缘紧张、能源价格波动、全球金融条件收紧及贸易中断仍是风险，并建议央行必要时收紧货币政策以锚定通胀预期。",
+      "affected": "巴基斯坦政府融资与外汇缓冲、受宏观稳定和货币政策影响的居民及企业。",
+      "sourceIds": [
+        "s-6"
+      ],
+      "claims": [
+        {
+          "text": "IMF批准约12亿美元拨款，累计拨付约60亿美元。",
+          "sourceId": "s-6",
+          "quote": "approved the disbursement of about $1.2 billion to Pakistan"
+        },
+        {
+          "text": "IMF指出外部风险仍高，并建议央行必要时收紧政策。",
+          "sourceId": "s-6",
+          "quote": "The IMF said Pakistan's central bank should stand ready to tighten monetary policy further if needed to keep inflation expectations anchored"
+        }
+      ],
+      "sections": [
+        {
+          "title": "本次拨付事实",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "路透称IMF完成两项计划审查后批准约12亿美元，累计拨款约60亿美元；IMF同时提示外部风险仍高。由于未取得当前董事会原文及可比拨款序列，本条不对增长效果或融资持续性作进一步推断。"
+          ],
+          "sourceIds": [
+            "s-6"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "本条报道仅确认董事会本次批准约12亿美元及累计拨款约60亿美元；未取得足以核对连续拨款节点的当前IMF董事会原表，因此不把不同计划的金额拼成序列，也不据贷款金额推断增长结果。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "未取得当前董事会公告原文及同口径、连续的历史拨款节点；无法列出可比序列。"
+        ],
+        "attempts": [
+          {
+            "query": "IMF clears $1.2 billion Pakistan December 12 2026 Reuters exact publication time Reuters article; Deloitte reports cybersecurity breach involving US employee payroll data December 12 2026 Reuters exact time; Israel Gadi Eisenkot prime minister December 11 Reuters latest",
+            "url": "https://www.imf.org/en/news/articles/2026/10/07/pr26326-pakistan-imf-complete-2026-aiv-consultation-reaches-sla-on-4th-review-eff-3rd-review-for-rsf",
+            "result": "unavailable",
+            "detail": "搜索找到2026年10月的工作人员层面协议及较早历史记录，未找到本次董事会批准后发布的IMF原始公告。"
+          },
+          {
+            "query": "site:imf.org/en/news Pakistan Executive Board 2026 fourth review EFF third RSF 1.2 billion December 11 2026 press release; Federal Register BIS 2026 quantum refrigeration export license December 11 2026",
+            "url": "https://www.imf.org/en/news/articles/2026/05/08/pr-26147-pakistan-imf-completes-3rd-rev-of-extended-arrangement-under-eff-and-2nd-rev-arrang-rsf",
+            "result": "unavailable",
+            "detail": "检索仍返回旧一轮董事会审查和2026年10月员工协议，未取得本次决定的原始董事会新闻稿；历史节点不足以完成同口径连续比较。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "us-quantum-export-licenses",
+      "category": "政治",
+      "title": "美国对部分量子与半导体关键技术实施全球出口许可要求",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美国商务部工业与安全局对若干量子计算及半导体相关物项施加全球出口许可要求；监管理由涉及潜在密码学能力，但公开报道未说明具体许可标准和豁免。",
+      "facts": "路透依据《联邦公报》报道，美国对大型氦制冷系统、低温电子计算机辅助设计软件、超稳谐振腔及背面供电软件和技术实施全球出口许可要求。报道将此举与对量子计算可能威胁常用加密的担忧相联系；现阶段尚无证据表明量子计算已构成实际公开威胁。",
+      "affected": "量子计算与半导体设备、软件供应商及需要跨境出口相关技术的研究和制造机构。",
+      "sourceIds": [
+        "s-7"
+      ],
+      "claims": [
+        {
+          "text": "美国对若干量子和半导体相关物项实施全球出口许可要求。",
+          "sourceId": "s-7",
+          "quote": "The United States is implementing a worldwide export licensing requirement on certain critical quantum and semiconductor commodities"
+        },
+        {
+          "text": "许可项目包括大型氦制冷系统、Cryo-ECAD软件、超稳谐振腔及背面供电技术。",
+          "sourceId": "s-7",
+          "quote": "large helium refrigeration systems, cryogenic electronic computer design automation software (Cryo-ECAD), ultra-stable resonator cavities and backside power delivery software and technology"
+        }
+      ],
+      "sections": [
+        {
+          "title": "管制范围与风险依据",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "新要求针对量子设备所需的制冷、设计软件及相关半导体技术；报道说明量子计算未来可能威胁加密，但同时指出目前没有公开已知的量子计算威胁。因此，这是一项前瞻性出口管制措施，不能写成针对已发生的密码破译事件。"
+          ],
+          "sourceIds": [
+            "s-7"
+          ]
+        },
+        {
+          "title": "执行规则仍需核对",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "需查阅《联邦公报》原文确认生效日期、许可申请范围和例外，再判断企业实际合规成本及国际供应链影响。"
+          ],
+          "sourceIds": [
+            "s-7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oil-prices-risk-premium-drop",
+      "category": "金融",
+      "title": "伊朗战争风险溢价回落，布伦特与WTI周五均跌逾6%",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "布伦特与WTI周五分别下跌6.29%和6.14%，创8月以来低位；报道将其与美国国会限制对伊朗战争的表决及以色列总理更替联系起来，但这只是媒体引述的市场归因。",
+      "facts": "路透报道，布伦特期货周五下跌5.67美元至每桶84.51美元，WTI下跌5.03美元至76.88美元；两者均跌逾6%，并可能连续第二周下跌。报道称，美国众议院限制对伊朗战争的表决及内塔尼亚胡离任削弱地缘风险溢价；这属于市场解释，不证明单一因果。",
+      "affected": "石油生产商、航空及运输企业、能源进口经济体和依赖燃料成本的消费者。",
+      "sourceIds": [
+        "s-8"
+      ],
+      "claims": [
+        {
+          "text": "布伦特期货跌6.29%至每桶84.51美元，WTI跌6.14%至76.88美元。",
+          "sourceId": "s-8",
+          "quote": "Brent crude futures dropped $5.67, or 6.29pc, to $84.51 a barrel"
+        },
+        {
+          "text": "报道将市场下跌与美国国会战争决议及以色列领导层更替联系。",
+          "sourceId": "s-8",
+          "quote": "the market’s geopolitical risk premium faded after a vote in the US House of Representatives to curb the Iran war and Benjamin Netanyahu’s ouster as Israel’s prime minister."
+        }
+      ],
+      "sections": [
+        {
+          "title": "价格跌幅与报道归因",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "单日跌幅超过6%，布伦特和WTI都处于8月以来低位。Reuters把变化归因于围绕伊朗战争的风险溢价下降，并提及美国众议院表决及以色列政府更替；这说明市场当日交易了地缘风险变化，但不能从这篇报道分离各因素的独立贡献。"
+          ],
+          "sourceIds": [
+            "s-8"
+          ]
+        },
+        {
+          "title": "市场验证条件",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "需观察后续周收盘、供应与需求数据及中东局势是否继续改变风险定价；单日价格变动不足以证明供应基本面已经转向。"
+          ],
+          "sourceIds": [
+            "s-8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-battery-import-probe",
+      "category": "经济",
+      "title": "美国启动电池进口国家安全调查，或为扩大关税提供依据",
+      "published": "2026-12-11",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美国商务部宣布调查进口电池及储能系统的国家安全影响，结果可能成为更广泛关税措施的依据；调查本身并未立即征收新关税。",
+      "facts": "路透报道，美国商务部宣布对进口电池、高性能储能系统及相关部件启动国家安全调查，范围包括电网、电动车、国防和储能用途的电池、逆变器及其他电力转换系统。调查可能为后续关税提供依据，但报道时未宣布已实施新税。",
+      "affected": "中国及其他电池出口商、美国电网储能和电动车产业、采购进口电池的企业。",
+      "sourceIds": [
+        "s-9"
+      ],
+      "claims": [
+        {
+          "text": "美国商务部宣布调查电池、高性能储能系统及相关部件进口的国家安全影响。",
+          "sourceId": "s-9",
+          "quote": "The US Commerce Department said on Friday it has opened a new national security investigation into the import of batteries, high-performance energy storage systems and other related components."
+        },
+        {
+          "text": "调查范围覆盖电网、电动车、国防和储能用途，且可能作为更高关税的依据。",
+          "sourceId": "s-9",
+          "quote": "The Section 232 investigation could be used as a basis for even higher tariffs"
+        }
+      ],
+      "sections": [
+        {
+          "title": "调查不等于关税已经生效",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "Section 232调查覆盖电池及多个终端用途，可能通向关税，但目前确认的政策动作是调查而非征税。联邦公报正式刊载计划在12月16日，晚于本刊截止；税率、实施时间和具体产品边界在本刊时点尚不能据此确定。"
+          ],
+          "sourceIds": [
+            "s-9"
+          ]
+        },
+        {
+          "title": "后续规则与企业影响",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "需等待正式公告、调查结论及总统后续措施，才能评估是否、何时对哪些进口产品加税；现阶段不能把潜在成本说成企业已承担的关税。"
+          ],
+          "sourceIds": [
+            "s-9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-stopgap-funding-bill",
+      "category": "政治",
+      "title": "美国参议院通过临时拨款法案，避免联邦政府周末停摆",
+      "published": "2026-12-12",
+      "eventDate": "2026-12-11",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "参议院在午夜资金到期前通过短期拨款法案并送交特朗普，政府资金延至3月19日；法案放弃部分年末优先事项，将国会预算争论推后到下一截止日。",
+      "facts": "路透报道，美国参议院周五通过避免政府停摆的临时拨款法案，并送交特朗普签署。法案将联邦机构资金延至次年3月19日；众议院已于周三通过文本。报道时总统尚待签署，法案为大多数机构提供短期资金，并未解决全年预算争议。",
+      "affected": "联邦机构雇员、承包商及依赖政府服务的公众；国会预算谈判参与方。",
+      "sourceIds": [
+        "s-10"
+      ],
+      "claims": [
+        {
+          "text": "参议院通过临时拨款法案并送交总统，拨款延至3月19日。",
+          "sourceId": "s-10",
+          "quote": "The Republican-led US Senate on Friday passed legislation to avert a midnight government shutdown and sent it to President Donald Trump to sign into law."
+        },
+        {
+          "text": "当时现行资金原定周六凌晨到期。",
+          "sourceId": "s-10",
+          "quote": "Current funding is due to expire at 12:01 a.m. on Saturday."
+        }
+      ],
+      "sections": [
+        {
+          "title": "停摆风险暂缓，预算谈判未结束",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "参议院表决在资金到期前避免了即时停摆风险，短期资金期限至3月19日；总统签署状态在报道时未确定。该法案并未解决全年拨款分歧，因此只是把下一轮财政谈判推迟到春季截止期。"
+          ],
+          "sourceIds": [
+            "s-10"
+          ]
+        },
+        {
+          "title": "后续财政节点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "核对特朗普是否签署生效，并关注3月19日前的拨款协商及新国会控制权变化如何影响预算安排。"
+          ],
+          "sourceIds": [
+            "s-10"
+          ]
+        }
+      ]
+    }
+  ]
+}
