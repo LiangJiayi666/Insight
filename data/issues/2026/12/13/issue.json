@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-13",
+  "cutoff": "2026-12-13T15:30:01.738Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-12T15:30:01.600Z 至 2026-12-13T15:30:01.738Z；实际 3/12 条。",
+  "notice": "本期共3条合格稿件，未达12条目标：许多检索到的重大报道发布时间早于窗口，已在selectionAudit记录并剔除；Nvidia争议并入中美会晤稿，避免把旧闻拆稿。市场、社会及其他窗口内独立事件的可核实材料不足，未以新闻汇编补数。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-openai-reuters",
+      "publisher": "Reuters（Business Standard转载）",
+      "title": "OpenAI sets up first mainland China subsidiary amid hardware push",
+      "url": "https://www.business-standard.com/technology/tech-news/openai-sets-up-first-mainland-china-subsidiary-amid-hardware-push-126121300145_1.html",
+      "published": "2026-12-13T03:49:51.000Z",
+      "accessed": "2026-12-13T15:31:00.848Z",
+      "method": "Pi搜索mcp__exa__web_search_exa+原文读取mcp__exa__web_fetch_exa",
+      "kind": "媒体报道（Reuters，经Business Standard转载）",
+      "excerpt": "ChatGPT maker OpenAI has established its first subsidiary in mainland China as it expands into consumer electronics, an industry with supply chains heavily concentrated in the world's second-biggest economy. An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management Co Ltd, was established to support supply chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers, as did other US technology companies developing consumer hardware, including Apple, Google, Meta and Amazon.",
+      "limits": "读取的是Reuters经Business Standard刊载的转载全文；文中有关Luxshare和Goertek洽谈的说法归因于The Information及知情人士，不作为已确认交易。"
+    },
+    {
+      "id": "s-chinadaily-fiscal",
+      "publisher": "China Daily",
+      "title": "China to pursue a more proactive, effective fiscal policy in 2027",
+      "url": "http://www.chinadaily.com.cn/a/202612/13/WS6b1e2bc0e4b03ebf851a1e37.html",
+      "published": "2026-12-13T05:23:12.000Z",
+      "accessed": "2026-12-13T15:31:00.848Z",
+      "method": "Pi搜索mcp__exa__web_search_exa+原文读取mcp__exa__web_fetch_exa",
+      "kind": "媒体报道（财政部会议读出的报道）",
+      "excerpt": "China will adopt a more proactive and effective fiscal policy next year while maintaining an appropriate fiscal deficit level, debt scale and spending intensity, according to a readout on Saturday from a meeting of senior ministry officials chaired by Minister of Finance Lan Fo'an. The meeting was held on Friday to study the spirit of the Central Economic Work Conference and map out implementation plans by the fiscal authority. China will issue ultra-long-term special treasury bonds to support national major strategies, strengthen security capacity in key areas, large-scale equipment upgrades and consumer goods trade-in, according to the readout.",
+      "limits": "报道转述财政部会议读出，未读取到财政部原始全文；未提供2027年预算规模或量化支出目标。"
+    },
+    {
+      "id": "s-mof-fiscal-original",
+      "publisher": "中华人民共和国财政部新闻办公室",
+      "title": "财政部党组召开会议传达学习中央经济工作会议精神",
+      "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261212_4006396.htm",
+      "published": "2026-12-12",
+      "accessed": "2026-12-13T15:32:42.948Z",
+      "method": "Pi搜索mcp__exa__web_search_exa+原文读取mcp__exa__web_fetch_exa",
+      "kind": "官方原文",
+      "excerpt": "12月11日，财政部党组书记、部长蓝佛安主持召开党组会议，传达学习中央经济工作会议精神，研究财政部门贯彻落实工作。会议强调，按照中央经济工作会议精神，明年要实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度。发行超长期特别国债，支持“两重”建设、“两新”工作等。安排地方政府专项债券，用于项目建设、补充政府性基金财力、清理政府拖欠企业账款。",
+      "limits": "官网只标发布日期为2026年12月12日，无具体时分；作为背景佐证，不计作新增事件。"
+    },
+    {
+      "id": "s-ap-ecrl",
+      "publisher": "Associated Press（ABC News转载）",
+      "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
+      "url": "https://abcnews.com/International/wireStory/anwar-hails-china-s-fairer-trade-as-malaysia-opens-major-138867925",
+      "published": "2026-12-12T09:02:29.000Z",
+      "accessed": "2026-12-13T15:31:00.848Z",
+      "method": "Pi搜索mcp__exa__web_search_exa+原文读取mcp__exa__web_fetch_exa",
+      "kind": "媒体报道（AP，经ABC News转载）",
+      "excerpt": "Malaysian Prime Minister Anwar Ibrahim praised China’s “fairer” approach to trade, contrasting it with U.S. restrictions that he says threaten developing economies. The launch Saturday involves phase one, spanning 523 kilometers (325 miles), with the remaining stretch expected to open by January 2028, officials said. The ECRL, built by China Communications Construction Company, is one of the most prominent infrastructure projects associated with the BRI.",
+      "limits": "读取的是AP经ABC News转载的报道；对铁路经济效果只作报道称可能带来的作用，不当作已实现结果。"
+    },
+    {
+      "id": "s-ap-trump-xi",
+      "publisher": "Associated Press",
+      "title": "Trump and Xi prepare to meet again as Nvidia fallout leaves a rockier path for US-China relations",
+      "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
+      "published": "2026-12-13T05:06:20.000Z",
+      "accessed": "2026-12-13T15:36:13.243Z",
+      "method": "Pi搜索mcp__exa__web_search_exa+原文读取mcp__exa__web_fetch_exa",
+      "kind": "媒体报道",
+      "excerpt": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months — a frequency both leaders point to as evidence of their commitment to finding a measure of stability in the complicated U.S.-China relationship. But for all the diplomacy, the most difficult issues between Washington and Beijing remain unresolved as the two leaders prepare for their next engagement: an intimate dinner on Tuesday following this year's Group of 20 Leaders' Summit at a Trump golf resort near Miami. A trade truce brokered more than a year ago is set to expire Jan. 10.",
+      "limits": "AP报道部分争议背景基于官员及分析人士说法；会晤尚未举行，结果和休战延期均未确认。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "openai-shanghai-supply-chain-unit",
+      "category": "科技",
+      "title": "OpenAI在上海设供应链子公司，推进消费级AI硬件",
+      "published": "2026-12-13",
+      "eventDate": "2026-10-12（公司注册日期；报道发布于12月13日）",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "OpenAI在上海设立供应链子公司，以对接消费硬件所需的中国专用零部件；这体现其硬件制造供应链布局，不代表其模型服务在中国大陆开放。",
+      "facts": "Reuters报道，OpenAI在上海自贸区注册Aolian（Shanghai）Supply Chain Management Co Ltd，登记日期为10月12日，业务包括软件开发、工业设计及电子产品和机械销售。公司发言人称该实体用于供应链运营，并表示公司需从中国供应商采购部分专用零部件。",
+      "affected": "OpenAI消费硬件团队、中国电子零部件供应商及关注中美科技供应链的企业",
+      "sourceIds": [
+        "s-openai-reuters"
+      ],
+      "claims": [
+        {
+          "text": "OpenAI成立上海子公司以支持供应链运营，并称需向中国供应商采购专用零部件。",
+          "sourceId": "s-openai-reuters",
+          "quote": "An OpenAI spokesperson said the unit, Aolian (Shanghai) Supply Chain Management Co Ltd, was established to support supply chain operations. The spokesperson said OpenAI needed to source some specialised components from Chinese suppliers"
+        },
+        {
+          "text": "该公司在上海自贸区于10月12日注册，登记业务包含软件开发、工业设计和电子产品及机械销售。",
+          "sourceId": "s-openai-reuters",
+          "quote": "Registered in Shanghai's free trade zone on October 12, its listed business activities include software development, industrial design and the sale of electronic products and machinery."
+        }
+      ],
+      "sections": [
+        {
+          "title": "供应链落地不等于服务开放",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "公司发言人把上海实体的用途限定为供应链运营，报道同时指出OpenAI长期不向中国大陆及香港用户提供其模型和ChatGPT。由此可确认的是制造供应链的本地化安排，而非面向中国用户的产品或服务转向。"
+          ],
+          "sourceIds": [
+            "s-openai-reuters"
+          ]
+        },
+        {
+          "title": "后续可验证事项",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续公司披露是否扩大中国零部件采购范围、公开具体产品量产时间或改变服务可用地区，将决定这次设立对业务的实际影响；当前报道没有给出采购金额或量产节点。"
+          ],
+          "sourceIds": [
+            "s-openai-reuters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-2027-fiscal-policy-signals",
+      "category": "经济",
+      "title": "中国财政部会议提出2027年更积极财政政策方向",
+      "published": "2026-12-13",
+      "eventDate": "2026-12-11（财政部会议）",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "财政部会议提出以超长期特别国债、地方专项债和定向支出支持重点项目、消费品以旧换新及民生；暂未披露赤字率或新增债务额度，不能据此量化刺激力度。",
+      "facts": "China Daily报道，财政部长蓝佛安主持的部级会议提出，2027年实施更积极有效的财政政策，同时保持适当赤字水平、债务规模和支出强度。会议提及发行超长期特别国债、安排地方专项债，并将支出更多投向民生、消费和长期增长动力。",
+      "affected": "地方政府、设备更新与消费品以旧换新参与者、项目建设企业及公共服务受益群体",
+      "sourceIds": [
+        "s-chinadaily-fiscal"
+      ],
+      "claims": [
+        {
+          "text": "财政部会议提出2027年采取更积极有效的财政政策，但维持适当赤字水平、债务规模和支出强度。",
+          "sourceId": "s-chinadaily-fiscal",
+          "quote": "China will adopt a more proactive and effective fiscal policy next year while maintaining an appropriate fiscal deficit level, debt scale and spending intensity"
+        },
+        {
+          "text": "会议提出发行超长期特别国债支持国家战略、设备更新和消费品以旧换新。",
+          "sourceId": "s-chinadaily-fiscal",
+          "quote": "China will issue ultra-long-term special treasury bonds to support national major strategies, strengthen security capacity in key areas, large-scale equipment upgrades and consumer goods trade-in"
+        }
+      ],
+      "sections": [
+        {
+          "title": "这是政策方向，不是已公布的刺激额度",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "会议同时强调维持适当赤字、债务和支出强度，且报道没有列出额度、赤字率或发行时间表。因此可确认政策工具和投向延续偏积极取向，但不能从措辞直接推算财政扩张规模。"
+          ],
+          "sourceIds": [
+            "s-chinadaily-fiscal"
+          ]
+        },
+        {
+          "title": "落地评估看预算与债券安排",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续预算报告和债券发行计划若披露年度额度、项目分配及拨付进度，才可判断政策力度是否较上年变化，以及消费和项目支出何时形成实际需求。"
+          ],
+          "sourceIds": [
+            "s-chinadaily-fiscal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trump-xi-g20-trade-truce",
+      "category": "政治",
+      "title": "特朗普与习近平将于G20期间会晤，芯片管制与贸易休战成焦点",
+      "published": "2026-12-13",
+      "eventDate": "2026-12-15（预定会晤）",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "特朗普与习近平计划在G20期间会晤，但AP报道指出贸易休战将于1月10日到期、美国国会对先进芯片限制的压力升高，且中方尚未确认延期；现阶段不能把特朗普所称延长视作双方已达成协议。",
+      "facts": "美联社报道，两国领导人计划在迈阿密G20峰会后于周二共进晚餐。贸易休战预计2027年1月10日到期，特朗普周四称将延长，但中国官员尚未确认同意。报道还指出，美国国会两党推动限制中国获取先进芯片，白宫对会谈成果预期较低，称不期待重大公告。",
+      "affected": "中美出口商、先进芯片与AI产业、稀土供应链及台湾安全议题相关方",
+      "sourceIds": [
+        "s-ap-trump-xi"
+      ],
+      "claims": [
+        {
+          "text": "AP报道称特朗普与习近平计划举行面对面会晤。",
+          "sourceId": "s-ap-trump-xi",
+          "quote": "Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months"
+        },
+        {
+          "text": "报道称中美贸易休战预计于1月10日到期。",
+          "sourceId": "s-ap-trump-xi",
+          "quote": "A trade truce brokered more than a year ago is set to expire Jan. 10."
+        },
+        {
+          "text": "特朗普称休战将延长，但中国官员尚未确认习近平同意。",
+          "sourceId": "s-ap-trump-xi",
+          "quote": "Chinese officials have not yet confirmed that Xi has agreed to extend the trade truce."
+        },
+        {
+          "text": "白宫称会谈不预期有重大公告。",
+          "sourceId": "s-ap-trump-xi",
+          "quote": "The White House has set low expectations for Tuesday's talks, telling reporters that no major announcements are expected."
+        }
+      ],
+      "sections": [
+        {
+          "title": "延期表态仍未成为双边承诺",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "AP报道明确区分特朗普单方面称休战会延长与中方尚未确认同意。到期日1月10日使会晤具有明确时间压力，但白宫又称不期待重大公告，因此市场不应把口头表态直接视为关税安排已落实。"
+          ],
+          "sourceIds": [
+            "s-ap-trump-xi"
+          ]
+        },
+        {
+          "title": "观察会后文件与芯片政策动向",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "判断缓和是否延续，应看双方是否公布延期条款、期限及关税安排，以及美国对先进芯片的限制是否进入立法或行政落地阶段。若没有双方确认，休战期限临近仍是贸易不确定性的直接来源。"
+          ],
+          "sourceIds": [
+            "s-ap-trump-xi"
+          ]
+        }
+      ]
+    }
+  ]
+}
