@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { updateLedger, deliverDailyReport, maintain } from '../src/operations.mjs';
+import { updateLedger, maintain } from '../src/operations.mjs';
+import { uploadDailyToDrive } from '../src/drive-delivery.mjs';
 import { syncGit } from '../src/git-sync.mjs';
 import { acquireLock, chinaDate, readJson, saveJson } from '../src/runtime.mjs';
 import { shiftDate } from '../src/daily-plan.mjs';
@@ -14,7 +15,7 @@ try {
   const settings = await readJson(path.join(root, 'config/settings.json'));
   const chinaTime = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Shanghai', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(now);
   if (process.argv.includes('--notify') && chinaTime >= settings.deliveryLocalTime) {
-    try { console.log('daily-report:', await deliverDailyReport(root, { now, scheduledEdition: shiftDate(chinaDate(now), -1) })); }
+    try { await updateLedger(root, shiftDate(chinaDate(now), -1)); console.log('daily-drive:', await uploadDailyToDrive(root, shiftDate(chinaDate(now), -1))); }
     catch (e) { notificationError = e; }
   } else await updateLedger(root, chinaDate());
   console.log(JSON.stringify(await maintain(root)));

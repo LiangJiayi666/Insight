@@ -4,26 +4,26 @@
 
 | 入口 | 调用方 | 用途 |
 | --- | --- | --- |
-| `scripts/operations.mjs --notify` | Windows任务 `Insight-Daily-Operations`，08:30 | 汇总用量、发送台账和日报、备份清理、Git同步 |
+| `scripts/operations.mjs --notify` | Windows任务 `Insight-Daily-Operations`，08:30 | 汇总用量、上传日报到飞书空间、备份清理、Git同步 |
 | `src/operations.mjs` 的 `deliverDailyReport` | 飞书桥接收到绑定用户的“日报” | 发送同样的台账与附件 |
-| `scripts/bridge-evening-check.ps1` | Windows任务 `Insight-Bridge-Evening` | 检查早间投递记录，必要时启动飞书桥接；自身不调用模型、不发消息 |
+| `scripts/bridge-evening-check.ps1` | Windows任务 `Insight-Bridge-Evening` | 检查并重试早间云空间上传；不调用模型、不发消息 |
 | `scripts/git-sync.mjs` | 手工维护 | 单独重试Git同步 |
 
-早间巡检每天北京时间 08:30 通过 `scripts/bridge-evening-hidden.vbs` 隐藏启动，在同一进程内每 10 分钟检查上一刊期的台账和附件记录。两项均确认投递后退出，最晚检查到 11:30。
+早间巡检每天北京时间 08:30 通过 `scripts/bridge-evening-hidden.vbs` 隐藏启动，每 10 分钟检查并重试上一刊期上传，最晚检查到 11:30。上传结果不确定时停止重试，需先检查空间避免重复。
 
 ## 投递
 
-定时与手动共享 `deliverDailyReport`。定时推送发送前一北京日期的刊期。飞书“日报”指令发送过去 24 小时内发布的最新刊期，跨午夜也可获取。旧刊缺少发布时间时，使用已记录的补刊时间或采集截止时间作为近似值。
+定时上传前一北京日期的刊期，以 `Insight-Daily-日期.html` 保存在飞书“我的空间”根目录；需下载后使用浏览器打开。飞书“日报”指令仍通过聊天发送过去 24 小时内发布的最新刊期和用量台账。旧刊缺少发布时间时，使用已记录的补刊时间或采集截止时间作为近似值。
 
-台账和日报分别去重，一项失败仍尝试另一项。每次投递共用一次飞书认证；已成功投递的两项都不再调用网络。定时按日期去重，手动按消息ID去重，用户发送新的一条“日报”可重新获取。
+自动上传按刊期去重；聊天指令中的台账和日报分别去重，按消息ID去重，发送新的一条“日报”可重新获取。
 
 `data/delivery-ledger/`保存发送状态、uuid、file_key与message_id。网络中断记为uncertain并复用uuid；供应商去重有时间边界，接口成功也不代表已读。`status=sent`可能只是缺刊提示或昨日附件，需同时检查 `kind` 与 `editionDate`。
 
 维护结束后保存 `data/runtime/health.json`，对已到制作截止时间仍缺刊、窗口遗漏、发布文件不一致等情况返回非零退出码。不会再仅因台账和缺刊提示发送成功就将整次维护标为正常。手动只读诊断使用 `npm run doctor`；联网依赖另用 `npm run pi:probe` 和 `npm run pi:smoke` 验证。
 
-飞书凭证和绑定信息由现有 `~/.pi/feishu-bridge/` 提供，不放入本项目。外部桥接只依赖 `src/operations.mjs` 的 `deliverDailyReport` 接口。
+飞书应用凭证由 `~/.pi/feishu-bridge/` 提供；上传复用毕设脚本和其 Windows 加密保存的个人授权。首次或授权过期时运行 `scripts/飞书空间授权.cmd`。外部桥接仍使用 `src/operations.mjs` 的 `deliverDailyReport` 接口。
 
-定时维护在北京时间 08:30 起可推送上一刊期。需要电脑开机、用户登录并联网。
+定时维护在北京时间 08:30 起上传上一刊期。需要电脑开机、用户登录并联网。
 
 ## 用量与存储
 
@@ -33,7 +33,7 @@
 - 每次清理前在 `backups/YYYY-MM-DD/`备份配置、稿件、证据、工具返回、台账、投递记录与发布状态，并逐文件核对SHA256；备份保留7天。
 - 同盘备份不能防磁盘损坏；未配置异盘备份或公网托管。
 
-手动执行 `node scripts/operations.mjs` 会统计、备份、清理及同步Git；追加 `--notify`才启用晚间投递。测试使用临时目录与模拟请求，不发送真实消息。
+手动执行 `node scripts/operations.mjs` 会统计、备份、清理及同步Git；追加 `--notify`才启用定时上传。测试使用临时目录与模拟请求，不发送真实消息。
 
 ## Git与历史文件
 
