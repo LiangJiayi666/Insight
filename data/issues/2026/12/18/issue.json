@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "cutoff": "2026-12-18T15:30:02.008Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-17T15:30:02.910Z 至 2026-12-18T15:30:02.008Z；实际 1/12 条。",
+  "notice": "目前仅1条入选；目标条数未达成。搜索中发现的欧盟补贴调查报道时间均早于窗口起点（Reuters为2026-12-17T08:38:27Z；Xinhua为2026-12-17 17:48北京时间，即09:48Z），故排除。Exa搜索后续真实返回免费MCP限流并给出本地退避时间，未继续调用；全球企业/科技、市场及社会候选的独立原文与历史数据追查因此不足，本期覆盖存在缺口。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-japan-reuters",
+      "publisher": "Reuters（由Investing.com转载）",
+      "title": "Japan’s biggest postwar military buildup reaches factories and homes",
+      "url": "https://www.investing.com/news/world-news/japans-biggest-postwar-military-buildup-reaches-factories-and-homes-5094404",
+      "published": "2026-12-18T07:40:49.000Z",
+      "accessed": "2026-12-18T15:30:58.452Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Japan said on Friday it would prepare its military, industry and society for prolonged conflict, drawing lessons from Russia’s war on Ukraine as it accelerates its biggest military buildup since World War Two to counter China’s growing power.\n\nIn a new national security plan, Prime Minister Sanae Takaichi’s government outlined measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones to supplement or replace costlier manned military equipment.\n\nJapan’s last security review in 2022 focused on acquiring the weapons to strike back against an attacker. The latest plan marks a further retreat from postwar pacifism, placing greater emphasis on the country’s ability to keep fighting.",
+      "limits": "转载Reuters报道；正文提供精确时间为Investing.com页面显示的发布时间，未使用第二个版本推断时间。官方材料用于核对政策框架与预算数字。"
+    },
+    {
+      "id": "s-japan-mofa",
+      "publisher": "日本外务省",
+      "title": "Formulation of the Three Strategic Documents Including the “National Security Strategy (NSS)”",
+      "url": "https://www.mofa.go.jp/fp/nsp/pageite_000001_01999.html",
+      "published": "2026-12-18",
+      "accessed": "2026-12-18T15:30:58.452Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "官方原文",
+      "excerpt": "On December 18, the \"Three Strategic Documents,\" namely, the \"National Security Strategy (NSS),\" the \"National Defense Strategy (NDS),\" and the \"Defense Buildup Program\" were approved by the Cabinet.\n\nTo this end, the Government of Japan has announced that expenses based on the contracts for defense buildup over a five-year period will amount to approximately 70 trillion yen and the scale of the program will be approximately 66.3 trillion yen in the Defense Buildup Program, and that the total scale including initiatives to strengthen the security infrastructure and those for the transformation of defense capabilities is expected to reach approximately 90 trillion yen on an outlay basis over a five-year period.",
+      "limits": "官方说明页标注发布日期为日，没有具体时刻；只用于当天决策及官方预算口径佐证，不用于窗口内主新闻时间判断。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "japan-security-plan-2026",
+      "category": "政治",
+      "title": "高市早苗内阁通过新版安保战略，五年防卫建设计划规模约66.3万亿日元",
+      "published": "2026-12-18",
+      "eventDate": "2026-12-18",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "日本内阁通过新版国家安全与防卫文件，政策着力点从取得反击能力进一步扩展到长期持续作战、军工产能和民用社会韧性；官方公布的防卫建设计划规模约66.3万亿日元，含相关安全基础设施等支出则五年约90万亿日元。",
+      "facts": "日本政府通过新版国家安全战略等文件，提出战时转换部分民用产线、储备弹药并扩大无人机生产，也要求地方与企业准备避难设施及粮食、燃料、药品供应。Reuters报道将其描述为较2022年更强调持续作战能力；日本外务省称五年防卫建设计划规模约66.3万亿日元，含其他安全相关措施按支出计算约90万亿日元。",
+      "affected": "日本纳税人、地方政府、国防与制造业企业，以及需承担民防和基础设施韧性准备的居民。",
+      "sourceIds": [
+        "s-japan-reuters",
+        "s-japan-mofa"
+      ],
+      "claims": [
+        {
+          "text": "新版计划要求在战时将民用生产线转为军事用途、储备弹药并大量生产无人机。",
+          "sourceId": "s-japan-reuters",
+          "quote": "measures to switch civilian production lines to military use in wartime, stockpile munitions and mass-produce drones"
+        },
+        {
+          "text": "日本内阁于12月18日批准国家安全战略、国家防卫战略与防卫力整备计划。",
+          "sourceId": "s-japan-mofa",
+          "quote": "On December 18, the \"Three Strategic Documents,\" namely, the \"National Security Strategy (NSS),\" the \"National Defense Strategy (NDS),\" and the \"Defense Buildup Program\" were approved by the Cabinet."
+        },
+        {
+          "text": "官方公布防卫建设计划五年规模约66.3万亿日元，含安全基础设施等措施的总支出规模约90万亿日元。",
+          "sourceId": "s-japan-mofa",
+          "quote": "the scale of the program will be approximately 66.3 trillion yen in the Defense Buildup Program, and that the total scale including initiatives to strengthen the security infrastructure and those for the transformation of defense capabilities is expected to reach approximately 90 trillion yen on an outlay basis over a five-year period."
+        }
+      ],
+      "sections": [
+        {
+          "title": "从装备采购转向全社会持续作战准备",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "Reuters对照2022年文件指出，旧战略更聚焦取得反击武器，新战略增加战时转产、弹药库存、无人机规模化和民用基础设施韧性。这说明变化不仅是军费增加，也涉及产业动员与社会保障；这是对报道所列措施的归纳，不代表这些能力已建成。"
+          ],
+          "sourceIds": [
+            "s-japan-reuters"
+          ]
+        },
+        {
+          "title": "计划数字的边界",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "外务省将约66.3万亿日元表述为防卫力整备计划规模，约90万亿日元则包含安全基础设施及防卫能力转型等项目并按支出计算；两者口径不同，不应当作同一预算的替代数字。后续实施进度和年度预算将检验规划能否转化为产能与民防能力。"
+          ],
+          "sourceIds": [
+            "s-japan-mofa"
+          ]
+        }
+      ]
+    }
+  ]
+}
