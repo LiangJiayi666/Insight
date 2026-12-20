@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "cutoff": "2026-12-20T15:30:02.293Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-19T15:30:02.335Z 至 2026-12-20T15:30:02.293Z；实际 1/12 条。",
+  "notice": "目标12条，本期仅1条符合窗口且有可读正文证据。排除世界人工智能合作组织全会（早于窗口）、中国镓对美出口（缺可比历史原表）、美国对日企出口管制（无精确发布时间/公告）、新疆MERS（早于窗口）及技术目录公告（官方原文实际发布于10月16日）。其他搜索结果多为汇编、旧闻或只标日期。少发原因是严格时间与证据要求，不代表全面独立核验。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-trump-taskforce",
+      "publisher": "Reuters（Devdiscourse转载）",
+      "title": "Trump says he wants group probing alleged China interference to work longer",
+      "url": "https://www.devdiscourse.com/article/international/4023608-trump-says-he-wants-group-probing-alleged-china-interference-to-work-longer",
+      "published": "2026-12-19T21:06:00+00:00",
+      "accessed": "2026-12-20T15:36:31.633Z",
+      "method": "Pi搜索 mcp__exa__web_search_exa + 正文读取 mcp__exa__web_fetch_exa",
+      "kind": "媒体报道",
+      "excerpt": "US President Donald Trump on Saturday said he had asked a White House task force looking into whether China had interfered in the 2020 election to keep working till January 28, 2027. \"It recently located some documents that are extremely sensitive that must see the light of day,\" Trump wrote in a Truth Social post, without giving details.",
+      "limits": "Reuters稿件由Devdiscourse转载；未披露所称文件内容或独立证实干预指控。页面创建时间为印度标准时间2026-12-20 02:36，换算UTC为2026-12-19 21:06，位于窗口。工具响应没有显示实际读取时分秒，访问字段记录日期。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "trump-taskforce-extension",
+      "category": "政治",
+      "title": "特朗普要求调查中国干预指控的白宫小组延长工作至2027年1月28日",
+      "published": "2026-12-19",
+      "eventDate": "2026-12-19",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "特朗普称已要求白宫调查小组继续工作至2027年1月28日，并称小组发现敏感文件；报道没有披露文件内容，也没有证实有关干预的指控。",
+      "facts": "路透社报道，美国总统特朗普表示，已要求调查中国是否干预2020年大选的白宫特别工作组继续工作至2027年1月28日。他在Truth Social称小组最近找到“极其敏感”的文件，称其应公开，但没有说明文件内容。报道未提供调查结论或独立证据。",
+      "affected": "白宫调查工作组、美国公众及中美政治关系观察者",
+      "sourceIds": [
+        "s-trump-taskforce"
+      ],
+      "claims": [
+        {
+          "text": "特朗普要求工作组将工作延长至2027年1月28日。",
+          "sourceId": "s-trump-taskforce",
+          "quote": "he had asked a White House task force looking into whether China had interfered in the 2020 election to keep working till January 28, 2027."
+        },
+        {
+          "text": "特朗普称小组发现敏感文件，但未给出细节。",
+          "sourceId": "s-trump-taskforce",
+          "quote": "It recently located some documents that are extremely sensitive that must see the light of day,\" Trump wrote in a Truth Social post, without giving details."
+        }
+      ],
+      "sections": [
+        {
+          "title": "延长调查不等于指控获证实",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道仅支持特朗普要求延长期限并声称发现敏感文件；没有说明文件性质、核查过程或指控证据。因此，不能由延长工作推断调查已经证实中国干预。后续判断应以任务授权、公开调查材料或正式结论为依据。"
+          ],
+          "sourceIds": [
+            "s-trump-taskforce"
+          ]
+        }
+      ]
+    }
+  ]
+}
