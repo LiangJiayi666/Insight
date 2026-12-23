@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "cutoff": "2026-12-22T15:59:59.999Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-21T15:59:59.999Z 至 2026-12-22T15:59:59.999Z；实际 1/12 条。",
+  "notice": "补刊：于2026-12-23补建，资料在历史截止时间之后整理，不是当日网页快照。本刊于2026-12-23补建并事后读取网页，无法还原刊期当日网页快照。Exa第二次搜索触发真实限流，程序提示等待至2026-12-23T00:01:08.207Z；未立即重试。因而只完成有限候选发现和一条可读取正文的报道，未达到12条且经济、社会、政治及全球企业科技覆盖不足；不能据此视为全面日报。AP正文读取内容有限，按实际返回片段引用。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "Associated Press",
+      "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+      "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
+      "published": "2026-12-22T09:16:59.000Z",
+      "accessed": "2026-12-23T00:01:08.867Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+网页读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "BANGKOK (AP) — China warned of possible countermeasures to protect its companies and interests against “frantic” U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China and further curb its access to advanced computer chips.",
+      "limits": "网页读取返回正文片段有限，未取得完整后文；中国反制措施尚为警告，报道未显示已实施。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-us-ai-export-controls",
+      "category": "政治",
+      "title": "美国国会通过加强对华AI芯片出口限制法案，中国警告将采取反制措施",
+      "published": "2026-12-22",
+      "eventDate": "2026-12-21/2026-12-22",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美国国会推进收紧对华先进芯片限制后，中国公开警告可能采取反制；目前可确认的是立法推进与外交表态，不能将潜在反制写成已落地措施。",
+      "facts": "美联社12月22日报道，美国国会周一通过一项旨在进一步限制中国获取先进芯片的法案。报道指出，北京称美国正在人工智能等技术领域设置限制和合作壁垒，并警告可能采取反制措施保护中国企业及利益。现有读取片段没有提供法案后续签署状态或中国已实施反制的证据。",
+      "affected": "先进芯片、人工智能及相关设备供应链企业，以及中美科技贸易关系",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "美国国会通过旨在进一步限制中国获取先进芯片的法案。",
+          "sourceId": "s-1",
+          "quote": "after Congress on Monday passed a bill that would ramp up restrictions against China and further curb its access to advanced computer chips."
+        },
+        {
+          "text": "中国警告可能采取反制措施保护本国企业及利益。",
+          "sourceId": "s-1",
+          "quote": "China warned of possible countermeasures to protect its companies and interests"
+        }
+      ],
+      "sections": [
+        {
+          "title": "从立法推进到政策风险",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "已读报道支持的变化是美国国会推动限制升级，以及中国发出可能反制的信号；它并不证明法案已经完成签署生效，也不证明任何反制措施已经执行。对供应链的直接含义是政策不确定性上升，但具体企业、产品范围及成本影响需以法案文本和后续官方措施为准。"
+          ],
+          "sourceIds": [
+            "s-1"
+          ]
+        },
+        {
+          "title": "后续核验重点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "应核对法案最终文本、总统签署或否决状态，以及中国主管部门是否发布具体反制措施；这些信息将决定本次表态是否转化为实际贸易约束。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  ]
+}
