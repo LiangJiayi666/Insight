@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-21",
+  "cutoff": "2026-12-21T15:59:59.999Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-20T15:30:02.293Z 至 2026-12-21T15:59:59.999Z；实际 5/12 条。",
+  "notice": "补刊：于2026-12-23补建，资料在历史截止时间之后整理，不是当日网页快照。本期为事后补建，网页读取日期为2026-12-23；无法还原刊期当日网页快照。入选5条，未达到12条目标：历史窗口内可核对的独立报道有限，若干候选同属事件或窗口外。中国LPR历史原表正文未能取得，作为资料受限简讯；社会覆盖不足。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-senate-cnbc",
+      "publisher": "CNBC",
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+      "published": "2026-12-21T11:10:02Z",
+      "accessed": "2026-12-23T15:31:40.541Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The Senate's unanimous attempt to choke off China's access to the most advanced American AI compute could move to a House vote as early as this week. The measures are designed to tighten oversight of advanced chip sales and include proposals to verify where exported chips end up. Market focus is on what the measures could mean for Nvidia and its suppliers.",
+      "limits": "媒体对法案进展的报道，未读取国会法案文本或公司公告；页面将该措施概称为bill。"
+    },
+    {
+      "id": "s-waico-chinadaily",
+      "publisher": "China Daily",
+      "title": "World AI cooperation body starts operations in Shanghai",
+      "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b2892bbe4b03ebf851a3845.html",
+      "published": "2026-12-20T16:00:00Z",
+      "accessed": "2026-12-23T15:31:03.086Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The World Artificial Intelligence Cooperation Organization began substantive operations on Saturday as its council convened a plenary session in Shanghai to adopt key internal regulations and appoint the group's first secretary-general. More than 300 representatives from founding member states and relevant international organizations attended the session, which reviewed and adopted the WAICO Council's rules of procedure and regulations on the work of the secretariat, among other documents.",
+      "limits": "中国官方媒体报道；未读取WAICO会议决议或独立媒体对组织治理安排的报道。"
+    },
+    {
+      "id": "s-lpr-reuters",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "China holds lending benchmarks in December for 19th successive month",
+      "url": "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+      "published": "2026-12-21T01:15:38Z",
+      "accessed": "2026-12-23T15:31:03.086Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "The one-year loan prime rate (LPR) was kept at 3.00%, while the five-year LPR was unchanged at 3.50%. In a Reuters survey of 26 market participants last week, all respondents expected the one-year and five-year LPRs to be held steady. The People’s Bank of China calculates the LPR, normally charged to the most creditworthy borrowers, each month based on proposed rates submitted by 20 designated commercial banks.",
+      "limits": "通过转载页读取Reuters报道；已查到央行LPR公告目录和上年同期公告，但本次未取得2026年各月独立公告正文。"
+    },
+    {
+      "id": "s-senegal-semafor",
+      "publisher": "Semafor",
+      "title": "Senegal wins creditor backing for $2.2B IMF loan",
+      "url": "https://www.semafor.com/article/12/21/2026/senegal-wins-creditor-backing-for-22-billion-imf-loan",
+      "published": "2026-12-21T14:21:00Z",
+      "accessed": "2026-12-23T15:33:21.228Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Senegal’s creditors, led by China and France, backed a new $2.2 billion IMF loan for the country and urged the fund to approve it quickly, removing one of the last obstacles to a deal delayed for months by political deadlock in Dakar. The 20-nation group, which also includes the US and Japan, pledged to renegotiate what Senegal owes them, a commitment the IMF requires before lending, and pressed private lenders, including bondholders, to accept terms at least as generous.",
+      "limits": "页面时间为9:21am EST，换算为UTC；报道讲的是债权人支持和融资保证，不等于IMF已批准贷款。"
+    },
+    {
+      "id": "s-cn-hk-market-fmt",
+      "publisher": "Free Malaysia Today（Reuters）",
+      "title": "Stocks in China, Hong Kong edge higher, tracking regional gains",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/21/stocks-in-china-hong-kong-edge-higher-tracking-regional-gains",
+      "published": "2026-12-21T05:36:00Z",
+      "accessed": "2026-12-23T15:35:19.138Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "By the midday break, the Shanghai Composite index was up 0.4% at 3,632.42 points. The blue-chip CSI300 index rose 0.2%. The startup board ChiNext Composite index was higher by 1.7% and Shanghai’s tech-focused STAR50 index was up 0.2%. Also leading gains, the AI sector added 1.8% while the defence sector gained 3.9%.",
+      "limits": "Reuters市场报道的日内截面，不是收盘数据；将LPR和区域股市表现放在同一文中，本稿只摘录指数盘中变化。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "us-senate-ai-chip-controls",
+      "category": "政治",
+      "title": "美国参议院一致通过收紧AI芯片出口管制方案，议案仍待众议院审议",
+      "published": "2026-12-21",
+      "eventDate": "2026-12-20/2026-12-21",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "参议院一致通过一揽子出口管制措施，拟强化先进芯片流向核查并扩大国会对出口许可的影响；在众议院审议及后续生效前，不能视作已实施法律。",
+      "facts": "CNBC报道，美国参议院一致支持收紧先进AI芯片出口管制的措施，可能于当周交众议院表决。提案包括加强芯片销售监督、核验出口芯片最终去向；报道还称法案可能影响英伟达及供应商，并引用摩根大通对ASML 2028年收入情景的估算。来源是媒体报道，本文未读取法案原文。",
+      "affected": "先进AI芯片出口商、芯片设备供应商及受出口许可约束的交易方",
+      "sourceIds": [
+        "s-senate-cnbc"
+      ],
+      "claims": [
+        {
+          "text": "参议院一致支持收紧先进AI芯片出口管制措施，众议院审议仍待进行。",
+          "sourceId": "s-senate-cnbc",
+          "quote": "The Senate's unanimous attempt to choke off China's access to the most advanced American AI compute could move to a House vote as early as this week."
+        },
+        {
+          "text": "方案包括加强出口芯片流向核验。",
+          "sourceId": "s-senate-cnbc",
+          "quote": "The measures are designed to tighten oversight of advanced chip sales and include proposals to verify where exported chips end up."
+        }
+      ],
+      "sections": [
+        {
+          "title": "方案仍处立法程序",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "报道所述是参议院通过、众议院尚待审议的措施；因此此时能确认的是国会推进立法，而非新规则已经生效。"
+          ],
+          "sourceIds": [
+            "s-senate-cnbc"
+          ]
+        },
+        {
+          "title": "供应链影响取决于最终文本",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "若核验及许可约束进入最终法律并实际执行，影响将沿出口商、设备维护服务和跨境算力供应链传导；但CNBC没有提供最终文本或执行细则，不能据此断言具体企业收入已受损。"
+          ],
+          "sourceIds": [
+            "s-senate-cnbc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waico-begins-operations",
+      "category": "政治",
+      "title": "世界人工智能合作组织在上海启动实质运作并任命首任秘书长",
+      "published": "2026-12-20",
+      "eventDate": "2026-12-19",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "WAICO理事会在上海通过内部规则并任命首任秘书长，组织从倡议和成立阶段转向实质运作；其后续影响仍取决于成员合作能否落地为项目。",
+      "facts": "China Daily报道，世界人工智能合作组织理事会在上海召开全体会议，通过理事会程序规则及秘书处工作规定，并任命首任秘书长。报道说逾300名创始成员国及相关国际组织代表出席，讨论2027年工作重点。会议及安排来自单一媒体报道，本稿未取得组织决议原文。",
+      "affected": "WAICO成员国政府、参与AI治理与能力建设的机构及相关产业",
+      "sourceIds": [
+        "s-waico-chinadaily"
+      ],
+      "claims": [
+        {
+          "text": "理事会通过内部规则并任命首任秘书长。",
+          "sourceId": "s-waico-chinadaily",
+          "quote": "The World Artificial Intelligence Cooperation Organization began substantive operations on Saturday as its council convened a plenary session in Shanghai to adopt key internal regulations and appoint the group's first secretary-general."
+        },
+        {
+          "text": "会议有逾300名代表出席。",
+          "sourceId": "s-waico-chinadaily",
+          "quote": "More than 300 representatives from founding member states and relevant international organizations attended the session"
+        }
+      ],
+      "sections": [
+        {
+          "title": "组织从成立转入运作",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "本次会议处理了规则和秘书处安排，并宣布首任秘书长任命；这些制度建设是组织开始运转的直接进展。"
+          ],
+          "sourceIds": [
+            "s-waico-chinadaily"
+          ]
+        },
+        {
+          "title": "执行能力是后续观察重点",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "成员代表规模和内部规则显示组织框架已搭建，但单次会议报道不能证明技术合作或治理项目已产生结果。后续应以正式工作计划、成员参与和已启动项目验证其实际能力。"
+          ],
+          "sourceIds": [
+            "s-waico-chinadaily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-lpr-held-december-2026",
+      "category": "金融",
+      "title": "中国12月LPR连续第19个月持平：一年期3.00%、五年期以上3.50%",
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "两档贷款市场报价利率继续不变，延续连续19个月持平的状态；报道将其置于国内需求偏弱与海外利率偏紧背景，但未提供足以独立判断政策空间的历史原表。",
+      "facts": "Reuters报道，中国12月一年期LPR维持3.00%，五年期LPR维持3.50%，为连续第19个月不变。央行LPR目录列有当月及前月公告，但此次读取未取得2026年逐月公告正文，因此不据此推算利率路径，也不把记者对经济背景的解释当成央行表述。",
+      "affected": "贷款定价参考LPR的企业和居民，以及银行信贷业务",
+      "sourceIds": [
+        "s-lpr-reuters"
+      ],
+      "claims": [
+        {
+          "text": "12月一年期LPR为3.00%，五年期为3.50%，连续第19个月不变。",
+          "sourceId": "s-lpr-reuters",
+          "quote": "The one-year loan prime rate (LPR) was kept at 3.00%, while the five-year LPR was unchanged at 3.50%."
+        }
+      ],
+      "sections": [
+        {
+          "title": "本次报价结果",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "Reuters报道两档LPR均未调整。央行目录确有2026年12月、11月和10月公告，但本次读取未取得逐条公告正文，故不补写前次和上年同期比较。"
+          ],
+          "sourceIds": [
+            "s-lpr-reuters"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "可确认本月报价和媒体所述连续持平期数，但未取得足以核对相邻月份、上年同期的官方逐月数据；不对利率变化趋势或传导效果作分析。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "未取得2026年10月、11月及12月各期央行公告正文中的逐期报价，无法构造相邻月序列。",
+          "未取得官方2025年12月公告的可核对原文用于上年同期比较。"
+        ],
+        "attempts": [
+          {
+            "query": "site:pbc.gov.cn 2026年12月21日 贷款市场报价利率 3.00 3.50 2025 2026",
+            "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/index.html",
+            "result": "unavailable",
+            "detail": "搜索返回央行LPR目录和若干旧公告，但未返回2026年12月、11月及10月公告正文链接或逐期数据。"
+          },
+          {
+            "query": "site:pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/ 2026年12月21日 LPR 公告 2026年11月20日 2026年10月20日",
+            "url": "https://www.pbc.gov.cn/zhengcehuobisi/125207/125213/125440/3876551/index.html",
+            "result": "unavailable",
+            "detail": "第二次不同措辞的官方定向搜索仍只给目录列表和部分更早公告；未获取所需三期原文，因此历史序列留空。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "senegal-imf-creditor-assurance",
+      "category": "经济",
+      "title": "塞内加尔20国债权人支持IMF约22亿美元方案，承诺谈判债务处理",
+      "published": "2026-12-21",
+      "eventDate": "2026-12-18",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "由中国和法国共同主持的官方债权人委员会承诺与塞内加尔谈判债务处理，并支持IMF尽快批准约22亿美元方案；这满足融资保证条件，但减债规模和条款仍待谈判。",
+      "facts": "Semafor报道，塞内加尔20国债权人支持IMF约22亿美元贷款方案并敦促尽快审批，承诺就塞内加尔对其所欠债务重组进行谈判，也要求私人债权人接受至少同等优惠条件。此举消除推进贷款的一项障碍，但不是IMF董事会批准或已完成债务重组。",
+      "affected": "塞内加尔政府、官方及私人债权人、依赖IMF融资的公共财政",
+      "sourceIds": [
+        "s-senegal-semafor"
+      ],
+      "claims": [
+        {
+          "text": "20国债权人支持约22亿美元IMF贷款并承诺谈判债务处理。",
+          "sourceId": "s-senegal-semafor",
+          "quote": "Senegal’s creditors, led by China and France, backed a new $2.2 billion IMF loan for the country and urged the fund to approve it quickly, removing one of the last obstacles to a deal delayed for months by political deadlock in Dakar. The 20-nation group, which also includes the US and Japan, pledged to renegotiate what Senegal owes them"
+        },
+        {
+          "text": "债权人要求私人贷款方提供至少同等优惠条款。",
+          "sourceId": "s-senegal-semafor",
+          "quote": "and pressed private lenders, including bondholders, to accept terms at least as generous."
+        }
+      ],
+      "sections": [
+        {
+          "title": "融资保证解除一项审批障碍",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "债权人承诺谈判债务处理，满足IMF提出的合作方融资保证条件之一；报道没有说董事会已经批准方案。"
+          ],
+          "sourceIds": [
+            "s-senegal-semafor"
+          ]
+        },
+        {
+          "title": "减债效果尚不能量化",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "债权人尚需谈判具体重组条款，私人债权人也须按可比待遇原则协商。因此现阶段可确认的是融资程序推进，不能将22亿美元方案等同于已经落实的现金流或债务减免。"
+          ],
+          "sourceIds": [
+            "s-senegal-semafor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-hk-equities-midday-rise",
+      "category": "金融",
+      "title": "中国内地与香港股市午间走高，AI及防务板块领涨",
+      "published": "2026-12-21",
+      "eventDate": "2026-12-21",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "午间交易中沪指、恒指及科技板块上涨，但单个交易时点不能说明趋势反转；报道同时提到市场成交萎缩与投资者观望。",
+      "facts": "Reuters报道，沪指午间涨0.4%至3,632.42点，沪深300涨0.2%，创业板指数涨1.7%；香港恒生指数涨0.9%，恒生科技指数涨2.9%。报道还称AI板块涨1.8%、防务板块涨3.9%，并引述分析师称成交缩至近期低位、板块轮动加快。以上均为午间盘中数据。",
+      "affected": "中国内地及香港股票投资者、AI与防务板块上市公司",
+      "sourceIds": [
+        "s-cn-hk-market-fmt"
+      ],
+      "claims": [
+        {
+          "text": "沪指午间涨0.4%至3,632.42点，沪深300涨0.2%。",
+          "sourceId": "s-cn-hk-market-fmt",
+          "quote": "By the midday break, the Shanghai Composite index was up 0.4% at 3,632.42 points. The blue-chip CSI300 index rose 0.2%."
+        },
+        {
+          "text": "恒生指数涨0.9%，恒生科技指数涨2.9%。",
+          "sourceId": "s-cn-hk-market-fmt",
+          "quote": "In Hong Kong, the benchmark Hang Seng Index was up 0.9% and the Hang Seng Tech Index advanced 2.9%."
+        }
+      ],
+      "sections": [
+        {
+          "title": "午间涨幅不代表趋势确认",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道给出的是午间截面，不能与收盘或历史均值混为一谈。文中同时记录成交缩至近期低位和板块轮动加快，因此仅凭指数上涨不足以认定资金风险偏好已持续改善。"
+          ],
+          "sourceIds": [
+            "s-cn-hk-market-fmt"
+          ]
+        }
+      ]
+    }
+  ]
+}

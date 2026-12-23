@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-23",
+  "cutoff": "2026-12-23T15:30:01.964Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-22T15:59:59.999Z 至 2026-12-23T15:30:01.964Z；实际 3/12 条。",
+  "notice": "本期核实并纳入3条，不以凑满12条为目标。搜索中若干新闻实际发表于窗口外（如中美政策相关的较早报道）或为行情汇编，未作为新事件；重要候选已追查原文。宏观数据、利率与历史序列类新闻没有达到入选条件。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-rare-earth",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
+      "published": "2026-12-23T08:40:54Z",
+      "accessed": "2026-12-23T15:40:00.324Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access to advanced artificial intelligence chips and chipmaking equipment, two people familiar with the matter said. Beijing is also weighing whether to extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, one of the people said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.",
+      "limits": "报道依据知情人士；Reuters称无法确定中国是否已决定实施措施或目标市场。Investing.com页面标注Reuters稿件，非Reuters自有域名。"
+    },
+    {
+      "id": "s-private-plan",
+      "publisher": "CGTN（来源：新华社）",
+      "title": "China moves to boost private participation in major national projects",
+      "url": "https://news.cgtn.com/news/2026-12-23/China-moves-to-boost-private-participation-in-major-national-projects-1T6euPZcfTy/p.html",
+      "published": "2026-12-23T00:33:45Z",
+      "accessed": "2026-12-23T15:40:00.324Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "An implementation plan on improving the long-term mechanism for private enterprises to participate in major national projects has been released in an effort to \"expand room for private investment\" and \"promote the development and growth of the private economy,\" according to the NDRC. According to the plan, jointly released by eight government departments, including the NDRC, the government will place equal emphasis on encouragement and support, and on regulation and oversight in improving the long-term mechanism.",
+      "limits": "CGTN报道并注明来源为新华社；本次未读取八部门方案原文，方案细则据报道转述。"
+    },
+    {
+      "id": "s-hu",
+      "publisher": "Reuters（StreetInsider转载）",
+      "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
+      "url": "https://www.streetinsider.com/Reuters/China+expels+ex-Chongqing+mayor%2C+cites+corruption%2C+political+books/27509194.html",
+      "published": "2026-12-23T12:28:00Z",
+      "accessed": "2026-12-23T15:40:00.324Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China has expelled Hu Henghua, former mayor of the southwestern megacity of Chongqing, from the Communist Party and removed him from public office over allegations including corruption, abuse of power, and \"perusing books containing serious political problems.\" Hu, 63, had been mayor of Chongqing - the city's No. 2 official under its party secretary - since 2022, before he was placed under investigation by the country's discipline-enforcing and anti-graft watchdog earlier this year.",
+      "limits": "Reuters报道经StreetInsider转载；所述为党纪调查结论及移送信息，不等同于法院定罪。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-rare-earth-retaliation-options",
+      "category": "政治",
+      "title": "路透：中国考虑扩大稀土出口限制回应美国芯片法案，尚未决定是否实施",
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "路透援引知情人士称，北京正考虑扩大稀土出口限制，甚至可能全面禁止出口，并评估把管制延伸至含中国稀土的外国制芯设备；但报道明确说尚不清楚是否会实施。若成真，争端将从芯片设备出口限制延伸至关键矿产供应链。",
+      "facts": "路透报道称，中国正在考虑以扩大稀土出口限制回应美国国会推进的芯片设备限制法案，讨论选项包括全面禁运，以及管制含中国稀土的外国制芯设备。报道说现行措施主要对17种稀土中的7种及相关产品实行许可；中国2025年宣布的更广泛规则已在贸易休战下暂停，暂停期将于2027年1月10日到期。路透无法确认北京是否已决定采取新措施。",
+      "affected": "稀土供应商、半导体设备制造商及依赖中国稀土磁材的全球制造业；当前影响仍属政策风险而非已生效限制。",
+      "sourceIds": [
+        "s-rare-earth"
+      ],
+      "claims": [
+        {
+          "text": "中国考虑新的广泛稀土出口限制，选项包括可能全面禁止出口。",
+          "sourceId": "s-rare-earth",
+          "quote": "China is considering broad new rare earth export restrictions, including a possible outright ban"
+        },
+        {
+          "text": "报道提及可能将限制延伸至含中国稀土的外国制芯设备，且尚未确认中国已决定实施。",
+          "sourceId": "s-rare-earth",
+          "quote": "Reuters could not determine whether Beijing had decided to implement any of the measures or which markets might be targeted."
+        },
+        {
+          "text": "中国2025年宣布的更广泛措施在贸易休战下暂停，暂停将于1月10日到期。",
+          "sourceId": "s-rare-earth",
+          "quote": "Beijing subsequently suspended the measures as part of a trade truce with Washington. That suspension expires on January 10"
+        }
+      ],
+      "sections": [
+        {
+          "title": "政策选项仍不等于已落地",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道将扩大限制描述为正在讨论的选项，而非已发布的行政措施；Reuters明确无法确认是否决定实施。因此，眼下可以确认的是贸易谈判与供应链风险上升，不能把潜在禁运写成已生效政策。暂停期到2027年1月10日这一节点，是观察既有休战安排而非新措施自动生效的日期。"
+          ],
+          "sourceIds": [
+            "s-rare-earth"
+          ]
+        },
+        {
+          "title": "风险传导至设备与盟友供应链",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续判断应看中国是否公布正式管制清单、许可范围与生效日期，以及美方芯片设备法案是否签署并落实。若措施覆盖含中国稀土的境外设备，受影响范围将取决于产品定义和许可执行，报道目前没有给出最终规则。"
+          ],
+          "sourceIds": [
+            "s-rare-earth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-private-capital-national-projects",
+      "category": "经济",
+      "title": "中国八部门推出机制，鼓励民企参与国家重大项目及前沿产业",
+      "published": "2026-12-23",
+      "eventDate": "2026-12-22至2026-12-23",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "国家发改委等八部门发布民企参与国家重大项目的长效机制方案，覆盖基建、新兴与未来产业、科技攻关及“六张网”。政策扩大可参与领域并强调禁止违法设置门槛，但报道未提供项目落地金额或执行进度，暂不能据此判断民间投资已回升。",
+      "facts": "CGTN援引新华社报道，国家发改委等八部门发布完善民营企业参与国家重大项目建设长效机制的实施方案，提出在铁路、公路、机场、核电、能源与供水等基础设施，以及人工智能、集成电路、具身智能、生物制造等领域支持民企参与。方案也支持具备能力的民企牵头量子科技、可控核聚变等重大科研任务，并允许联合体、特许经营及私募股权基金等参与方式。",
+      "affected": "有资质的民营基础设施运营商、科技企业、科研企业及国家重大项目投资方。",
+      "sourceIds": [
+        "s-private-plan"
+      ],
+      "claims": [
+        {
+          "text": "八部门共同发布长效机制方案，目标是扩大民间投资参与国家重大项目的空间。",
+          "sourceId": "s-private-plan",
+          "quote": "According to the plan, jointly released by eight government departments, including the NDRC"
+        },
+        {
+          "text": "支持领域包括基础设施，以及人工智能、集成电路、具身智能和生物制造等新兴与未来产业。",
+          "sourceId": "s-private-plan",
+          "quote": "In emerging industries and future industries, they are supported in proactively planning and initiating major projects in areas such as artificial intelligence (AI), integrated circuits, embodied intelligence, and biomanufacturing."
+        },
+        {
+          "text": "方案支持有能力的民企参与重大科研任务，也列出多种参与方式。",
+          "sourceId": "s-private-plan",
+          "quote": "Participation methods may include integrated investment, construction and operation, the formation of consortia, and franchising. Participation through private equity investment funds is also supported."
+        }
+      ],
+      "sections": [
+        {
+          "title": "范围从传统基建延伸到前沿项目",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "方案同时覆盖铁路、机场、核电等资本密集型设施和人工智能、集成电路、量子科技等研发领域，政策意图是把民间资本和技术能力引入国家项目，而不只增加一般性准入表态。报道明确提到禁止违法设置参与门槛，并列出联合体、特许经营等方式；但没有披露新增项目数量、融资规模或企业实际中标情况，效果仍须由项目清单和投资数据验证。"
+          ],
+          "sourceIds": [
+            "s-private-plan"
+          ]
+        },
+        {
+          "title": "执行细则决定政策含金量",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "值得核对后续部门与地方公布的项目目录、民企资格条件、招标和融资安排，以及民营投资统计是否改善。只有准入规则转化为可参与项目和实际资本开支，才可判断是否缓解民企投资机会不足。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "china-hu-henghua-expelled",
+      "category": "政治",
+      "title": "胡衡华被开除党籍、公职并移送检察机关，重庆前市长党纪调查升级",
+      "published": "2026-12-23",
+      "eventDate": "2026-12-23",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Reuters报道，重庆前市长胡衡华被开除党籍和公职，涉嫌犯罪问题移送检察机关；通报还列出腐败、滥用职权及违规决策等指控。党纪处分与移送不等于法院定罪，后续司法程序及官方披露将决定案件事实的确认程度。",
+      "facts": "Reuters援引新华社报道，63岁的胡衡华被开除中国共产党党籍并免除公职，其涉嫌犯罪问题已移送检察机关。中纪委调查结论称其为他人及亲属谋利、收受巨额财物、滥用职权并违规决策；报道指出其自2022年起任重庆市长，后于当年早些时候接受调查。官方还指其阅读“存在严重政治问题的书籍”，但未说明具体书目。",
+      "affected": "重庆政务治理、涉案人员及关注中国高层反腐与党纪执行的公众。",
+      "sourceIds": [
+        "s-hu"
+      ],
+      "claims": [
+        {
+          "text": "胡衡华被开除党籍和公职，涉嫌犯罪问题移送检察机关。",
+          "sourceId": "s-hu",
+          "quote": "China has expelled Hu Henghua, former mayor of the southwestern megacity of Chongqing, from the Communist Party and removed him from public office over allegations including corruption, abuse of power, and \"perusing books containing serious political problems.\""
+        },
+        {
+          "text": "中纪委调查结论涉及为他人谋利、收受巨额财物和滥用职权等事项。",
+          "sourceId": "s-hu",
+          "quote": "The former mayor sought benefits for others, including relatives, accepted \"enormous sums\", abused his authority, \"recklessly pursued projects\" and made improper decisions in violation of regulations, CCDI said it had concluded."
+        },
+        {
+          "text": "官方未公开所称“存在严重政治问题”书籍的具体内容。",
+          "sourceId": "s-hu",
+          "quote": "Authorities also found Hu to have \"perused books with serious political problems\", without specifying which books are deemed politically problematic."
+        }
+      ],
+      "sections": [
+        {
+          "title": "党纪处理与司法定罪应区分",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "目前能确认的是党籍、公职处分及涉嫌犯罪问题移送检察机关；Reuters转述的腐败、滥权和违规决策内容属于中纪委调查结论，尚不能写成法院判决认定。报道也未公开被指书籍的具体内容，不能据此推断其性质。"
+          ],
+          "sourceIds": [
+            "s-hu"
+          ]
+        },
+        {
+          "title": "后续程序检验案件进展",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应以检察机关是否起诉、法院裁判及正式公开的案件事实为准；这些信息将决定目前党纪通报中的指控如何进入司法认定。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  ]
+}
