@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "cutoff": "2026-12-27T15:30:01.795Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-26T15:59:59.999Z 至 2026-12-27T15:30:01.795Z；实际 1/12 条。",
+  "notice": "目前仅完成1条可核实报道。Exa在后续检索时返回限流提示，要求等待至2026-12-27T15:31:23.505Z（本地指数退避，非服务端重置时间），已停止追查；官方11月利润原表及其可比月度历史序列未能读取，故该条降为资料受限简讯。其余重大候选尚未完成独立原文追查，不能据此视为覆盖完整。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-industrial-profits",
+      "publisher": "Nikkei Asia（Reuters报道）",
+      "title": "China's industrial profit growth slows to 3-month low in November",
+      "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+      "published": "2026-12-27T03:30:11.000Z",
+      "accessed": "2026-12-27T15:30:48.161Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "Profits at industrial firms rose 4.9% in November from a year earlier, slowing sharply from a 20.1% gain in October, data from the National Bureau of Statistics showed on Sunday.\n\nFor the first 11 months, profits grew 14.8% to 7.45 trillion yuan ($1.12 trillion), easing from a 16% rise in the January-October period.",
+      "limits": "读到Reuters署名报道的Nikkei转载正文；未能读取国家统计局11月原表，相关统计口径与可比序列无法独立核对。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-industrial-profits-nov-2026",
+      "category": "经济",
+      "title": "中国工业企业11月利润同比增速降至4.9%，较10月明显放缓",
+      "published": "2026-12-27",
+      "eventDate": "2026年11月",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "Reuters报道中国规模以上工业企业11月利润同比增长4.9%，低于10月的20.1%；累计利润仍增长14.8%，显示总量增势放缓且行业表现分化。官方原表未能读取，历史可比分析受限。",
+      "facts": "Nikkei Asia刊载的Reuters报道援引国家统计局称，2026年11月工业企业利润同比增长4.9%，低于10月的20.1%；1—11月累计利润增长14.8%，达到7.45万亿元，低于1—10月累计增幅16%。报道还称，计算机、通信及其他电子设备制造业1—11月利润增长103.1%，汽车制造业下降28.5%。",
+      "affected": "中国工业企业，尤其电子制造、汽车及传统制造业",
+      "sourceIds": [
+        "s-industrial-profits"
+      ],
+      "claims": [
+        {
+          "text": "2026年11月工业企业利润同比增长4.9%，低于10月的20.1%。",
+          "sourceId": "s-industrial-profits",
+          "quote": "Profits at industrial firms rose 4.9% in November from a year earlier, slowing sharply from a 20.1% gain in October, data from the National Bureau of Statistics showed on Sunday."
+        },
+        {
+          "text": "2026年1—11月累计利润增长14.8%，为7.45万亿元，低于1—10月累计增幅16%。",
+          "sourceId": "s-industrial-profits",
+          "quote": "For the first 11 months, profits grew 14.8% to 7.45 trillion yuan ($1.12 trillion), easing from a 16% rise in the January-October period."
+        },
+        {
+          "text": "电子设备制造业利润大幅增长，而汽车制造业利润下降。",
+          "sourceId": "s-industrial-profits",
+          "quote": "Profits at makers of computers, communication equipment and other electronics jumped 103.1% in January-November, making it the strongest-performing sector"
+        }
+      ],
+      "sections": [
+        {
+          "title": "本次数据能说明什么",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "报道所列单月增速从10月20.1%降至11月4.9%，同时累计增幅从1—10月的16%降至1—11月的14.8%。这显示最新月度同比增速与累计同比增速均较此前报道值低；由于未读取官方原表和可比历史序列，不能据此判断波动是否超出近期常态或解释其原因。"
+          ],
+          "sourceIds": [
+            "s-industrial-profits"
+          ]
+        }
+      ],
+      "history": {
+        "status": "limited",
+        "interpretation": "主报道给出11月同比增速及10月对照，但未提供完整相邻月度序列和2025年11月对照；官方原表未能读取。因此不能满足月度历史序列要求，也不能据此作趋势或低基数判断。",
+        "series": [],
+        "comparisons": [],
+        "missing": [
+          "国家统计局2026年11月工业企业利润原表正文及同比可比口径说明",
+          "至少三个相邻月度实际值及2025年11月同期值"
+        ],
+        "attempts": [
+          {
+            "query": "site:stats.gov.cn 2026 November industrial profits 4.9% October 20.1% 2026",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1965998.html",
+            "result": "unavailable",
+            "detail": "尝试读取推测的国家统计局公告地址，网页读取工具返回CRAWL_NOT_FOUND；未取得该原表正文。"
+          },
+          {
+            "query": "site:stats.gov.cn/sj/zxfb/202612 \"2026年1—11月份全国规模以上工业企业利润增长14.8%\"",
+            "result": "rate-limited",
+            "detail": "Exa搜索返回免费MCP限流，提示等待至2026-12-27T15:31:23.505Z；该时间是本地指数退避而非服务端重置时间，未再尝试。"
+          }
+        ]
+      }
+    }
+  ]
+}
