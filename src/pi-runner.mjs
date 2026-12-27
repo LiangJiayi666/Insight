@@ -5,6 +5,21 @@ import { fileURLToPath } from 'node:url';
 import { saveJson } from './runtime.mjs';
 import { diagnoseRun } from './run-diagnostics.mjs';
 
+function piEnvironment() {
+  const env = { ...process.env };
+  if (process.platform !== 'win32' || env.HTTPS_PROXY || env.ALL_PROXY) return env;
+  const settings = spawnSync('reg.exe', [
+    'query', 'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings',
+  ], { encoding: 'utf8', windowsHide: true, timeout: 3000 }).stdout;
+  if (!settings?.match(/ProxyEnable\s+REG_DWORD\s+0x1\b/i)) return env;
+  const server = settings.match(/ProxyServer\s+REG_SZ\s+([^\r\n]+)/i)?.[1].trim();
+  const address = server?.includes('=') ? server.match(/(?:^|;)https=([^;]+)/i)?.[1] : server;
+  if (!address || !/^(?:https?:\/\/)?[\w.-]+:\d+$/i.test(address)) return env;
+  env.HTTPS_PROXY = address.includes('://') ? address : 'http://' + address;
+  env.NODE_USE_ENV_PROXY = '1';
+  return env;
+}
+
 export async function resolvePi(config, env = process.env) {
   const packageRoot = env.APPDATA && path.join(env.APPDATA, 'npm/node_modules/@earendil-works/pi-coding-agent');
   const guesses = [env.INSIGHT_PI_CLI, config.cliPath,
@@ -30,7 +45,7 @@ export async function invokePi({ root, config, promptFile, logFile, timeoutMinut
       const args = piArgs(cli, config, promptFile);
       args[args.indexOf(fileURLToPath(new URL('../scripts/pi-search-guard.ts', import.meta.url)))] = path.join(root, 'scripts/pi-search-guard.ts');
       const child = spawn(process.execPath, args, {
-        cwd: root, env: { ...process.env, INSIGHT_SEARCH_CACHE: path.join(path.dirname(logFile), 'search-cache'), INSIGHT_EXA_RATE_LIMIT_STATE: path.join(root, 'data/runtime/exa-rate-limit.json'), INSIGHT_EXA_POLICY: JSON.stringify(config.exaPolicy || {}) }, stdio: ['ignore', log.fd, log.fd], windowsHide: true,
+        cwd: root, env: { ...piEnvironment(), INSIGHT_SEARCH_CACHE: path.join(path.dirname(logFile), 'search-cache'), INSIGHT_EXA_RATE_LIMIT_STATE: path.join(root, 'data/runtime/exa-rate-limit.json'), INSIGHT_EXA_POLICY: JSON.stringify(config.exaPolicy || {}) }, stdio: ['ignore', log.fd, log.fd], windowsHide: true,
       });
       const processFile = path.join(path.dirname(logFile), 'process.json');
       const startedAt = new Date().toISOString();
