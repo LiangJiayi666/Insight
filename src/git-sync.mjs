@@ -2,6 +2,7 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import path from 'node:path';
 import { acquireLock, saveJson, chinaDate } from './runtime.mjs';
+import { windowsHttpsProxy } from './windows-proxy.mjs';
 const exec = promisify(execFile);
 const remote = 'https://github.com/LiangJiayi666/Insight.git';
 const roots = ['.gitignore', 'README.md', 'package.json', 'styles.css', 'app.js', 'config/settings.json', 'config/pi.json', 'scripts', 'src', 'tests', 'docs', 'archive', 'public', 'data/issues'];
@@ -25,7 +26,13 @@ export async function syncGit(root) {
     if (files.some(file => !allowed(file))) throw new Error('检测到不允许上传的路径');
     if (files.length) await git('commit', '-m', `Daily update ${chinaDate()}`);
     // Never force-push or auto-merge remote edits. A conflict requires local review.
-    await git('push', 'origin', 'main');
+    // Override stale Git settings for this push only. An empty proxy requests direct access.
+    const proxyArgs = [];
+    if (process.platform === 'win32') {
+      const proxy = windowsHttpsProxy();
+      proxyArgs.push('-c', 'http.proxy=' + proxy, '-c', 'remote.origin.proxy=' + proxy);
+    }
+    await git(...proxyArgs, 'push', 'origin', 'main');
     record.status = 'pushed'; record.commit = await git('rev-parse', 'HEAD');
     return record;
   } catch {

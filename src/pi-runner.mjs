@@ -4,18 +4,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { saveJson } from './runtime.mjs';
 import { diagnoseRun } from './run-diagnostics.mjs';
+import { windowsHttpsProxy } from './windows-proxy.mjs';
 
 function piEnvironment() {
   const env = { ...process.env };
   if (process.platform !== 'win32' || env.HTTPS_PROXY || env.ALL_PROXY) return env;
-  const settings = spawnSync('reg.exe', [
-    'query', 'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings',
-  ], { encoding: 'utf8', windowsHide: true, timeout: 3000 }).stdout;
-  if (!settings?.match(/ProxyEnable\s+REG_DWORD\s+0x1\b/i)) return env;
-  const server = settings.match(/ProxyServer\s+REG_SZ\s+([^\r\n]+)/i)?.[1].trim();
-  const address = server?.includes('=') ? server.match(/(?:^|;)https=([^;]+)/i)?.[1] : server;
-  if (!address || !/^(?:https?:\/\/)?[\w.-]+:\d+$/i.test(address)) return env;
-  env.HTTPS_PROXY = address.includes('://') ? address : 'http://' + address;
+  const proxy = windowsHttpsProxy();
+  if (!proxy) return env;
+  env.HTTPS_PROXY = proxy;
   env.NODE_USE_ENV_PROXY = '1';
   return env;
 }
