@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-28",
+  "cutoff": "2026-12-28T15:30:01.898Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-27T15:30:01.795Z 至 2026-12-28T15:30:01.898Z；实际 2/12 条。",
+  "notice": "仅整理2条已读且有窗口内精确发布时间的重大新闻。其余候选未达到原文与证据要求；当日全球市场报道中的芯片法案行情与芯片法案新闻合并，不重复计事件。实际工具读取发生在本次制作流程中；工具未返回独立的读取时间戳，accessed按任务提供的制作时间记录。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-cuba-ap",
+      "publisher": "Associated Press",
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "published": "2026-12-28T07:32:38.000Z",
+      "accessed": "2026-12-28T15:32:05.673Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "HAVANA (AP) — The U.S. attacked a Cuban naval shipyard in a dramatic escalation by President Donald Trump, who said Monday he was using the airstrikes to target the island’s drone and missile program after threatening its government for months.\n\nCuba responded by severing its remaining diplomatic ties with the U.S., ordering American diplomats out of Havana and accusing the U.S. of violating international law. The attack and expulsion of U.S. diplomats marked the most dramatic rupture in the notoriously tense relationship in decades.",
+      "limits": "AP原文读取仅返回文章开头片段；报道中的军事目标理由归因于特朗普，未独立核验军事威胁主张。"
+    },
+    {
+      "id": "s-chip-ap",
+      "publisher": "Associated Press",
+      "title": "What to know about how new US chip export curbs would impact China and the world",
+      "url": "https://apnews.com/article/trump-china-chips-ai-controls-46ae492ad0c609810f270a41f8b913cd",
+      "published": "2026-12-28T10:28:43.000Z",
+      "accessed": "2026-12-28T15:32:05.673Z",
+      "method": "Pi搜索（mcp__exa__web_search_exa）+原文读取（mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "HONG KONG (AP) — Sweeping new controls on U.S. computer chip exports due to take effect soon are threatening to further strain ties between the U.S. and China and potentially disrupt semiconductor supply chains.\n\nThe new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though U.S. President Donald Trump did not sign the legislation. They introduce tracking mechanisms for advanced chips and toughen limits on exports of chipmaking equipment and services to China.\n\nThe measures cover U.S. chipmakers as well as leading advanced chipmaking machine maker ASML in the Netherlands,",
+      "limits": "AP正文读取返回片段在句中截断；关于供应链冲击的影响判断归因于报道，未补充法案全文或公司公告。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "us-cuba-strike-diplomatic-break",
+      "category": "政治",
+      "title": "美国空袭古巴海军船厂后，哈瓦那切断剩余外交关系并要求美方外交官离境",
+      "published": "2026-12-28",
+      "eventDate": "2026-12-28",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美方对古巴海军船厂发动空袭后，古巴宣布切断剩余外交关系并要求美国外交官离境，使长期紧张关系出现显著升级；美方所称打击目标与威胁依据仍属特朗普的说法。",
+      "facts": "美联社报道，美国袭击古巴一处海军船厂。特朗普称空袭旨在打击古巴无人机与导弹项目；古巴随后切断剩余外交关系、要求美国外交官离开哈瓦那，并指控美方违反国际法。报道将这次袭击及驱逐外交官描述为两国数十年来最剧烈的关系破裂。",
+      "affected": "古巴与美国的外交机构、两国居民及加勒比地区安全关系",
+      "sourceIds": [
+        "s-cuba-ap"
+      ],
+      "claims": [
+        {
+          "text": "美国袭击了古巴一处海军船厂。",
+          "sourceId": "s-cuba-ap",
+          "quote": "The U.S. attacked a Cuban naval shipyard"
+        },
+        {
+          "text": "古巴切断剩余外交关系，并要求美国外交官离开哈瓦那。",
+          "sourceId": "s-cuba-ap",
+          "quote": "Cuba responded by severing its remaining diplomatic ties with the U.S., ordering American diplomats out of Havana"
+        },
+        {
+          "text": "特朗普称空袭目标是古巴的无人机和导弹项目。",
+          "sourceId": "s-cuba-ap",
+          "quote": "who said Monday he was using the airstrikes to target the island’s drone and missile program"
+        }
+      ],
+      "sections": [
+        {
+          "title": "外交关系进入急剧恶化阶段",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "外交关系中断与外交官离境令冲突从军事行动扩展到正式外交渠道。现有证据能确认的是美联社对空袭及古巴回应的报道；特朗普关于古巴军事项目的表述是其行动理由，不能据此视为独立证实的威胁事实。"
+          ],
+          "sourceIds": [
+            "s-cuba-ap"
+          ]
+        },
+        {
+          "title": "哪些事实会改变风险判断",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "古巴是否进一步采取外交或安全措施、美国是否公布军事行动依据，以及双方是否恢复沟通，将决定这次断交措施是短期危机应对还是关系长期转折。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    {
+      "id": "us-china-chip-export-law",
+      "category": "政治",
+      "title": "特朗普不签署但放行先进芯片出口限制法案，措施拟于1月1日生效",
+      "published": "2026-12-28",
+      "eventDate": "2027-01-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美国国会通过的芯片出口限制法案将在特朗普不签署的情况下成为法律，报道所述新规加强先进芯片追踪并收紧对华芯片制造设备与服务出口限制，可能加大中美科技摩擦。",
+      "facts": "美联社报道，美国总统特朗普决定不签署国会通过的先进芯片出口限制法案，但允许其于2027年1月1日成为法律。报道指出，新措施将引入先进芯片追踪机制，并收紧芯片制造设备及服务对华出口限制，涉及美国芯片企业及荷兰设备制造商ASML。",
+      "affected": "美国芯片企业、荷兰ASML等设备供应商、中国先进计算与半导体产业",
+      "sourceIds": [
+        "s-chip-ap"
+      ],
+      "claims": [
+        {
+          "text": "特朗普不签署该法案，但法案将于1月1日成为法律。",
+          "sourceId": "s-chip-ap",
+          "quote": "The new measures are set to become law on Jan. 1 after they were overwhelmingly passed by both houses of Congress, though U.S. President Donald Trump did not sign the legislation."
+        },
+        {
+          "text": "措施将追踪先进芯片，并收紧芯片制造设备和服务对华出口限制。",
+          "sourceId": "s-chip-ap",
+          "quote": "They introduce tracking mechanisms for advanced chips and toughen limits on exports of chipmaking equipment and services to China."
+        },
+        {
+          "text": "报道指出措施覆盖美国芯片企业及荷兰ASML。",
+          "sourceId": "s-chip-ap",
+          "quote": "The measures cover U.S. chipmakers as well as leading advanced chipmaking machine maker ASML in the Netherlands,"
+        }
+      ],
+      "sections": [
+        {
+          "title": "规则从芯片本身延伸至供应链环节",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道描述的追踪机制与设备、服务出口限制意味着管制范围不只涉及成品芯片，也触及制造和供应链支持环节。其对企业经营和中美关系的实际影响仍取决于法案文本、执行细则及豁免安排；本次未取得法案原文，不能进一步断言具体许可边界。"
+          ],
+          "sourceIds": [
+            "s-chip-ap"
+          ]
+        },
+        {
+          "title": "执行细则是关键验证点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应核对生效后的官方实施规则、适用产品与服务范围，以及美国和中国是否公布回应；这些信息将显示报道所述限制如何转化为实际合规义务。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  ]
+}
