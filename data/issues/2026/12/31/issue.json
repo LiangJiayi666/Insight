@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-31",
+  "cutoff": "2026-12-31T15:30:01.624Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-30T15:30:01.628Z 至 2026-12-31T15:30:01.624Z；实际 2/12 条。",
+  "notice": "目前完成2条。检索发现的美国限制中国汽车法案、国资机构稳市承诺等重大候选仍需独立原文核查，暂未入选；因此全球市场与社会政治覆盖不足。官方英文政府网PMI页面显示更新15:45，晚于cutoff，未作为窗口内来源；使用窗口内新华社报道及此前国家统计局历史表。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-pmi-xinhua",
+      "publisher": "新华社",
+      "title": "China's manufacturing PMI edges up as production expands, new growth drivers gain ground",
+      "url": "https://english.news.cn/20261231/db434f18f7e940d180275fc16d507b00/c.html",
+      "published": "2026-12-31T14:32:30+08:00",
+      "accessed": "2026-12-31T15:31:20.837Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道（新华社，转述国家统计局数据）",
+      "excerpt": "The purchasing managers' index (PMI) for China's manufacturing sector climbed to 49.5 in December, up from 49.4 logged in the previous month, according to the National Bureau of Statistics (NBS). A reading above 50 indicates expansion, while a reading below 50 reflects contraction. The production sub-index rose to 51.2, up from 50.5 in the previous month, remaining in expansion territory. However, the new orders sub-index edged down to 49.3, indicating that market demand remained insufficient, noted Huo Lihui, a chief statistician with the NBS.",
+      "limits": "新华社报道转述官方数据；发布时间取正文标注的北京时间。"
+    },
+    {
+      "id": "s-pmi-history",
+      "publisher": "中国国家统计局",
+      "title": "Purchasing Managers’ Index for November 2026",
+      "url": "https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html",
+      "published": "2026-12-01",
+      "accessed": "2026-12-31T15:31:20.837Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "官方历史原表",
+      "excerpt": "Table 1 China’s Manufacturing PMI and Sub-indexes (Seasonally Adjusted) | Unit: % | | | | | | | | 2025-November | 49.2 | 50.0 | 49.2 | 47.3 | 48.4 | 50.1 | December | 50.1 | 51.7 | 50.8 | 47.8 | 48.2 | 50.2 | 2026-January | 49.3 | 50.6 | 49.2 | 47.4 | 48.1 | 50.1 | February | 49.0 | 49.6 | 48.6 | 47.5 | 48.0 | 49.1 | March | 50.4 | 51.4 | 51.6 | 47.7 | 48.6 | 49.5 | April | 50.3 | 51.5 | 50.6 | 49.3 | 48.8 | 49.5 | May | 50.0 | 51.2 | 49.9 | 48.6 | 48.6 | 49.2 | June | 50.3 | 51.4 | 51.2 | 48.4 | 48.5 | 49.9 | July | 49.2 | 49.9 | 48.5 | 48.3 | 49.0 | 49.5 | August | 49.8 | 50.4 | 50.6 | 48.1 | 48.7 | 50.1 | September | 50.1 | 51.7 | 50.5 | 48.2 | 48.4 | 50.1 | October | 49.3 | 49.8 | 49.4 | 48.4 | 48.4 | 50.2 | November | 49.4 | 50.5 | 49.4 | 47.8 | 48.3 | 50.1",
+      "limits": "历史官方原表截止2026年11月；季节调整PMI扩散指数，不是产出增速。"
+    },
+    {
+      "id": "s-law-scmp",
+      "publisher": "South China Morning Post",
+      "title": "China passes first overarching financial law to underpin powerhouse ambitions",
+      "url": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions",
+      "published": "2026-12-31T09:01:49+08:00",
+      "accessed": "2026-12-31T15:31:20.837Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China has adopted its first overarching financial law, a milestone in Beijing’s efforts to strengthen the legal foundations for its ambition to become a global financial powerhouse. The law, along with a revised banking supervision law and amendments to the law on the People’s Bank of China, was passed on Thursday by the National People’s Congress (NPC) Standing Committee, the country’s top legislative body. All three will take effect on April 1, according to Xinhua.",
+      "limits": "报道发表于窗口内；对具体法律条文仅概述，法案文本未作为本条依据。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-dec-pmi-demand",
+      "category": "经济",
+      "title": "中国12月制造业PMI仍在收缩区间：生产回升而新订单转弱",
+      "published": "2026-12-31",
+      "eventDate": "2026-12",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "制造业PMI从49.4升至49.5，但仍低于50；生产指数加快至51.2，新订单则降至49.3。近两月的微升未扭转制造业景气收缩，产需背离及中小企业走弱表明修复并不广泛。",
+      "facts": "新华社援引国家统计局数据称，12月制造业PMI为49.5，较11月高0.1点但仍低于50；生产指数升至51.2，新订单指数降至49.3。大型企业PMI回到50以上，中型和小型企业分别降至48.1和47.0。非制造业商务活动指数为50.0。",
+      "affected": "制造业企业，尤其是中小企业及其员工；制造业供应链和关注中国需求的贸易伙伴。",
+      "sourceIds": [
+        "s-pmi-xinhua"
+      ],
+      "claims": [
+        {
+          "text": "12月制造业PMI为49.5，11月为49.4，仍低于扩张临界点50。",
+          "sourceId": "s-pmi-xinhua",
+          "quote": "The purchasing managers' index (PMI) for China's manufacturing sector climbed to 49.5 in December, up from 49.4 logged in the previous month, according to the National Bureau of Statistics (NBS). A reading above 50 indicates expansion, while a reading below 50 reflects contraction."
+        },
+        {
+          "text": "生产指数升至51.2，而新订单降至49.3。",
+          "sourceId": "s-pmi-xinhua",
+          "quote": "The production sub-index rose to 51.2, up from 50.5 in the previous month, remaining in expansion territory. However, the new orders sub-index edged down to 49.3, indicating that market demand remained insufficient"
+        },
+        {
+          "text": "大型企业指数回到扩张区间，中型和小型企业指数均低于50。",
+          "sourceId": "s-pmi-xinhua",
+          "quote": "Large manufacturers returned to expansion territory, with their PMI rising to 50.8. Meanwhile, the PMIs for medium-sized and small manufacturers fell to 48.1 and 47, respectively, down from 49.8 and 47.8 in the previous month."
+        }
+      ],
+      "history": {
+        "status": "complete",
+        "interpretation": "PMI连续第二个月微升，但12月仍低于50，不能称制造业整体转入扩张。生产指数较11月上升0.7点，新订单反降0.1点，显示供给端改善没有同步转化为新增需求；大型企业转扩张而中小企业恶化，复苏分化加深。同比比较显示PMI较2025年12月的50.1低0.6点。PMI为季调扩散指数，不是GDP或工业产出增长率。",
+        "series": [
+          {
+            "id": "manufacturing-pmi",
+            "metric": "中国制造业采购经理指数",
+            "unit": "%",
+            "measure": "level",
+            "kind": "observed",
+            "frequency": "monthly",
+            "basis": "国家统计局季节调整制造业PMI扩散指数；50为临界点；2026年12月为新华社所报官方数据，其余为国家统计局原表。",
+            "points": [
+              {
+                "period": "2025-12",
+                "value": 50.1,
+                "sourceId": "s-pmi-history",
+                "quote": "December | 50.1 | 51.7 | 50.8 | 47.8 | 48.2 | 50.2"
+              },
+              {
+                "period": "2026-09",
+                "value": 50.1,
+                "sourceId": "s-pmi-history",
+                "quote": "September | 50.1 | 51.7 | 50.5 | 48.2 | 48.4 | 50.1"
+              },
+              {
+                "period": "2026-10",
+                "value": 49.3,
+                "sourceId": "s-pmi-history",
+                "quote": "October | 49.3 | 49.8 | 49.4 | 48.4 | 48.4 | 50.2"
+              },
+              {
+                "period": "2026-11",
+                "value": 49.4,
+                "sourceId": "s-pmi-history",
+                "quote": "November | 49.4 | 50.5 | 49.4 | 47.8 | 48.3 | 50.1"
+              },
+              {
+                "period": "2026-12",
+                "value": 49.5,
+                "sourceId": "s-pmi-xinhua",
+                "quote": "The purchasing managers' index (PMI) for China's manufacturing sector climbed to 49.5 in December"
+              }
+            ]
+          }
+        ],
+        "comparisons": [
+          {
+            "seriesId": "manufacturing-pmi",
+            "from": "2026-11",
+            "to": "2026-12",
+            "method": "difference",
+            "label": "制造业PMI环比指数点变化"
+          },
+          {
+            "seriesId": "manufacturing-pmi",
+            "from": "2025-12",
+            "to": "2026-12",
+            "method": "difference",
+            "label": "制造业PMI同比指数点变化"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "title": "生产走强没有带动订单",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "制造业PMI仅从49.4升至49.5，仍处收缩区间；与此同时生产指数上升0.7点至51.2，新订单下降0.1点至49.3。该组合支持“产出动能强于需求”的判断，但调查指数不是实际产量增速。大型企业升至50.8，中小企业分别降至48.1和47.0，意味着改善集中在大企业，不能据总指数小幅回升推断普遍复苏。"
+          ],
+          "sourceIds": [
+            "s-pmi-xinhua",
+            "s-pmi-history"
+          ]
+        },
+        {
+          "title": "后续验证重点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "若后续月份新订单持续回到50以上且中小企业PMI改善，需求修复判断才有更强依据；若生产继续扩张而订单仍在50以下，产需错位仍将延续。"
+          ],
+          "sourceIds": [
+            "s-pmi-xinhua"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-financial-law-enacted",
+      "category": "政治",
+      "title": "全国人大常委会通过中国金融法，2027年4月1日起施行",
+      "published": "2026-12-31",
+      "eventDate": "2026-12-31",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "全国人大常委会通过《中华人民共和国金融法》，国家主席令公布其将于2027年4月1日起施行。这为金融领域建立统领性法律框架，但仅凭通过和施行日期不能推断监管强度或市场效果；具体执行仍取决于配套规则及执法。",
+      "facts": "全国人大常委会第十四届第二十六次会议于12月31日通过《中华人民共和国金融法》，主席令第九十二号公布法律并规定自2027年4月1日起施行。SCMP报道该法与修订后的银行业监督管理法及中国人民银行法修正案同日通过；本条对后两项的内容不作展开。",
+      "affected": "中国金融机构、金融产品与服务提供者、消费者及投资者；跨行业经营主体。",
+      "sourceIds": [
+        "s-law-scmp"
+      ],
+      "claims": [
+        {
+          "text": "全国人大常委会于2026年12月31日通过金融法，法律自2027年4月1日起施行。",
+          "sourceId": "s-law-scmp",
+          "quote": "The law, along with a revised banking supervision law and amendments to the law on the People’s Bank of China, was passed on Thursday by the National People’s Congress (NPC) Standing Committee, the country’s top legislative body. All three will take effect on April 1, according to Xinhua."
+        },
+        {
+          "text": "SCMP报道金融法与银行业监督管理法修订及人民银行法修正案一并通过。",
+          "sourceId": "s-law-scmp",
+          "quote": "The law, along with a revised banking supervision law and amendments to the law on the People’s Bank of China, was passed on Thursday by the National People’s Congress (NPC) Standing Committee, the country’s top legislative body."
+        }
+      ],
+      "sections": [
+        {
+          "title": "从分领域立法走向统领框架",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "主席令确认金融法由全国人大常委会通过并确定2027年4月1日施行。SCMP将其描述为中国金融领域首部统领性法律，并指出既有金融领域法律分散覆盖银行、证券和保险等领域。现有证据可以确认立法和生效时间，但不足以逐条判断法律将如何改变监管权限、机构义务或投资者救济。"
+          ],
+          "sourceIds": [
+            "s-law-scmp"
+          ]
+        },
+        {
+          "title": "实施效果取决于后续规则",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应核对正式法律全文、配套行政法规和部门规章，以及监管部门如何落实金融消费者保护和跨业监管；在这些材料出现前，不宜把法律通过直接等同于风险下降或创新受抑。"
+          ],
+          "sourceIds": [
+            "s-law-scmp"
+          ]
+        }
+      ]
+    }
+  ]
+}
