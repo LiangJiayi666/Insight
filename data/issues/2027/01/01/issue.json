@@ -1,0 +1,185 @@
+{
+  "date": "2027-01-01",
+  "cutoff": "2027-01-01T15:30:01.930Z",
+  "edition": "Pi日报",
+  "scope": "2026-12-31T15:30:01.624Z 至 2027-01-01T15:30:01.930Z；实际 3/12 条。",
+  "notice": "本期仅纳入2条已读取且发布时间可确认在窗口内的新闻。习近平讲话相关报道时间早于窗口或仅日期可核，增长预期与该讲话同源且非独立窗口内进展。继续追查时Exa返回真实429并提示本地退避等待至2027-01-01T15:32:56.106Z，未重试；部分重点候选因此未能读取正文。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-ai-law-guardian",
+      "publisher": "The Guardian",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "published": "2027-01-01T14:11:33.000Z",
+      "accessed": "2027-01-01T15:30:51.589Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks.",
+      "limits": "读取正文返回到文章开头及部分内容；不据此推断草案具体条款全文或其立法通过概率。"
+    },
+    {
+      "id": "s-car-response-reuters",
+      "publisher": "Reuters（Investing.com转载）",
+      "title": "China vows countermeasures over US law banning Chinese cars",
+      "url": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+      "published": "2027-01-01T05:01:41.000Z",
+      "accessed": "2027-01-01T15:30:55.883Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "SHANGHAI, Jan 1 (Reuters) - China vowed on Friday to retaliate against a new US law banning Chinese cars from the American market until at least 2042, escalating a dispute over legislation backed by major US automakers. China \"firmly opposed\" the legislation signed by US President Donald Trump on Wednesday and would \"resolutely take countermeasures to firmly safeguard national sovereignty, security, and development interests\", a commerce ministry spokesperson said. The spokesperson said China would announce the measures \"in due course\".",
+      "limits": "通过转载页读取Reuters稿件；报道未给出中国反制措施细节，亦未在本轮读取美国法律原文。"
+    },
+    {
+      "id": "s-taiwan-address-ap",
+      "publisher": "Associated Press",
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+      "url": "https://apnews.com/article/taiwan-president-new-year-speech-china-fa20009cd3acf4046fdb10996effae67",
+      "published": "2027-01-01T03:37:46.000Z",
+      "accessed": "2027-01-01T15:33:18.792Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道",
+      "excerpt": "TAIPEI, Taiwan (AP) — Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "limits": "读取返回正文在首段及引语中途截断；只据已返回内容概括立场，不补写未读后文。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-ai-draft-law",
+      "category": "政治",
+      "title": "中国提出AI综合立法草案，拟管控失控模型并允许处置极端风险",
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "草案把模型失控及其造成严重后果列为治理对象，显示中国拟以综合立法同时推进AI应用与风险控制；其最终条文及执法边界尚不能从已读取报道片段确定。",
+      "facts": "《卫报》报道，中国提出一份81条人工智能法草案，拟防范模型脱离人类控制、操纵公众、传播生物或核武器以及发动自主网络攻击等极端风险。报道指出，草案赋予北京处置失控或造成伤亡模型的权力，但现有材料不足以判断立法进程、具体程序保障及最终适用范围。",
+      "affected": "在中国提供或使用AI系统的开发者、服务提供者及相关使用者；具体适用范围仍需以草案原文为准。",
+      "sourceIds": [
+        "s-ai-law-guardian"
+      ],
+      "claims": [
+        {
+          "text": "草案共81条并针对模型失控、操纵公众及生物核武器扩散等极端风险。",
+          "sourceId": "s-ai-law-guardian",
+          "quote": "The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks."
+        }
+      ],
+      "sections": [
+        {
+          "title": "草案把极端风险纳入综合治理",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "《卫报》称草案包含81条，并列出模型脱控、操纵人群、扩散生物与核武器及自主网络攻击等风险。报道摘要还称北京可处置失控或造成伤亡的模型；本文不将草案描述为已生效法律。"
+          ],
+          "sourceIds": [
+            "s-ai-law-guardian"
+          ]
+        },
+        {
+          "title": "关键未决信息",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续应核对草案官方全文、审议状态、适用对象与处置程序；这些信息决定该提案究竟是原则性治理框架还是对模型提供者设置可执行义务。"
+          ],
+          "sourceIds": [
+            "s-ai-law-guardian"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "china-us-car-ban-retaliation",
+      "category": "政治",
+      "title": "中国称将就美国限制中国汽车法案采取反制，措施尚未公布",
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "中方对美国新法表达反对并预告将采取反制，但尚未说明措施内容；眼下可以确认的是政策摩擦升级信号，而非已经实施的具体贸易限制。",
+      "facts": "路透社报道，中国商务部发言人1月1日表示，将对美国限制中国汽车进入美国市场的新法采取反制，具体措施将适时公布。报道说该法由特朗普周三签署，可能将禁限延续至2042年以后；中方此前已就美国车企支持该法召见相关企业。现有报道未列出反制项目。",
+      "affected": "中国汽车及零部件出口商、美国汽车市场参与者，以及可能受到后续贸易措施影响的供应链企业。",
+      "sourceIds": [
+        "s-car-response-reuters"
+      ],
+      "claims": [
+        {
+          "text": "中国商务部发言人表示将采取反制，措施将适时公布。",
+          "sourceId": "s-car-response-reuters",
+          "quote": "The spokesperson said China would announce the measures \"in due course\"."
+        },
+        {
+          "text": "美国新法针对中国汽车，报道指其可能把市场禁限延续至至少2042年。",
+          "sourceId": "s-car-response-reuters",
+          "quote": "China vowed on Friday to retaliate against a new US law banning Chinese cars from the American market until at least 2042"
+        }
+      ],
+      "sections": [
+        {
+          "title": "反制表态升级摩擦，但尚无落地措施",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "报道确认中方已公开承诺反制，却未说明对象、工具或时间表。因此当前可观察的是政策立场升级；具体企业成本或贸易流向变化，须等措施公布后才能判断。"
+          ],
+          "sourceIds": [
+            "s-car-response-reuters"
+          ]
+        },
+        {
+          "title": "后续看措施及美国法案执行细节",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "核实中方后续公告及美国法律的生效、适用和豁免条款，才能判断冲击是否扩展至汽车零部件或相关技术。"
+          ],
+          "sourceIds": [
+            "s-car-response-reuters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan-lai-new-year-address",
+      "category": "政治",
+      "title": "赖清德新年讲话主张台海和平与维持现状，回应北京统一表述",
+      "published": "2027-01-01",
+      "eventDate": "2027-01-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "赖清德在新年讲话中主张与中国和平并维持现状；AP将其表态置于习近平前一日呼吁统一的背景中。现有报道片段支持双方公开立场存在张力，但不足以推断政策或军事态势发生变化。",
+      "facts": "美联社1月1日报道，台湾总统赖清德在年度新年讲话中呼吁与中国和平相处并维持现状；报道将此与习近平前一日关于统一的呼吁并列。赖清德称台湾人民有权追求以自由、民主和人权为基础的生活方式。原文读取在引语中途截断，未据此补写其讲话其他内容。",
+      "affected": "台湾民众、两岸关系相关机构及关注台海稳定的地区参与者。",
+      "sourceIds": [
+        "s-taiwan-address-ap"
+      ],
+      "claims": [
+        {
+          "text": "赖清德呼吁与中国和平相处并维持现状，讲话回应北京的统一表述。",
+          "sourceId": "s-taiwan-address-ap",
+          "quote": "Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior."
+        }
+      ],
+      "sections": [
+        {
+          "title": "公开立场对照",
+          "tag": "事实",
+          "kind": "facts",
+          "paragraphs": [
+            "AP报道赖清德呼吁和平与维持现状，并将其讲话与习近平前一日的统一表述并列。可确认的是公开话语差异，现有片段并不能证明局势因此升级或缓和。"
+          ],
+          "sourceIds": [
+            "s-taiwan-address-ap"
+          ]
+        },
+        {
+          "title": "后续需区分讲话与实际政策",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "后续若要判断是否出现实质变化，应核对双方正式政策文件、官方行动及台海相关可观察进展，不能把新年讲话本身等同于政策变更。"
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  ]
+}
