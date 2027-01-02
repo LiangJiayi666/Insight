@@ -1,0 +1,158 @@
+{
+  "date": "2027-01-02",
+  "cutoff": "2027-01-02T15:30:01.856Z",
+  "edition": "Pi日报",
+  "scope": "2027-01-01T15:30:01.930Z 至 2027-01-02T15:30:01.856Z；实际 2/12 条。",
+  "notice": "本期完成2条窗口内稿件（消费税改革、伊朗冲突升级）。已发现的中国人工智能立法报道无法从正文确认精确发布时间；金融法经官方信息确认于12月31日通过，超出本刊窗口。未形成足够证据覆盖更多全球市场、科技与社会事件，故不以搜索摘要凑数；本刊条数低于目标，报道窗口与研究覆盖均有限。 自动化检查不等于独立事实核验。",
+  "sources": [
+    {
+      "id": "s-1",
+      "publisher": "新华社",
+      "title": "China takes key step in consumption tax reform to spur spending",
+      "url": "http://english.news.cn/20270102/d05d004b34634b678b79c2d765c5aac5/c.html",
+      "published": "2027-01-02T10:20:15+08:00",
+      "accessed": "2027-01-02T15:30:53.333Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道（新华社）",
+      "excerpt": "China began shifting consumption tax collection on a range of goods from factories to retailers on Friday, paving the way for local governments to gain a bigger financial stake in boosting consumer spending as the country seeks to make domestic demand a stronger driver of economic growth. Under the new rules, consumption tax on cars, motorcycles, yachts and certain valuable jewellery and gemstones has shifted from the production or import stage to retail, according to a statement jointly issued by the Ministry of Finance, the General Administration of Customs, and the State Taxation Administration.",
+      "limits": "报道说明改革首阶段收入仍归中央，并非已将相关收入下划地方；对消费和地方财政的长期效果是报道引述专家的判断，不是已实现结果。"
+    },
+    {
+      "id": "s-2",
+      "publisher": "中国财政部、海关总署、国家税务总局",
+      "title": "关于调整消费税征收环节等有关事项的公告",
+      "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+      "published": "2026-12-14",
+      "accessed": "2027-01-02",
+      "method": "Pi搜索（mcp__exa__web_search_exa）",
+      "kind": "官方原文（搜索结果正文）",
+      "excerpt": "一、税目和征收环节 （一）小汽车、摩托车、游艇消费税在零售环节征收。 （二）贵重首饰及珠宝玉石消费税在零售环节征收，取消金银首饰、铂金首饰和钻石及钻石饰品子目、其他贵重首饰和珠宝玉石子目。",
+      "limits": "官方公告在搜索返回中可见但未单独调用网页读取工具读取全文；仅作政策条文背景。"
+    },
+    {
+      "id": "s-3",
+      "publisher": "Reuters（Yahoo转载）",
+      "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+      "url": "https://www.yahoo.com/news/articles/iran-renews-threats-hit-global-222838035.html",
+      "published": "2027-01-02T14:43:58Z",
+      "accessed": "2027-01-02T15:33:00.936Z",
+      "method": "Pi搜索+原文读取（mcp__exa__web_search_exa、mcp__exa__web_fetch_exa）",
+      "kind": "媒体报道（Reuters，经Yahoo转载）",
+      "excerpt": "US President Donald Trump and his Israeli allies restarted their war against Iran on Saturday with massive air strikes across the country that provoked Iranian missile and drone attacks in response across the Middle East. Trump said the strikes, which included the use of Washington's biggest non-nuclear bomb, may have killed Iran's Supreme Leader Ayatollah Mojtaba Khamenei. Tehran denied Khamenei had been killed although it reported the deaths of several other senior figures among at least 161 fatalities.",
+      "limits": "由Yahoo承载的Reuters报道；伤亡及袭击范围为报道时点信息，伊朗最高领袖死亡说法遭德黑兰否认。"
+    }
+  ],
+  "stories": [
+    {
+      "id": "china-consumption-tax-retail-shift",
+      "category": "经济",
+      "title": "中国消费税部分品目改在零售环节征收，首阶段收入仍归中央",
+      "published": "2027-01-02",
+      "eventDate": "2027-01-01",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "汽车、摩托车、游艇及部分珠宝消费税自1月1日起从生产或进口环节后移至零售环节；这改变税源的地区落点，但官方规定改革初期收入仍归中央，地方获得税收分成尚未落地。",
+      "facts": "新华社1月2日10时20分15秒（北京时间）报道，汽车、摩托车、游艇及部分贵重首饰和珠宝玉石的消费税，自1月1日起改在零售环节征收。财政部等三部门公告规定，改革初期相关收入暂仍归中央，待运行稳定后再研究下划地方安排。因此，当前已发生的是征收地点后移，不是地方已获得新增税收。",
+      "affected": "相关商品生产商、进口商、零售商及承担消费税收入分配的中央和地方财政部门。",
+      "sourceIds": [
+        "s-1"
+      ],
+      "claims": [
+        {
+          "text": "新华社报道该批消费税征收环节已由生产或进口端转至零售端。",
+          "sourceId": "s-1",
+          "quote": "Under the new rules, consumption tax on cars, motorcycles, yachts and certain valuable jewellery and gemstones has shifted from the production or import stage to retail"
+        },
+        {
+          "text": "官方公告规定改革自2027年1月1日起实施。",
+          "sourceId": "s-2",
+          "quote": "七、执行时间 本公告自2027年1月1日起实施。"
+        },
+        {
+          "text": "改革初期相关收入暂不调整归属，仍为中央收入。",
+          "sourceId": "s-1",
+          "quote": "For now, the central government will retain all the revenue collected."
+        }
+      ],
+      "sections": [
+        {
+          "title": "改变征收地点，不等于收入已下划",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "征收地点由生产或进口环节转至零售环节，意味着相关税源与最终消费发生地的联系增强；但三部门公告明确，首阶段仍由中央取得收入，待形成稳定数据后才研究地方分享方案。新华社引述专家称此举可能影响地方财政，但尚无本次改革后的地区收入数据支持效果判断。"
+          ],
+          "sourceIds": [
+            "s-1",
+            "s-2"
+          ]
+        },
+        {
+          "title": "后续观察",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "判断地方财政效果，需等待正式的收入分享办法及按地区公布的相关消费税收入；在此之前，不宜把征收环节变化写成地方财力已经增加。"
+          ],
+          "sourceIds": [
+            "s-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-israel-iran-strikes-escalation",
+      "category": "政治",
+      "title": "美以恢复对伊朗大规模空袭，伊朗反击并威胁海湾能源运输",
+      "published": "2027-01-02",
+      "eventDate": "2027-01-02",
+      "status": "Pi自动生成 · 未经人工逐条核验",
+      "takeaway": "美以空袭重启后，伊朗以导弹和无人机反击并威胁海湾装油设施及船只；关键领袖是否遇袭身亡仍有争议，周末油市休市令风险先反映在场外交易和周一开盘预期。",
+      "facts": "Reuters于1月2日14:43:58 UTC报道，美以对伊朗发动新一轮大规模空袭，伊朗随后向中东多地发射导弹和无人机。特朗普称伊朗最高领袖可能遇袭身亡，德黑兰否认这一说法；报道还称伊朗威胁打击海湾装油点并有至少161人死亡。周末基准油市休市，报道中的油价突破100美元是交易员预期而非已实现现货价格。",
+      "affected": "伊朗及周边平民、海湾航运与能源设施、依赖中东能源运输的市场参与者。",
+      "sourceIds": [
+        "s-3"
+      ],
+      "claims": [
+        {
+          "text": "美以对伊朗发动空袭后，伊朗以导弹和无人机反击。",
+          "sourceId": "s-3",
+          "quote": "US President Donald Trump and his Israeli allies restarted their war against Iran on Saturday with massive air strikes across the country that provoked Iranian missile and drone attacks in response across the Middle East."
+        },
+        {
+          "text": "特朗普称伊朗最高领袖可能遇袭身亡，德黑兰否认。",
+          "sourceId": "s-3",
+          "quote": "Trump said the strikes, which included the use of Washington's biggest non-nuclear bomb, may have killed Iran's Supreme Leader Ayatollah Mojtaba Khamenei. Tehran denied Khamenei had been killed"
+        },
+        {
+          "text": "周末油市休市，报道所说超过每桶100美元是周一重开时的预测。",
+          "sourceId": "s-3",
+          "quote": "Markets were shut for the weekend but traders said prices of oil futures contracts trading over the counter had already surged and the benchmark could soar past $100 a barrel"
+        }
+      ],
+      "sections": [
+        {
+          "title": "冲突扩展与能源风险",
+          "tag": "分析",
+          "kind": "analysis",
+          "paragraphs": [
+            "本次报道记录的是军事行动和航运威胁同步升级，而不是已经确认的最高领袖死亡或油价突破100美元。Reuters称伊朗威胁打击海湾装油点、主要港口要求船只离开；油市周末休市，因此是否出现实际供应中断及基准油价跳涨，须由后续港口、航运与周一市场数据验证。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        },
+        {
+          "title": "核实重点",
+          "tag": "观察",
+          "kind": "watch",
+          "paragraphs": [
+            "需核实伊朗最高领袖及其他高层的生死信息、霍尔木兹海峡通航和装油是否实际中断，以及周一Brent和WTI开盘价；这些事实会决定冲突风险是否转化为持续能源冲击。"
+          ],
+          "sourceIds": [
+            "s-3"
+          ]
+        }
+      ]
+    }
+  ]
+}
